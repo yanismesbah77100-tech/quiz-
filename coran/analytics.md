@@ -2,6 +2,15 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-11-29 (matin) — point quotidien
+- Publication : c0166 « Ibrahim et le feu » (Al-Anbiyaa 21:51-70, Alafasy, LONGUE 3 min 42, fond photo La Mecque mk6) programmée aujourd'hui 18:00 (longue → soir ; 18 h meilleure heure du soir Metricool), id 446124104. Vidéo vérifiée (texte lisible, se termine bien à 21:70, aucune personne, aucun appel). Novembre : 20/20 → quota du mois atteint, plus rien jusqu'au 1er décembre.
+- Statuts Metricool : aucune erreur (toutes les vidéos de novembre « publiées »). Stats à jour : c0165 Moussa et les magiciens 588 vues / 45 j'aime (1 jour) ; c0164 Ibrahim et son fils 561 / 43 ; c0149 Al-Waqi'a 505 / 62. c0144 Az-Zumar, c0138, c0128 toujours absentes (ne pas republier). c0130 reste en brouillon.
+- Autres : Nouh 1 210 / 258 ; Al-Muzzammil 883 / 197 ; Moussa et Al-Khidr 759 ; Al-Baqara 2:127-129 710 ; Madyan 705 ; Youssouf 12:100-101 702 ; Al-Imran 698 ; Adam 686 ; Luqman 671 ; Ya-Sin 665 ; Ibrahim 637 ; Ta-Ha 635.
+- Une vidéo « Al hamdulilah » (26/11, avec #fyp) n'est pas de la tâche (publiée à la main par Yanis) : 682 vues, ignorée dans l'analyse.
+- Compte : 44 abonnés (27/11). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides.
+- Premiers retours série « prophètes » + photos La Mecque : départ ~560-590 vues en 1-2 jours, dans la moyenne des courtes ; à confirmer. Aucun changement de file ni de generate.py.
+- Stock : 16 vidéos prêtes, 42 passages libres.
+
 ## 2026-11-28 (matin) — point quotidien
 - Publication : c0165 « Moussa et les magiciens » (Ta-Ha 20:65-73, Ash-Shatri, courte 2 min 32, fond photo La Mecque mk2) programmée aujourd'hui 10:00 (meilleure heure Metricool), id 445170715. Vidéo vérifiée (texte lisible, aucune personne, aucun appel). Novembre : 19/20 (cible du jour 19).
 - Statuts Metricool : aucune erreur (c0131 à c0164 « publiées », c0164 Ibrahim et son fils publiée le 27/11 avec lien TikTok). Stats identiques à hier (figées vers le 25/11) : c0149 Al-Waqi'a et c0164 pas encore dans les stats → pas considérées bloquées tant que les stats ne bougent pas. c0144, c0138, c0128 toujours absentes (ne pas republier). c0130 reste en brouillon.

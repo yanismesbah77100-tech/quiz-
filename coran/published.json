@@ -702,5 +702,17 @@
   "compte": "lem7710",
   "long": false,
   "reciter": "Abu Bakr Ash-Shatri"
+ },
+ {
+  "video": "c0166",
+  "surah": 21,
+  "from": 51,
+  "to": 70,
+  "date": "2026-11-29T18:00:00+01:00",
+  "metricool_id": 446124104,
+  "title": "Ibrahim et le feu",
+  "compte": "lem7710",
+  "long": true,
+  "reciter": "Mishary Alafasy"
  }
 ]
