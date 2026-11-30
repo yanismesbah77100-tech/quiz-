@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-11-30 (matin) — point quotidien
+- Publication : aucune. Novembre 20/20 (quota atteint, cible du jour 20). Reprise le 1er décembre (compteur remis à zéro).
+- Statuts Metricool : les 20 vidéos de novembre « publiées », aucune erreur. c0166 Ibrahim et le feu (29/11, lien TikTok présent) pas encore dans les stats (décalage habituel d'1-2 jours) → pas considérée bloquée. c0144 Az-Zumar, c0138, c0128 toujours absentes (ne pas republier). c0130 reste en brouillon.
+- Stats identiques à hier : Nouh 1 210 vues / 258 j'aime ; Al-Muzzammil 883 / 197 ; Moussa et Al-Khidr 759 ; Al-Baqara 2:127-129 710 ; Madyan 705 ; Youssouf 12:100-101 702 ; Al-Imran 698 ; Adam 686 ; Luqman 671 ; Ya-Sin 665 ; Ibrahim 637 ; Ta-Ha 635 ; Moussa et les magiciens 588 ; Ibrahim et son fils 561 ; Al-Waqi'a 505.
+- Compte : 44 abonnés (27/11). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides.
+- Bilan novembre : les 2 meilleures vidéos sont des longues (Nouh, Al-Muzzammil) avec beaucoup plus de j'aime ; les courtes tournent autour de 560-760 vues. On garde la proportion 1 longue / 2 courtes. Aucun changement de file ni de generate.py.
+- Stock : 16 vidéos prêtes (prochaine : c0167 Yunus et le poisson), 42 passages libres.
+
 ## 2026-11-29 (matin) — point quotidien
 - Publication : c0166 « Ibrahim et le feu » (Al-Anbiyaa 21:51-70, Alafasy, LONGUE 3 min 42, fond photo La Mecque mk6) programmée aujourd'hui 18:00 (longue → soir ; 18 h meilleure heure du soir Metricool), id 446124104. Vidéo vérifiée (texte lisible, se termine bien à 21:70, aucune personne, aucun appel). Novembre : 20/20 → quota du mois atteint, plus rien jusqu'au 1er décembre.
 - Statuts Metricool : aucune erreur (toutes les vidéos de novembre « publiées »). Stats à jour : c0165 Moussa et les magiciens 588 vues / 45 j'aime (1 jour) ; c0164 Ibrahim et son fils 561 / 43 ; c0149 Al-Waqi'a 505 / 62. c0144 Az-Zumar, c0138, c0128 toujours absentes (ne pas republier). c0130 reste en brouillon.
