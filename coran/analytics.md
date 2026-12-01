@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-01 (matin) — point quotidien
+- Publication : c0167 « Yunus et le poisson » (As-Saffat 37:139-148, Al-Minshawi, courte 1 min 04, fond photo La Mecque mk4) programmée aujourd'hui 10:00 (meilleure heure Metricool du jour), id 448892289. Vidéo vérifiée (texte lisible, finit à 37:148, aucune personne, aucun appel). Décembre : 1/20.
+- Statuts Metricool : toutes les vidéos des derniers jours « publiées », aucune erreur. c0166 Ibrahim et le feu (29/11) pas encore dans les stats, mais Metricool n'a pas de données après le 28/11 (décalage) → pas considérée bloquée, à revérifier demain.
+- Stats : Nouh 1 210 / 258 j'aime ; Al-Muzzammil 883 / 197 ; Moussa et Al-Khidr 759 ; Al-Baqara 2:127-129 710 ; Madyan 705 ; Youssouf 702 ; Al-Imran 698 ; Adam 686 ; Luqman 671 ; Ya-Sin 665 ; Ibrahim 637 ; Ta-Ha 635 ; Moussa et les magiciens 588 ; Ibrahim et son fils 561 ; Al-Waqi'a 505.
+- Compte : 44 abonnés (27/11). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides.
+- Aucun changement (on garde 1 longue / 2 courtes). Stock : 15 vidéos prêtes, 42 passages libres.
+
 ## 2026-11-30 (matin) — point quotidien
 - Publication : aucune. Novembre 20/20 (quota atteint, cible du jour 20). Reprise le 1er décembre (compteur remis à zéro).
 - Statuts Metricool : les 20 vidéos de novembre « publiées », aucune erreur. c0166 Ibrahim et le feu (29/11, lien TikTok présent) pas encore dans les stats (décalage habituel d'1-2 jours) → pas considérée bloquée. c0144 Az-Zumar, c0138, c0128 toujours absentes (ne pas republier). c0130 reste en brouillon.
