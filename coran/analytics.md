@@ -7,6 +7,7 @@ Mis à jour chaque jour par la tâche automatique.
 - Les fonds (nature / photos La Mecque) ne sont plus utilisés tant que "minimal" est vrai : la vérification « fond sans texte ni personne » est sans objet ; vérifier seulement texte lisible, bonne fin de passage, rien d'autre à l'écran.
 - Toutes les vidéos prêtes à l'ancien style sont marquées "ancien_style" dans queue.json (plan.py les ignore, ne pas les publier).
 - Nouvelles vidéos (fond noir) dans l'ordre : c0170 'Issa 5:116-120, c0171 Nouh et son fils 11:36-48 (longue), c0172 Ayyoub 38:41-44, c0173 Sulayman et la fourmi 27:15-19, c0174 Sulayman et la reine de Saba 27:20-44 (longue), c0175 Qarun 28:76-83, c0176 Youssouf en prison 12:36-42, c0177 Dawud 38:21-26, c0178 Moussa et la vache 2:67-73, puis c0179 début d'Al-Kahf, c0180 mère de Maryam, c0181 An-Naba (longue), c0182 Parmi Ses signes 30:20-25.
+- Générées et vérifiées (fond noir, rien d'autre que verset + traduction, chaque vidéo finit sur le bon verset). Attention légendes : c0172 Ayyoub va jusqu'à 38:46 (prolongée pour dépasser 1 min) → légende « (38:41-46) » ; c0174 reine de Saba dure 7 min 58 (plus que 6 min) : si TikTok/Metricool la refuse, publier la suivante et le noter.
 
 ## 2026-12-01 (matin) — point quotidien
 - Publication : c0167 « Yunus et le poisson » (As-Saffat 37:139-148, Al-Minshawi, courte 1 min 04, fond photo La Mecque mk4) programmée aujourd'hui 10:00 (meilleure heure Metricool du jour), id 448892289. Vidéo vérifiée (texte lisible, finit à 37:148, aucune personne, aucun appel). Décembre : 1/20.
