@@ -192,7 +192,8 @@
    "reciter": "Alafasy_128kbps",
    "hook": "La r\u00e9ponse de 'Issa",
    "bg": "mk3.jpg",
-   "remplace": "c0161"
+   "remplace": "c0161",
+   "ancien_style": true
   },
   {
    "name": "c0169",
@@ -203,7 +204,8 @@
    "reciter": "Alafasy_128kbps",
    "hook": "Nouh et son fils",
    "bg": "mk1.jpg",
-   "remplace": "c0162"
+   "remplace": "c0162",
+   "ancien_style": true
   },
   {
    "name": "c0153",
@@ -212,7 +214,8 @@
    "to": 10,
    "mode": "recit",
    "reciter": "Alafasy_128kbps",
-   "hook": "Le d\u00e9but de Sourate Al-Kahf"
+   "hook": "Le d\u00e9but de Sourate Al-Kahf",
+   "ancien_style": true
   },
   {
    "name": "c0154",
@@ -221,7 +224,8 @@
    "to": 37,
    "mode": "recit",
    "reciter": "Alafasy_128kbps",
-   "hook": "La m\u00e8re de Maryam"
+   "hook": "La m\u00e8re de Maryam",
+   "ancien_style": true
   },
   {
    "name": "c0155",
@@ -230,7 +234,8 @@
    "to": 40,
    "mode": "recit",
    "reciter": "Alafasy_128kbps",
-   "hook": "Sourate An-Naba en entier"
+   "hook": "Sourate An-Naba en entier",
+   "ancien_style": true
   },
   {
    "name": "c0156",
@@ -239,7 +244,8 @@
    "to": 25,
    "mode": "recit",
    "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
-   "hook": "Parmi Ses signes"
+   "hook": "Parmi Ses signes",
+   "ancien_style": true
   },
   {
    "name": "c0150",
@@ -247,7 +253,8 @@
    "from": 26,
    "to": 27,
    "mode": "recit",
-   "reciter": "Alafasy_128kbps"
+   "reciter": "Alafasy_128kbps",
+   "ancien_style": true
   },
   {
    "name": "c0151",
@@ -255,7 +262,8 @@
    "from": 261,
    "to": 262,
    "mode": "recit",
-   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps"
+   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
+   "ancien_style": true
   },
   {
    "name": "c0152",
@@ -263,7 +271,8 @@
    "from": 173,
    "to": 174,
    "mode": "recit",
-   "reciter": "Alafasy_128kbps"
+   "reciter": "Alafasy_128kbps",
+   "ancien_style": true
   },
   {
    "name": "c0101",
@@ -274,7 +283,8 @@
    "title": "Sourate Al-A'la",
    "reciter_nom": "Ali Jaber",
    "fichier_pret": true,
-   "caption": "Sourate Al-A'la (87:1-19) \ud83e\udd0d\nR\u00e9citation : Ali Jaber \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #alala"
+   "caption": "Sourate Al-A'la (87:1-19) \ud83e\udd0d\nR\u00e9citation : Ali Jaber \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #alala",
+   "ancien_style": true
   },
   {
    "name": "c0103",
@@ -285,7 +295,8 @@
    "title": "Sourate At-Tariq",
    "reciter_nom": "Khalid Al-Qahtani",
    "fichier_pret": true,
-   "caption": "Sourate At-Tariq (86:1-17) \ud83e\udd0d\nR\u00e9citation : Khalid Al-Qahtani \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #attariq"
+   "caption": "Sourate At-Tariq (86:1-17) \ud83e\udd0d\nR\u00e9citation : Khalid Al-Qahtani \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #attariq",
+   "ancien_style": true
   },
   {
    "name": "c0104",
@@ -296,7 +307,8 @@
    "title": "Sourate Al-Balad",
    "reciter_nom": "Abdullah Al-Juhany",
    "fichier_pret": true,
-   "caption": "Sourate Al-Balad (90:1-20) \ud83e\udd0d\nR\u00e9citation : Abdullah Al-Juhany \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #albalad"
+   "caption": "Sourate Al-Balad (90:1-20) \ud83e\udd0d\nR\u00e9citation : Abdullah Al-Juhany \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #albalad",
+   "ancien_style": true
   },
   {
    "name": "c0105",
@@ -307,7 +319,8 @@
    "title": "Sourate Ash-Shams",
    "reciter_nom": "Akram Al-Alaqimy",
    "fichier_pret": true,
-   "caption": "Sourate Ash-Shams (91:1-15) \ud83e\udd0d\nR\u00e9citation : Akram Al-Alaqimy \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #ashshams"
+   "caption": "Sourate Ash-Shams (91:1-15) \ud83e\udd0d\nR\u00e9citation : Akram Al-Alaqimy \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #ashshams",
+   "ancien_style": true
   },
   {
    "name": "c0025",
@@ -577,7 +590,8 @@
    "to": 4,
    "mode": "recit",
    "reciter": "Minshawy_Murattal_128kbps",
-   "remplace": "c0043"
+   "remplace": "c0043",
+   "ancien_style": true
   },
   {
    "name": "c0121",
@@ -586,7 +600,8 @@
    "to": 24,
    "mode": "recit",
    "reciter": "Muhammad_Ayyoub_128kbps",
-   "remplace": "c0044"
+   "remplace": "c0044",
+   "ancien_style": true
   },
   {
    "name": "c0122",
@@ -595,7 +610,8 @@
    "to": 31,
    "mode": "recit",
    "reciter": "Fares_Abbad_64kbps",
-   "remplace": "c0045"
+   "remplace": "c0045",
+   "ancien_style": true
   },
   {
    "name": "c0123",
@@ -604,7 +620,8 @@
    "to": 8,
    "mode": "recit",
    "reciter": "Minshawy_Murattal_128kbps",
-   "remplace": "c0041"
+   "remplace": "c0041",
+   "ancien_style": true
   },
   {
    "name": "c0124",
@@ -613,7 +630,8 @@
    "to": 90,
    "mode": "recit",
    "reciter": "Abdullaah_3awwaad_Al-Juhaynee_128kbps",
-   "remplace": "c0048"
+   "remplace": "c0048",
+   "ancien_style": true
   },
   {
    "name": "c0125",
@@ -624,7 +642,8 @@
    "reciter": "Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net",
    "remplace": "c0102",
    "caption": "Sourate Al-Ghashiya (88:1-26) \ud83e\udd0d\nR\u00e9citation : Ahmed Al-Ajamy \u2022 Traduction : Muhammad Hamidullah\n#coran #islam #alghashiya",
-   "title": "Sourate Al-Ghashiya"
+   "title": "Sourate Al-Ghashiya",
+   "ancien_style": true
   },
   {
    "name": "c0126",
@@ -677,7 +696,8 @@
    "from": 1,
    "to": 7,
    "mode": "recit",
-   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps"
+   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
+   "ancien_style": true
   },
   {
    "name": "c0141",
@@ -685,7 +705,131 @@
    "from": 1,
    "to": 20,
    "mode": "recit",
-   "reciter": "Alafasy_128kbps"
+   "reciter": "Alafasy_128kbps",
+   "ancien_style": true
+  },
+  {
+   "surah": 5,
+   "from": 116,
+   "to": 120,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "La r\u00e9ponse de 'Issa",
+   "name": "c0170",
+   "remplace": "c0168"
+  },
+  {
+   "surah": 11,
+   "from": 36,
+   "to": 48,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "Nouh et son fils",
+   "name": "c0171",
+   "remplace": "c0169"
+  },
+  {
+   "name": "c0172",
+   "surah": 38,
+   "from": 41,
+   "to": 44,
+   "mode": "recit",
+   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
+   "hook": "La patience d'Ayyoub"
+  },
+  {
+   "name": "c0173",
+   "surah": 27,
+   "from": 15,
+   "to": 19,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "Sulayman et la fourmi"
+  },
+  {
+   "name": "c0174",
+   "surah": 27,
+   "from": 20,
+   "to": 44,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "Sulayman et la reine de Saba"
+  },
+  {
+   "name": "c0175",
+   "surah": 28,
+   "from": 76,
+   "to": 83,
+   "mode": "recit",
+   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
+   "hook": "Qarun et sa richesse"
+  },
+  {
+   "name": "c0176",
+   "surah": 12,
+   "from": 36,
+   "to": 42,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "Youssouf en prison"
+  },
+  {
+   "name": "c0177",
+   "surah": 38,
+   "from": 21,
+   "to": 26,
+   "mode": "recit",
+   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
+   "hook": "Dawud et les deux plaideurs"
+  },
+  {
+   "name": "c0178",
+   "surah": 2,
+   "from": 67,
+   "to": 73,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "Moussa et la vache"
+  },
+  {
+   "surah": 18,
+   "from": 1,
+   "to": 10,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "Le d\u00e9but de Sourate Al-Kahf",
+   "name": "c0179",
+   "remplace": "c0153"
+  },
+  {
+   "surah": 3,
+   "from": 35,
+   "to": 37,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "La m\u00e8re de Maryam",
+   "name": "c0180",
+   "remplace": "c0154"
+  },
+  {
+   "surah": 78,
+   "from": 1,
+   "to": 40,
+   "mode": "recit",
+   "reciter": "Alafasy_128kbps",
+   "hook": "Sourate An-Naba en entier",
+   "name": "c0181",
+   "remplace": "c0155"
+  },
+  {
+   "surah": 30,
+   "from": 20,
+   "to": 25,
+   "mode": "recit",
+   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
+   "hook": "Parmi Ses signes",
+   "name": "c0182",
+   "remplace": "c0156"
   }
  ]
 }

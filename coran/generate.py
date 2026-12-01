@@ -200,6 +200,16 @@ class VideoBackground:
         return img
 
 
+class SolidBackground:
+    """Fond noir uni."""
+
+    def __init__(self):
+        self.img = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+
+    def frame(self, t):
+        return self.img.copy()
+
+
 class Background:
     def __init__(self, seed):
         rnd = random.Random(seed)
@@ -280,29 +290,31 @@ def layout(ayahs, cfg, highlight_fr=False, idx=None, theme=None):
     first = shown0
     ref = "Basmala" if shown0.get("basmala") else f"{shown0['s']}:{shown0['a']}"
     # en-tête
-    hf = F(AR_FONT, 70)
-    text_block(d, [first["surah_ar"]], hf, 130, 110, GOLD, rtl=True)
-    sub = F(LAT_B, 38)
-    if theme:
-        tf = F(LAT_B, 64)
-        tl = wrap(d, theme, tf, W - 140)[:2]
-        if len(tl) > 1:
-            tf = F(LAT_B, 50)
+    minimal = cfg.get("minimal", False)  # fond noir : uniquement le verset et sa traduction (demande de Yanis, 01/12)
+    if not minimal:
+        hf = F(AR_FONT, 70)
+        text_block(d, [first["surah_ar"]], hf, 130, 110, GOLD, rtl=True)
+        sub = F(LAT_B, 38)
+        if theme:
+            tf = F(LAT_B, 64)
             tl = wrap(d, theme, tf, W - 140)[:2]
-        lh = 70 if len(tl) == 1 else 56
-        ty = 288 - len(tl) * lh / 2 - 8
-        pw = max(d.textlength(x, font=tf) for x in tl) + 70
-        d.rounded_rectangle((W / 2 - pw / 2, ty - 8, W / 2 + pw / 2, ty + len(tl) * lh + 6), 26, fill=(0, 0, 0, 110))
-        text_block(d, tl, tf, ty, lh, GOLD, stroke=2)
-    else:
-        text_block(d, [f"Sourate {first['surah']}  •  {ref}"], sub, 255, 50, SOFT)
-    d.line((W / 2 - 160, 330, W / 2 + 160, 330), fill=GOLD + (180,), width=3)
+            if len(tl) > 1:
+                tf = F(LAT_B, 50)
+                tl = wrap(d, theme, tf, W - 140)[:2]
+            lh = 70 if len(tl) == 1 else 56
+            ty = 288 - len(tl) * lh / 2 - 8
+            pw = max(d.textlength(x, font=tf) for x in tl) + 70
+            d.rounded_rectangle((W / 2 - pw / 2, ty - 8, W / 2 + pw / 2, ty + len(tl) * lh + 6), 26, fill=(0, 0, 0, 110))
+            text_block(d, tl, tf, ty, lh, GOLD, stroke=2)
+        else:
+            text_block(d, [f"Sourate {first['surah']}  •  {ref}"], sub, 255, 50, SOFT)
+        d.line((W / 2 - 160, 330, W / 2 + 160, 330), fill=GOLD + (180,), width=3)
 
     shown = ayahs if idx is None else [ayahs[idx]]
     ar = " ".join(a["ar"] if (a.get("basmala") or a.get("nonum")) else f"{a['ar']} ﴿{to_ar_digits(a['a'])}﴾" for a in shown)
     fr = " ".join(a["fr"] for a in shown)
     # taille adaptée : arabe en haut (jusqu'à ~55 % de la place), traduction dessous
-    top, bottom = 380, H - 260
+    top, bottom = (220, H - 220) if minimal else (380, H - 260)
     for size in (118, 108, 98, 90, 82, 74, 66, 58, 52, 46, 42):
         af = F(AR_FONT, size)
         al = wrap(d, ar, af, W - 140, rtl=True)
@@ -331,10 +343,13 @@ def layout(ayahs, cfg, highlight_fr=False, idx=None, theme=None):
         total = len(al) * alh + 110 + len(fl) * flh
         y = top + (bottom - top - total) / 2
         y = text_block(d, al, af, y, alh, CREAM, rtl=True)
-        d.line((W / 2 - 60, y + 50, W / 2 + 60, y + 50), fill=GOLD + (150,), width=2)
+        if not minimal:
+            d.line((W / 2 - 60, y + 50, W / 2 + 60, y + 50), fill=GOLD + (150,), width=2)
         text_block(d, fl, ff, y + 110, flh, (255, 255, 255) if highlight_fr else SOFT)
         credit = "Traduction : Muhammad Hamidullah  •  Récitation : " + cfg_global.get("_reciter", "")
 
+    if minimal:
+        return layer
     small = F(LAT, 28)
     if d.textlength(credit, font=small) > W - 80:  # nom de récitateur long : on passe sur 2 lignes
         parts = credit.split("  •  ")
@@ -598,7 +613,9 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             w.setframerate(SR)
             w.writeframes((audio * 32767).astype(np.int16).tobytes())
 
-        if bg_path and bg_path.endswith((".webm", ".mp4", ".mov")):
+        if cfg.get("minimal", False):
+            bg = SolidBackground()
+        elif bg_path and bg_path.endswith((".webm", ".mp4", ".mov")):
             bg = VideoBackground(bg_path, total)
         elif bg_path:
             bg = PhotoBackground(bg_path, total, items[0]["s"])
@@ -618,7 +635,7 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             while si + 1 < len(segs) and tt >= segs[si + 1][1]:
                 si += 1
             kind, st, dur, idx, fr_on = segs[si]
-            th = theme if (theme and kind == "page" and tt < THEME_SECS) else None
+            th = theme if (theme and kind == "page" and tt < THEME_SECS and not cfg.get("minimal", False)) else None
             key = (kind, idx, fr_on, th)
             if key not in cache:
                 if kind == "hook":
@@ -638,10 +655,10 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             if cfg.get("cta_banner", False) and cta_from <= tt <= cta_to and kind == "page":  # désactivé : pas d'appel à s'abonner
                 k = min(1.0, (tt - cta_from) / 0.4, (cta_to - tt) / 0.4)
                 frame.alpha_composite(Image.blend(empty, banner, max(0.0, k)))
-            # barre de progression
-            d = ImageDraw.Draw(frame)
-            d.rectangle((0, 0, W, 10), fill=(255, 255, 255, 40))
-            d.rectangle((0, 0, int(W * tt / total), 10), fill=GOLD + (230,))
+            if not cfg.get("minimal", False):  # barre de progression
+                d = ImageDraw.Draw(frame)
+                d.rectangle((0, 0, W, 10), fill=(255, 255, 255, 40))
+                d.rectangle((0, 0, int(W * tt / total), 10), fill=GOLD + (230,))
             if INTRO > 0 and tt < 0.5:
                 frame = Image.blend(black, frame, tt / 0.5)
             if cfg.get("end_screen", False) and tt > total - 0.6:

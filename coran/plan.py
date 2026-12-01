@@ -28,7 +28,7 @@ def main():
     arg = sys.argv[1] if len(sys.argv) > 1 else "--next"
     pub_keys = {key(p) for p in pub if "surah" in p}
     # une vidéo dont le passage a déjà été publié (même autre récitateur) n'est pas reprise : pas de doublon
-    ok = lambda v: v["name"] in index and v["name"] not in published_names and key(v) not in pub_keys
+    ok = lambda v: not v.get("ancien_style") and v["name"] in index and v["name"] not in published_names and key(v) not in pub_keys
     if arg == "--stock":
         ready = [v["name"] for v in queue["videos"] if ok(v)]
         print(json.dumps({"pretes_non_publiees": ready, "passages_libres": len(free)}))

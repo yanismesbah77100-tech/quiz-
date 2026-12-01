@@ -2,6 +2,12 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-01 (après-midi) — NOUVEAU STYLE demandé par Yanis : fond noir, verset + traduction uniquement
+- Demande de Yanis : « comme au début, fond noir, que le verset et la traduction, c'est tout ». config.json "minimal": true → generate.py : fond noir uni, plus d'en-tête (nom de sourate / référence), plus de titre de thème, plus de crédits en bas, plus de barre de progression. Restent : texte arabe (avec numéro de verset) + traduction Hamidullah (les longs versets restent découpés en plusieurs écrans). Le récitateur et le traducteur restent cités dans la légende TikTok.
+- Les fonds (nature / photos La Mecque) ne sont plus utilisés tant que "minimal" est vrai : la vérification « fond sans texte ni personne » est sans objet ; vérifier seulement texte lisible, bonne fin de passage, rien d'autre à l'écran.
+- Toutes les vidéos prêtes à l'ancien style sont marquées "ancien_style" dans queue.json (plan.py les ignore, ne pas les publier).
+- Nouvelles vidéos (fond noir) dans l'ordre : c0170 'Issa 5:116-120, c0171 Nouh et son fils 11:36-48 (longue), c0172 Ayyoub 38:41-44, c0173 Sulayman et la fourmi 27:15-19, c0174 Sulayman et la reine de Saba 27:20-44 (longue), c0175 Qarun 28:76-83, c0176 Youssouf en prison 12:36-42, c0177 Dawud 38:21-26, c0178 Moussa et la vache 2:67-73, puis c0179 début d'Al-Kahf, c0180 mère de Maryam, c0181 An-Naba (longue), c0182 Parmi Ses signes 30:20-25.
+
 ## 2026-12-01 (matin) — point quotidien
 - Publication : c0167 « Yunus et le poisson » (As-Saffat 37:139-148, Al-Minshawi, courte 1 min 04, fond photo La Mecque mk4) programmée aujourd'hui 10:00 (meilleure heure Metricool du jour), id 448892289. Vidéo vérifiée (texte lisible, finit à 37:148, aucune personne, aucun appel). Décembre : 1/20.
 - Statuts Metricool : toutes les vidéos des derniers jours « publiées », aucune erreur. c0166 Ibrahim et le feu (29/11) pas encore dans les stats, mais Metricool n'a pas de données après le 28/11 (décalage) → pas considérée bloquée, à revérifier demain.
