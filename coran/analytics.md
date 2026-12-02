@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-02 — point quotidien
+- Publication : c0170 « La réponse de 'Issa » (Al-Ma'ida 5:116-120, Alafasy, courte 2 min 20, fond noir style minimal) programmée aujourd'hui 10:00 (meilleure heure Metricool), id 450502706. Vidéo vérifiée (texte lisible, finit à 5:120, rien d'autre à l'écran). Décembre : 2/20.
+- Statuts : tout « publié », aucune erreur. c0166 Ibrahim et le feu est bien dans les stats (734 vues, 108 j'aime) → pas bloquée. c0167 Yunus (01/12) pas encore dans les stats (décalage Metricool habituel).
+- Stats 30 j : Nouh 1 216 ; Al-Muzzammil 886 ; Moussa et Al-Khidr 760 ; Ibrahim et le feu 734 ; Madyan 706 ; Al-Imran 705 ; Youssouf 703 ; Adam 688 ; Luqman 671 ; Ya-Sin 667 ; Ta-Ha 639 ; Ibrahim 639 ; Moussa et les magiciens 596 ; Ibrahim et son fils 561 ; Al-Waqi'a 506.
+- Tendance : les longues récits (Nouh, Muzzammil, Ibrahim et le feu) ont le plus de j'aime ; les courtes tiennent autour de 550-750 vues. On garde 1 longue / 2 courtes. Une publication manuelle « Al hamdulilah » (26/11, pas de la tâche) est ignorée.
+- Compte : 44 abonnés (30/11). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides.
+- Aucun changement. Stock : 12 vidéos prêtes (fond noir), 35 passages libres.
+
 ## 2026-12-01 (après-midi) — NOUVEAU STYLE demandé par Yanis : fond noir, verset + traduction uniquement
 - Demande de Yanis : « comme au début, fond noir, que le verset et la traduction, c'est tout ». config.json "minimal": true → generate.py : fond noir uni, plus d'en-tête (nom de sourate / référence), plus de titre de thème, plus de crédits en bas, plus de barre de progression. Restent : texte arabe (avec numéro de verset) + traduction Hamidullah (les longs versets restent découpés en plusieurs écrans). Le récitateur et le traducteur restent cités dans la légende TikTok.
 - Les fonds (nature / photos La Mecque) ne sont plus utilisés tant que "minimal" est vrai : la vérification « fond sans texte ni personne » est sans objet ; vérifier seulement texte lisible, bonne fin de passage, rien d'autre à l'écran.
