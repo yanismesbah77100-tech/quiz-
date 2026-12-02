@@ -2,6 +2,10 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-02 (après-midi) — texte plus petit et plus bas (demande de Yanis)
+- Yanis : « baisse le texte » puis « rétrécis le texte ». generate.py (style minimal) : taille max de l'arabe 118 → 88, de la traduction 56 → 42 ; zone de texte commence plus bas (y 220 → 380), donc le bloc est centré plus bas. Les longs versets gardent les petites tailles.
+- Les vidéos prêtes c0171-c0182 (ancienne taille) sont marquées "ancien_style" ; refaites avec le nouveau réglage sous c0183-c0194 (mêmes passages, même ordre). c0170 était déjà publiée (10:00) à l'ancienne taille.
+
 ## 2026-12-02 — point quotidien
 - Publication : c0170 « La réponse de 'Issa » (Al-Ma'ida 5:116-120, Alafasy, courte 2 min 20, fond noir style minimal) programmée aujourd'hui 10:00 (meilleure heure Metricool), id 450502706. Vidéo vérifiée (texte lisible, finit à 5:120, rien d'autre à l'écran). Décembre : 2/20.
 - Statuts : tout « publié », aucune erreur. c0166 Ibrahim et le feu est bien dans les stats (734 vues, 108 j'aime) → pas bloquée. c0167 Yunus (01/12) pas encore dans les stats (décalage Metricool habituel).

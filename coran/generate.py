@@ -314,8 +314,11 @@ def layout(ayahs, cfg, highlight_fr=False, idx=None, theme=None):
     ar = " ".join(a["ar"] if (a.get("basmala") or a.get("nonum")) else f"{a['ar']} ﴿{to_ar_digits(a['a'])}﴾" for a in shown)
     fr = " ".join(a["fr"] for a in shown)
     # taille adaptée : arabe en haut (jusqu'à ~55 % de la place), traduction dessous
-    top, bottom = (220, H - 220) if minimal else (380, H - 260)
-    for size in (118, 108, 98, 90, 82, 74, 66, 58, 52, 46, 42):
+    # style minimal : texte plus petit et un peu plus bas (demande de Yanis, 02/12)
+    # (taille max réduite ; les petites tailles restent pour les longs versets)
+    top, bottom = (380, H - 240) if minimal else (380, H - 260)
+    amax, fmax = (88, 42) if minimal else (999, 999)
+    for size in [x for x in (118, 108, 98, 90, 88, 82, 74, 66, 58, 52, 46, 42) if x <= amax]:
         af = F(AR_FONT, size)
         al = wrap(d, ar, af, W - 140, rtl=True)
         alh = int(size * 1.9)
@@ -334,7 +337,7 @@ def layout(ayahs, cfg, highlight_fr=False, idx=None, theme=None):
         text_block(d, al, af, y, alh, CREAM, rtl=True)
         credit = "Récitation : " + cfg_global.get("_reciter", "")
     else:
-        for fsize in (56, 52, 48, 44, 40, 36, 32, 29, 26):
+        for fsize in [x for x in (56, 52, 48, 44, 42, 40, 36, 32, 29, 26) if x <= fmax]:
             ff = F(LAT_SERIF_I, fsize)
             fl = wrap(d, fr, ff, W - 160)
             flh = int(fsize * 1.4)
