@@ -525,6 +525,33 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La r\u00e9surrection"
+  },
+  {
+   "name": "c0198",
+   "surah": 50,
+   "from": 16,
+   "to": 35,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La mort et le Jugement"
+  },
+  {
+   "name": "c0199",
+   "surah": 55,
+   "from": 46,
+   "to": 78,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Les deux jardins"
+  },
+  {
+   "name": "c0200",
+   "surah": 2,
+   "from": 152,
+   "to": 157,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La patience"
   }
  ]
 }

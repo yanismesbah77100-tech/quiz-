@@ -2,6 +2,17 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-03 — MIGRATION au style « noir-halo » + Maher Al-Muaiqly (demande de Yanis du 02/12)
+- generate.py : nouveau fond HaloBackground (noir profond + halo chaud rouge-orangé très sombre au centre, qui « respire » sur ~10 s), un verset à la fois, arabe blanc en police Amiri Quran (avec ﴿n﴾), traduction Hamidullah en blanc (Amiri, à empattements), fondu doux 0,45 s, petite mention en italique en bas à gauche « Sourate X (v–v) • Maher Al-Muaiqly ». Polices livrées dans coran/fonts (licence OFL). Récitation dès la 1re image.
+- config.json : "style": "noir-halo", récitateur unique Maher Al-Muaiqly (MaherAlMuaiqly128kbps) ; secours si son retiré : Yasser Ad-Dossari puis Mishary Alafasy. ⚠ Historique : en octobre, TikTok avait retiré le son d'une vidéo Maher (c0039) et d'une Dossari (c0036) — à surveiller de près sur les premières vidéos.
+- queue.json : 45 vidéos ancien style non publiées retirées. passages.json : 22 passages en tête (Jour du Jugement, mort, paradis, prophètes, réconfort ; ~2 longues pour 1 courte), tous Maher, plus les anciens passages libres passés à Maher.
+- Test via Actions : c0195 Az-Zukhruf 67-80 (1 min 59), c0196 Al-Haqqa 13-37 (2 min 06), c0197 Ya-Sin 77-83 (1 min 07). Images vérifiées (début, milieu, fin) : texte arabe bien formé, traduction lisible, halo discret, son dès le début. c0198-c0200 lancées pour le stock.
+- Publication : aucune aujourd'hui (décembre 2/20, cible du jour 2). Prochaine : c0195 demain.
+- Statuts Metricool : 28/11, 29/11, 01/12, 02/12 « publiées ». Yunus (01/12) et 'Issa (02/12) pas encore dans les stats, mais les stats du compte s'arrêtent au 30/11 → retard Metricool probable, à revérifier demain.
+- Stats 30 j (vues / j'aime / partages) : Nouh 1 216 / 260 / 2 ; Al-Muzzammil 886 / 197 / 2 ; Moussa et Al-Khidr 760 / 50 ; Ibrahim et le feu 734 / 108 / 1 ; Madyan 706 / 95 ; Al-Imran 705 / 96 ; Youssouf parents 703 / 66 ; Adam 688 / 83 ; Luqman 671 / 65 ; Ya-Sin 667 / 79 ; Ta-Ha 639 ; Ibrahim 639 ; Magiciens 596 ; Ibrahim et son fils 561 ; Al-Waqi'a 506 / 62.
+- Compte : 44 abonnés (30/11). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : toujours vides dans Metricool.
+- Comparaison ancien / nouveau style : pas encore assez de données (0 vidéo noir-halo publiée).
+
 ## 2026-12-02 (après-midi) — texte plus petit et plus bas (demande de Yanis)
 - Yanis : « baisse le texte » puis « rétrécis le texte ». generate.py (style minimal) : taille max de l'arabe 118 → 88, de la traduction 56 → 42 ; zone de texte commence plus bas (y 220 → 380), donc le bloc est centré plus bas. Les longs versets gardent les petites tailles.
 - Les vidéos prêtes c0171-c0182 (ancienne taille) sont marquées "ancien_style" ; refaites avec le nouveau réglage sous c0183-c0194 (mêmes passages, même ordre). c0170 était déjà publiée (10:00) à l'ancienne taille.
