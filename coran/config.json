@@ -4,40 +4,32 @@
  "spoken_translation": false,
  "reciters": [
   {
-   "name": "Mishary Alafasy",
-   "folder": "Alafasy_128kbps"
-  },
-  {
-   "name": "Abu Bakr Ash-Shatri",
-   "folder": "Abu_Bakr_Ash-Shaatree_128kbps"
-  },
-  {
-   "name": "Ahmed Al-Ajamy",
-   "folder": "Ahmed_ibn_Ali_al-Ajamy_128kbps_ketaballah.net"
-  },
-  {
-   "name": "Fares Abbad",
-   "folder": "Fares_Abbad_64kbps"
-  },
-  {
-   "name": "Abdullah Al-Juhany",
-   "folder": "Abdullaah_3awwaad_Al-Juhaynee_128kbps"
-  },
-  {
-   "name": "Muhammad Ayyoub",
-   "folder": "Muhammad_Ayyoub_128kbps"
-  },
-  {
-   "name": "Mohamed Siddiq Al-Minshawi",
-   "folder": "Minshawy_Murattal_128kbps"
+   "name": "Maher Al-Muaiqly",
+   "folder": "MaherAlMuaiqly128kbps"
   }
  ],
- "reciters_retires_son_coupe": [
+ "minimal": true,
+ "reciters_secours_si_son_retire": [
+  {
+   "name": "Yasser Ad-Dossari",
+   "folder": "Yasser_Ad-Dussary_128kbps"
+  },
+  {
+   "name": "Mishary Alafasy",
+   "folder": "Alafasy_128kbps"
+  }
+ ],
+ "jamais": [
+  "Abdul Rahman As-Sudais",
+  "Saud Ash-Shuraym"
+ ],
+ "historique_son_coupe_oct2026": [
   "Hani Ar-Rifai",
   "Maher Al-Muaiqly",
   "Nasser Al-Qatami",
   "Yasser Ad-Dossari",
   "Salah Bukhatir"
  ],
- "minimal": true
+ "note": "02/12/2026 : Yanis veut Maher Al-Muaiqly pour toutes les vidéos (style noir-halo). Secours seulement si TikTok retire le son.",
+ "style": "noir-halo"
 }

@@ -56,6 +56,20 @@ LAT = find_font(["DejaVuSans.ttf"])
 LAT_SERIF_I = find_font(["DejaVuSerif-Italic", "DejaVuSerif.ttf"]) or LAT
 
 
+# polices livrées avec le dépôt (coran/fonts, licence OFL) : style « noir-halo »
+FONTS_DIR = os.path.join(HERE, "fonts")
+
+
+def local_font(name, fallback):
+    p = os.path.join(FONTS_DIR, name)
+    return p if os.path.exists(p) else fallback
+
+
+AR_QURAN = local_font("AmiriQuran.ttf", AR_FONT)
+FR_SERIF = local_font("Amiri-Regular.ttf", find_font(["LiberationSerif-Regular", "DejaVuSerif.ttf"]) or LAT)
+FR_SERIF_I = local_font("Amiri-Italic.ttf", LAT_SERIF_I)
+
+
 def F(path, size):
     return ImageFont.truetype(path, size)
 
@@ -200,6 +214,25 @@ class VideoBackground:
         return img
 
 
+class HaloBackground:
+    """Style « noir-halo » : fond noir profond, léger halo chaud (rouge-orangé / doré très sombre)
+    au centre derrière le texte, qui « respire » très lentement. Aucune image."""
+
+    def __init__(self):
+        y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+        r2 = ((x - W / 2) / (W * 0.56)) ** 2 + ((y - H * 0.45) / (H * 0.27)) ** 2
+        g = np.exp(-r2 * 1.7)
+        self.base = g[..., None] * np.array([86, 31, 9], np.float32)
+        self.cache = {}
+
+    def frame(self, t):
+        k = round(0.80 + 0.20 * (0.5 + 0.5 * math.sin(2 * math.pi * t / 10.0)), 2)  # respiration ~10 s
+        if k not in self.cache:
+            arr = np.clip(self.base * k + 0.5, 0, 255).astype(np.uint8)
+            self.cache[k] = Image.fromarray(arr, "RGB").convert("RGBA")
+        return self.cache[k].copy()
+
+
 class SolidBackground:
     """Fond noir uni."""
 
@@ -279,6 +312,40 @@ def text_block(d, lines, fnt, y, lh, fill, rtl=False, stroke=0):
                stroke_width=stroke, stroke_fill=(0, 0, 0, 120), **kw)
         y += lh
     return y
+
+
+def layout_noir(pages, idx):
+    """Style « noir-halo » : un verset (ou morceau de verset) à la fois, arabe blanc en grand
+    avec son numéro ﴿…﴾, traduction Hamidullah dessous ; petite mention en bas à gauche."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    a = pages[idx]
+    ar = a["ar"] if (a.get("basmala") or a.get("nonum")) else f"{a['ar']} ﴿{to_ar_digits(a['a'])}﴾"
+    fr = a["fr"]
+    top, bottom = 360, 1400
+    for size in (92, 86, 80, 74, 68, 62, 56, 50, 46, 42):
+        af = F(AR_QURAN, size)
+        al = wrap(d, ar, af, W - 150, rtl=True)
+        alh = int(size * 1.85)
+        if len(al) * alh <= (bottom - top) * 0.60:
+            break
+    gap = 70
+    for fsize in (46, 43, 40, 37, 34, 31, 28, 26):
+        ff = F(FR_SERIF, fsize)
+        fl = wrap(d, fr, ff, W - 170)
+        flh = int(fsize * 1.38)
+        if len(al) * alh + gap + len(fl) * flh <= bottom - top:
+            break
+    total = len(al) * alh + gap + len(fl) * flh
+    y = top + (bottom - top - total) / 2
+    y = text_block(d, al, af, y, alh, (255, 255, 255), rtl=True)
+    text_block(d, fl, ff, y + gap, flh, (236, 232, 226))
+    cap = cfg_global.get("_caption")
+    if cap:
+        cf = F(FR_SERIF_I, 31)
+        l, t, r, b = d.textbbox((0, 0), cap, font=cf)
+        d.text((64 - l, 1478 - t), cap, font=cf, fill=(215, 205, 192, 190))
+    return layer
 
 
 def layout(ayahs, cfg, highlight_fr=False, idx=None, theme=None):
@@ -616,7 +683,11 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             w.setframerate(SR)
             w.writeframes((audio * 32767).astype(np.int16).tobytes())
 
-        if cfg.get("minimal", False):
+        noir = cfg.get("style") == "noir-halo"
+        fade = 0.45 if noir else 0.25  # apparition en fondu doux
+        if noir:
+            bg = HaloBackground()
+        elif cfg.get("minimal", False):
             bg = SolidBackground()
         elif bg_path and bg_path.endswith((".webm", ".mp4", ".mov")):
             bg = VideoBackground(bg_path, total)
@@ -645,6 +716,8 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
                     cache[key] = hook_layer(hook, cfg)
                 elif kind == "end":
                     cache[key] = end_layer(cfg)
+                elif noir:
+                    cache[key] = layout_noir(pages, idx)
                 else:
                     cache[key] = layout(pages, cfg, fr_on, idx, th)
             frame = bg.frame(tt)
@@ -652,8 +725,8 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             lay = cache[key]
             # pas de fondu quand on passe de la récitation à la traduction du même verset
             same = kind == "page" and fr_on and lt < 0.5
-            if lt < 0.25 and not same and tt >= 0.25:  # 1re image : texte visible tout de suite
-                lay = Image.blend(empty, lay, lt / 0.25)
+            if lt < fade and not same and tt >= fade:  # 1re image : texte visible tout de suite
+                lay = Image.blend(empty, lay, lt / fade)
             frame.alpha_composite(lay)
             if cfg.get("cta_banner", False) and cta_from <= tt <= cta_to and kind == "page":  # désactivé : pas d'appel à s'abonner
                 k = min(1.0, (tt - cta_from) / 0.4, (cta_to - tt) / 0.4)
@@ -702,7 +775,14 @@ def main():
             recs = cfg.get("reciters") or [{"name": "Mishary Alafasy", "folder": "Alafasy_128kbps"}]
             rec = next((r for r in recs if r["folder"] == v.get("reciter")), None) or recs[int(v["name"].lstrip("c") or 0) % len(recs)]
             cfg_global["_reciter"] = rec["name"]
+            passage = {}
+            pp = os.path.join(HERE, "passages.json")
+            for p in (json.load(open(pp, encoding="utf-8")) if os.path.exists(pp) else []):
+                if (p["surah"], p["from"], p["to"]) == (v["surah"], v["from"], v["to"]):
+                    passage = p
             items, _ = gather(v, tmp, rec["folder"])
+            nom = v.get("nom") or passage.get("nom") or items[0]["surah"]
+            cfg_global["_caption"] = f"Sourate {nom} ({items[0]['a'] or 1}–{items[-1]['a']})  •  {rec['name']}"
             num = int(v["name"].lstrip("c") or 0)
             hook = HOOKS[num % len(HOOKS)]
             bgs = json.load(open(os.path.join(HERE, "backgrounds.json"), encoding="utf-8"))

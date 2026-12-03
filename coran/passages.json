@@ -51,150 +51,6 @@
   "morale": "L'humilité devant Allah"
  },
  {
-  "surah": 11,
-  "from": 36,
-  "to": 48,
-  "theme": "Nouh, l'arche et son fils",
-  "hook": "Nouh et son fils",
-  "reciter": "Alafasy_128kbps",
-  "cible": "prophètes",
-  "morale": "La foi avant tout, même face à sa famille",
-  "long": true
- },
- {
-  "surah": 38,
-  "from": 41,
-  "to": 44,
-  "theme": "La patience d'Ayyoub",
-  "hook": "La patience d'Ayyoub",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
-  "cible": "prophètes",
-  "morale": "La patience dans l'épreuve"
- },
- {
-  "surah": 27,
-  "from": 15,
-  "to": 19,
-  "theme": "Sulayman et la fourmi",
-  "hook": "Sulayman et la fourmi",
-  "reciter": "Alafasy_128kbps",
-  "cible": "prophètes",
-  "morale": "La gratitude et l'humilité"
- },
- {
-  "surah": 27,
-  "from": 20,
-  "to": 44,
-  "theme": "Sulayman et la reine de Saba",
-  "hook": "Sulayman et la reine de Saba",
-  "reciter": "Alafasy_128kbps",
-  "cible": "prophètes",
-  "morale": "La sagesse et la soumission à Allah",
-  "long": true
- },
- {
-  "surah": 28,
-  "from": 76,
-  "to": 83,
-  "theme": "Moussa et Qarun, l'homme trop riche",
-  "hook": "Qarun et sa richesse",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
-  "cible": "prophètes",
-  "morale": "L'orgueil de la richesse mène à la perte"
- },
- {
-  "surah": 12,
-  "from": 36,
-  "to": 42,
-  "theme": "Youssouf en prison",
-  "hook": "Youssouf en prison",
-  "reciter": "Alafasy_128kbps",
-  "cible": "prophètes",
-  "morale": "Rester fidèle à Allah dans l'épreuve"
- },
- {
-  "surah": 38,
-  "from": 21,
-  "to": 26,
-  "theme": "Dawud et les deux plaideurs",
-  "hook": "Dawud et les deux plaideurs",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
-  "cible": "prophètes",
-  "morale": "La justice et le repentir"
- },
- {
-  "surah": 2,
-  "from": 67,
-  "to": 73,
-  "theme": "Moussa et la vache",
-  "hook": "Moussa et la vache",
-  "reciter": "Alafasy_128kbps",
-  "cible": "prophètes",
-  "morale": "Obéir sans chercher d'excuses"
- },
- {
-  "surah": 18,
-  "from": 1,
-  "to": 10,
-  "hook": "Le début de Sourate Al-Kahf",
-  "reciter": "Alafasy_128kbps",
-  "cible": "tous (lecture du vendredi)"
- },
- {
-  "surah": 3,
-  "from": 35,
-  "to": 37,
-  "theme": "La mère de Maryam et la naissance de Maryam",
-  "hook": "La mère de Maryam",
-  "reciter": "Alafasy_128kbps",
-  "cible": "femmes / mères"
- },
- {
-  "surah": 78,
-  "from": 1,
-  "to": 40,
-  "hook": "Sourate An-Naba en entier",
-  "long": true,
-  "reciter": "Alafasy_128kbps",
-  "cible": "tous (sourate complète)"
- },
- {
-  "surah": 30,
-  "from": 20,
-  "to": 25,
-  "theme": "Les signes d'Allah, dont le couple",
-  "hook": "Parmi Ses signes",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
-  "cible": "couples / jeunes adultes"
- },
- {
-  "surah": 3,
-  "from": 42,
-  "to": 47,
-  "theme": "Les anges annoncent la naissance de 'Issa à Maryam",
-  "hook": "L'annonce faite à Maryam",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
-  "cible": "femmes"
- },
- {
-  "surah": 19,
-  "from": 1,
-  "to": 15,
-  "theme": "L'invocation de Zakariya pour avoir un enfant",
-  "hook": "L'invocation de Zakariya",
-  "reciter": "Alafasy_128kbps",
-  "cible": "couples / parents"
- },
- {
-  "surah": 46,
-  "from": 15,
-  "to": 16,
-  "theme": "Le bon comportement envers ses parents",
-  "hook": "Envers ses parents",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps",
-  "cible": "enfants adultes / parents"
- },
- {
   "surah": 21,
   "from": 83,
   "to": 90,
@@ -258,13 +114,6 @@
   "reciter": "Abu_Bakr_Ash-Shaatree_128kbps"
  },
  {
-  "surah": 1,
-  "from": 1,
-  "to": 7,
-  "theme": "Al-Fatiha",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps"
- },
- {
   "surah": 20,
   "from": 9,
   "to": 16,
@@ -276,12 +125,6 @@
   "to": 31,
   "theme": "Al-Insan en entier",
   "long": true
- },
- {
-  "surah": 3,
-  "from": 26,
-  "to": 27,
-  "theme": "La souveraineté d'Allah"
  },
  {
   "surah": 71,
@@ -312,35 +155,11 @@
   "reciter": "Alafasy_128kbps"
  },
  {
-  "surah": 2,
-  "from": 261,
-  "to": 262,
-  "theme": "Al-Baqara : l'aumône comme un grain de blé",
-  "reciter": "Abu_Bakr_Ash-Shaatree_128kbps"
- },
- {
-  "surah": 20,
-  "from": 1,
-  "to": 8,
-  "theme": "Ta-Ha"
- },
- {
   "surah": 56,
   "from": 1,
   "to": 56,
   "theme": "Al-Waqi'a, première partie",
   "long": true
- },
- {
-  "surah": 3,
-  "from": 173,
-  "to": 174,
-  "theme": "Allah nous suffit"
- },
- {
-  "surah": 99,
-  "from": 1,
-  "to": 8
  },
  {
   "surah": 36,
@@ -350,194 +169,14 @@
   "long": true
  },
  {
-  "surah": 103,
-  "from": 1,
-  "to": 3
- },
- {
-  "surah": 87,
-  "from": 1,
-  "to": 19
- },
- {
-  "surah": 55,
-  "from": 1,
-  "to": 13
- },
- {
   "surah": 3,
   "from": 190,
   "to": 194
  },
  {
-  "surah": 23,
-  "from": 1,
-  "to": 11
- },
- {
-  "surah": 25,
-  "from": 63,
-  "to": 77
- },
- {
-  "surah": 36,
-  "from": 1,
-  "to": 12
- },
- {
-  "surah": 91,
-  "from": 1,
-  "to": 15
- },
- {
-  "surah": 92,
-  "from": 1,
-  "to": 21
- },
- {
-  "surah": 95,
-  "from": 1,
-  "to": 8
- },
- {
-  "surah": 100,
-  "from": 1,
-  "to": 11
- },
- {
-  "surah": 101,
-  "from": 1,
-  "to": 11
- },
- {
-  "surah": 102,
-  "from": 1,
-  "to": 8
- },
- {
-  "surah": 85,
-  "from": 1,
-  "to": 22
- },
- {
-  "surah": 86,
-  "from": 1,
-  "to": 17
- },
- {
-  "surah": 88,
-  "from": 1,
-  "to": 26
- },
- {
-  "surah": 89,
-  "from": 1,
-  "to": 30
- },
- {
-  "surah": 90,
-  "from": 1,
-  "to": 20
- },
- {
-  "surah": 110,
-  "from": 1,
-  "to": 3
- },
- {
-  "surah": 113,
-  "from": 1,
-  "to": 5
- },
- {
-  "surah": 114,
-  "from": 1,
-  "to": 6
- },
- {
-  "surah": 109,
-  "from": 1,
-  "to": 6
- },
- {
-  "surah": 108,
-  "from": 1,
-  "to": 3
- },
- {
-  "surah": 105,
-  "from": 1,
-  "to": 5
- },
- {
-  "surah": 106,
-  "from": 1,
-  "to": 4
- },
- {
-  "surah": 107,
-  "from": 1,
-  "to": 7
- },
- {
-  "surah": 104,
-  "from": 1,
-  "to": 9
- },
- {
-  "surah": 96,
-  "from": 1,
-  "to": 19
- },
- {
-  "surah": 98,
-  "from": 1,
-  "to": 8
- },
- {
-  "surah": 2,
-  "from": 1,
-  "to": 5
- },
- {
-  "surah": 2,
-  "from": 152,
-  "to": 157
- },
- {
-  "surah": 2,
-  "from": 183,
-  "to": 186
- },
- {
   "surah": 39,
   "from": 53,
   "to": 59
- },
- {
-  "surah": 13,
-  "from": 28,
-  "to": 29
- },
- {
-  "surah": 65,
-  "from": 2,
-  "to": 3
- },
- {
-  "surah": 24,
-  "from": 35,
-  "to": 35
- },
- {
-  "surah": 49,
-  "from": 10,
-  "to": 13
- },
- {
-  "surah": 17,
-  "from": 23,
-  "to": 27
  },
  {
   "surah": 31,
@@ -549,12 +188,6 @@
   "from": 7,
   "to": 13,
   "theme": "Moussa : sa mère et le fleuve"
- },
- {
-  "surah": 20,
-  "from": 25,
-  "to": 36,
-  "theme": "L'invocation de Moussa"
  },
  {
   "surah": 12,
@@ -602,5 +235,602 @@
   "surah": 59,
   "from": 21,
   "to": 24
+ },
+ {
+  "surah": 43,
+  "from": 67,
+  "to": 80,
+  "nom": "Az-Zukhruf",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
+  "surah": 69,
+  "from": 13,
+  "to": 37,
+  "nom": "Al-Haqqa",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
+  "surah": 36,
+  "from": 77,
+  "to": 83,
+  "nom": "Ya-Sin",
+  "theme": "La résurrection",
+  "hook": "La résurrection",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": false
+ },
+ {
+  "surah": 50,
+  "from": 16,
+  "to": 35,
+  "nom": "Qaf",
+  "theme": "La mort et le Jugement",
+  "hook": "La mort et le Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "mort",
+  "long": true
+ },
+ {
+  "surah": 55,
+  "from": 46,
+  "to": 78,
+  "nom": "Ar-Rahman",
+  "theme": "Les deux jardins",
+  "hook": "Les deux jardins",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "paradis",
+  "long": true
+ },
+ {
+  "surah": 2,
+  "from": 152,
+  "to": 157,
+  "nom": "Al-Baqara",
+  "theme": "La patience",
+  "hook": "La patience",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "réconfort",
+  "long": false
+ },
+ {
+  "surah": 12,
+  "from": 88,
+  "to": 98,
+  "nom": "Yusuf",
+  "theme": "Le pardon de Youssouf",
+  "hook": "Le pardon de Youssouf",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "long": true
+ },
+ {
+  "surah": 39,
+  "from": 68,
+  "to": 75,
+  "nom": "Az-Zumar",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
+  "surah": 3,
+  "from": 42,
+  "to": 47,
+  "nom": "Al-Imran",
+  "theme": "L'annonce faite à Maryam",
+  "hook": "L'annonce faite à Maryam",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "long": false
+ },
+ {
+  "surah": 26,
+  "from": 69,
+  "to": 89,
+  "nom": "Ash-Shu'ara",
+  "theme": "L'histoire d'Ibrahim",
+  "hook": "L'histoire d'Ibrahim",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "long": true
+ },
+ {
+  "surah": 23,
+  "from": 101,
+  "to": 118,
+  "nom": "Al-Mu'minun",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
+  "surah": 17,
+  "from": 23,
+  "to": 27,
+  "nom": "Al-Isra",
+  "theme": "Les parents",
+  "hook": "Les parents",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "réconfort",
+  "long": false
+ },
+ {
+  "surah": 75,
+  "from": 20,
+  "to": 40,
+  "nom": "Al-Qiyama",
+  "theme": "La mort",
+  "hook": "La mort",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "mort",
+  "long": true
+ },
+ {
+  "surah": 81,
+  "from": 1,
+  "to": 29,
+  "nom": "At-Takwir",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
+  "surah": 82,
+  "from": 1,
+  "to": 19,
+  "nom": "Al-Infitar",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": false
+ },
+ {
+  "surah": 19,
+  "from": 41,
+  "to": 50,
+  "nom": "Maryam",
+  "theme": "Ibrahim et son père",
+  "hook": "Ibrahim et son père",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "long": true
+ },
+ {
+  "surah": 89,
+  "from": 1,
+  "to": 30,
+  "nom": "Al-Fajr",
+  "theme": "L'âme apaisée",
+  "hook": "L'âme apaisée",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "mort",
+  "long": true
+ },
+ {
+  "surah": 23,
+  "from": 1,
+  "to": 11,
+  "nom": "Al-Mu'minun",
+  "theme": "Les croyants qui réussissent",
+  "hook": "Les croyants qui réussissent",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "paradis",
+  "long": false
+ },
+ {
+  "surah": 84,
+  "from": 1,
+  "to": 25,
+  "nom": "Al-Inshiqaq",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
+  "surah": 25,
+  "from": 63,
+  "to": 77,
+  "nom": "Al-Furqan",
+  "theme": "Les serviteurs du Tout Miséricordieux",
+  "hook": "Les serviteurs du Tout Miséricordieux",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "miséricorde",
+  "long": true
+ },
+ {
+  "surah": 18,
+  "from": 1,
+  "to": 10,
+  "nom": "Al-Kahf",
+  "theme": "Le début d'Al-Kahf",
+  "hook": "Le début d'Al-Kahf",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "long": false
+ },
+ {
+  "surah": 88,
+  "from": 1,
+  "to": 26,
+  "nom": "Al-Ghashiya",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
+  "surah": 11,
+  "from": 36,
+  "to": 48,
+  "theme": "Nouh, l'arche et son fils",
+  "hook": "Nouh et son fils",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "La foi avant tout, même face à sa famille",
+  "long": true
+ },
+ {
+  "surah": 38,
+  "from": 41,
+  "to": 44,
+  "theme": "La patience d'Ayyoub",
+  "hook": "La patience d'Ayyoub",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "La patience dans l'épreuve"
+ },
+ {
+  "surah": 27,
+  "from": 15,
+  "to": 19,
+  "theme": "Sulayman et la fourmi",
+  "hook": "Sulayman et la fourmi",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "La gratitude et l'humilité"
+ },
+ {
+  "surah": 27,
+  "from": 20,
+  "to": 44,
+  "theme": "Sulayman et la reine de Saba",
+  "hook": "Sulayman et la reine de Saba",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "La sagesse et la soumission à Allah",
+  "long": true
+ },
+ {
+  "surah": 28,
+  "from": 76,
+  "to": 83,
+  "theme": "Moussa et Qarun, l'homme trop riche",
+  "hook": "Qarun et sa richesse",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "L'orgueil de la richesse mène à la perte"
+ },
+ {
+  "surah": 12,
+  "from": 36,
+  "to": 42,
+  "theme": "Youssouf en prison",
+  "hook": "Youssouf en prison",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "Rester fidèle à Allah dans l'épreuve"
+ },
+ {
+  "surah": 38,
+  "from": 21,
+  "to": 26,
+  "theme": "Dawud et les deux plaideurs",
+  "hook": "Dawud et les deux plaideurs",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "La justice et le repentir"
+ },
+ {
+  "surah": 2,
+  "from": 67,
+  "to": 73,
+  "theme": "Moussa et la vache",
+  "hook": "Moussa et la vache",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "Obéir sans chercher d'excuses"
+ },
+ {
+  "surah": 3,
+  "from": 35,
+  "to": 37,
+  "theme": "La mère de Maryam et la naissance de Maryam",
+  "hook": "La mère de Maryam",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "femmes / mères"
+ },
+ {
+  "surah": 78,
+  "from": 1,
+  "to": 40,
+  "hook": "Sourate An-Naba en entier",
+  "long": true,
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "tous (sourate complète)"
+ },
+ {
+  "surah": 30,
+  "from": 20,
+  "to": 25,
+  "theme": "Les signes d'Allah, dont le couple",
+  "hook": "Parmi Ses signes",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "couples / jeunes adultes"
+ },
+ {
+  "surah": 19,
+  "from": 1,
+  "to": 15,
+  "theme": "L'invocation de Zakariya pour avoir un enfant",
+  "hook": "L'invocation de Zakariya",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "couples / parents"
+ },
+ {
+  "surah": 46,
+  "from": 15,
+  "to": 16,
+  "theme": "Le bon comportement envers ses parents",
+  "hook": "Envers ses parents",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "enfants adultes / parents"
+ },
+ {
+  "surah": 1,
+  "from": 1,
+  "to": 7,
+  "theme": "Al-Fatiha",
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 3,
+  "from": 26,
+  "to": 27,
+  "theme": "La souveraineté d'Allah",
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 2,
+  "from": 261,
+  "to": 262,
+  "theme": "Al-Baqara : l'aumône comme un grain de blé",
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 20,
+  "from": 1,
+  "to": 8,
+  "theme": "Ta-Ha",
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 3,
+  "from": 173,
+  "to": 174,
+  "theme": "Allah nous suffit",
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 99,
+  "from": 1,
+  "to": 8,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 103,
+  "from": 1,
+  "to": 3,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 87,
+  "from": 1,
+  "to": 19,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 55,
+  "from": 1,
+  "to": 13,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 36,
+  "from": 1,
+  "to": 12,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 91,
+  "from": 1,
+  "to": 15,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 92,
+  "from": 1,
+  "to": 21,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 95,
+  "from": 1,
+  "to": 8,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 100,
+  "from": 1,
+  "to": 11,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 101,
+  "from": 1,
+  "to": 11,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 102,
+  "from": 1,
+  "to": 8,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 85,
+  "from": 1,
+  "to": 22,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 86,
+  "from": 1,
+  "to": 17,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 90,
+  "from": 1,
+  "to": 20,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 110,
+  "from": 1,
+  "to": 3,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 113,
+  "from": 1,
+  "to": 5,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 114,
+  "from": 1,
+  "to": 6,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 109,
+  "from": 1,
+  "to": 6,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 108,
+  "from": 1,
+  "to": 3,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 105,
+  "from": 1,
+  "to": 5,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 106,
+  "from": 1,
+  "to": 4,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 107,
+  "from": 1,
+  "to": 7,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 104,
+  "from": 1,
+  "to": 9,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 96,
+  "from": 1,
+  "to": 19,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 98,
+  "from": 1,
+  "to": 8,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 2,
+  "from": 1,
+  "to": 5,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 2,
+  "from": 183,
+  "to": 186,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 13,
+  "from": 28,
+  "to": 29,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 65,
+  "from": 2,
+  "to": 3,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 24,
+  "from": 35,
+  "to": 35,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 49,
+  "from": 10,
+  "to": 13,
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 20,
+  "from": 25,
+  "to": 36,
+  "theme": "L'invocation de Moussa",
+  "reciter": "MaherAlMuaiqly128kbps"
  }
 ]
