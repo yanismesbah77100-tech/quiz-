@@ -552,6 +552,17 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La patience"
+  },
+  {
+   "name": "c0201",
+   "surah": 3,
+   "from": 139,
+   "to": 143,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Ne perdez pas courage",
+   "style": "etoiles-neon",
+   "a_valider": true
   }
  ]
 }

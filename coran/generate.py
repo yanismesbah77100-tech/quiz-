@@ -592,12 +592,12 @@ SPLIT_FR, SPLIT_AR = 150, 20  # au-delà (caractères FR / mots arabes), le vers
 WAQF = "ۖۗۚۛۙۘ"
 
 
-def split_verse(ay):
+def split_verse(ay, split_fr=None, split_ar=None):
     """Découpe un long verset en morceaux plus courts (texte complet, rien n'est retiré ni réécrit).
     Arabe coupé de préférence aux signes de pause (waqf), traduction coupée à la ponctuation
     la plus proche de la même proportion. Renvoie [(ar, fr, part_du_temps), ...]."""
     ar_w, fr = ay["ar"].split(" "), ay["fr"]
-    k = max(math.ceil(len(fr) / SPLIT_FR), math.ceil(len(ar_w) / SPLIT_AR))
+    k = max(math.ceil(len(fr) / (split_fr or SPLIT_FR)), math.ceil(len(ar_w) / (split_ar or SPLIT_AR)))
     if ay.get("basmala") or k <= 1:
         return [(ay["ar"], fr, 1.0)]
     total = sum(len(w) + 1 for w in ar_w)
@@ -608,7 +608,7 @@ def split_verse(ay):
     cuts, last = [], 0
     for j in range(1, k):
         target = j / k
-        cands = [i for i in range(last + 2, len(ar_w) - 2)]
+        cands = [i for i in range(last + (1 if split_ar else 2), len(ar_w) - 2)]
         if not cands:
             break
         def score(i):
@@ -626,9 +626,10 @@ def split_verse(ay):
     for f in fracs[:-1]:
         acc += f
         target = acc * len(fr)
-        cands = [m for m in range(lastc + 15, len(fr) - 15) if fr[m] == " " and fr[m - 1] in ".;:!?»,)"]
+        mg = 15 if not split_fr else 8
+        cands = [m for m in range(lastc + mg, len(fr) - mg) if fr[m] == " " and fr[m - 1] in ".;:!?»,)"]
         strong = [m for m in cands if fr[m - 1] in ".;:!?»" and abs(m - target) < len(fr) * 0.18]
-        pool = strong or cands or [m for m in range(lastc + 15, len(fr) - 15) if fr[m] == " "]
+        pool = strong or cands or [m for m in range(lastc + mg, len(fr) - mg) if fr[m] == " "]
         if not pool:
             break
         m = min(pool, key=lambda m: abs(m - target))
@@ -641,6 +642,7 @@ def split_verse(ay):
 
 
 def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
+    neon_style = cfg.get("style") == "etoiles-neon"
     with tempfile.TemporaryDirectory() as tmp:
         # le tout premier verset démarre sans blanc
         first = items[0]["rec"]
@@ -653,7 +655,13 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
         for i, ay in enumerate(items):
             r = len(ay["rec"]) / SR + GAP_REC
             sounds.append((soften(ay["rec"]), t))
-            parts = split_verse(ay) if "frv" not in ay else [(ay["ar"], ay["fr"], 1.0)]
+            if "frv" in ay:
+                parts = [(ay["ar"], ay["fr"], 1.0)]
+            elif neon_style:
+                import neon
+                parts = split_verse(ay, neon.SPLIT_FR, neon.SPLIT_AR)
+            else:
+                parts = split_verse(ay)
             tp = t
             for j, (pa, pf, fr_) in enumerate(parts):
                 pages.append(dict(ay, ar=pa, fr=pf, nonum=j < len(parts) - 1))
@@ -683,6 +691,9 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             w.setframerate(SR)
             w.writeframes((audio * 32767).astype(np.int16).tobytes())
 
+        if neon_style:
+            render_neon(pages, segs, total, wav, out_path, items[0]["s"])
+            return total
         noir = cfg.get("style") == "noir-halo"
         fade = 0.45 if noir else 0.25  # apparition en fondu doux
         if noir:
@@ -746,6 +757,72 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
     return total
 
 
+def render_neon(pages, segs, total, wav, out_path, seed):
+    """Style « etoiles-neon » : voir coran/neon.py."""
+    sys.path.insert(0, HERE)
+    import neon
+    for pg in pages:
+        w = pg["ar"].split()
+        if not (pg.get("basmala") or pg.get("nonum")):
+            w.append(f"﴿{to_ar_digits(pg['a'])}﴾")
+        pg["words"] = w
+    motifs = neon.choose_motifs(pages)
+    # début de chaque « série » de la même illustration (on ne la redessine pas si elle continue)
+    seg_of = {s[3]: s for s in segs if s[0] == "page"}
+    mstart, prev = {}, None
+    for i in range(len(pages)):
+        if motifs[i] != prev:
+            run = seg_of[i][1] if i in seg_of else 0.0
+        mstart[i] = run
+        prev = motifs[i]
+    bg = neon.StarBackground(seed)
+    cap = cfg_global.get("_caption")
+    tcache, mcache = {}, {}
+    empty = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    proc = subprocess.Popen(
+        ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+         "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-maxrate", "1500k", "-bufsize", "3000k",
+         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_path],
+        stdin=subprocess.PIPE)
+    page_segs = [s for s in segs if s[0] == "page"]
+    si = 0
+    for f in range(int(total * FPS)):
+        tt = f / FPS
+        while si + 1 < len(page_segs) and tt >= page_segs[si + 1][1]:
+            si += 1
+        _, st, dur, idx, _ = page_segs[si]
+        pg = pages[idx]
+        accent = neon.ACCENTS[idx % len(neon.ACCENTS)]
+        # mots arabes colorés au fil de la récitation (proportionnel à la longueur des mots)
+        ws = pg["words"]
+        lens = np.cumsum([len(w) + 1 for w in ws]) / sum(len(w) + 1 for w in ws)
+        prog = (tt - st) / max(0.1, dur * 0.92)
+        n_lit = int(np.searchsorted(lens, prog, side="right")) + (1 if prog > 0.02 else 0)
+        n_lit = min(len(ws), n_lit)
+        key = (idx, n_lit)
+        if key not in tcache:
+            tcache.clear() if len(tcache) > 40 else None
+            tcache[key] = neon.text_layer(F, AR_QURAN, FR_SERIF, FR_SERIF_I, pg, n_lit, accent, cap)
+        frame = bg.frame(tt)
+        p = (tt - mstart[idx]) / 1.4
+        mq = round(tt * 15) / 15 if p >= 1 else tt  # animation lente : 15 im/s suffisent
+        mkey = (motifs[idx], round(min(p, 1.0), 2), mq, accent)
+        if mkey not in mcache:
+            if len(mcache) > 8:
+                mcache.clear()
+            mcache[mkey] = neon.motif_layer(motifs[idx], min(1.0, max(0.0, p)), mq, accent, F, AR_QURAN)
+        frame.alpha_composite(mcache[mkey], (0, neon.MOTIF_Y0))
+        lay = tcache[key]
+        lt = tt - st
+        if lt < 0.3 and tt >= 0.3:
+            lay = Image.blend(empty, lay, lt / 0.3)
+        frame.alpha_composite(lay)
+        proc.stdin.write(frame.convert("RGB").tobytes())
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg a échoué")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--queue")
@@ -796,7 +873,8 @@ def main():
                 for p in (json.load(open(pp, encoding="utf-8")) if os.path.exists(pp) else []):
                     if (p["surah"], p["from"], p["to"]) == (v["surah"], v["from"], v["to"]):
                         theme = p.get("hook")
-            dur = build(items, v["mode"] if cfg.get("spoken_translation", True) else "recit", out, cfg, hook, bg_path, theme)
+            vcfg = dict(cfg, style=v["style"]) if v.get("style") else cfg
+            dur = build(items, v["mode"] if cfg.get("spoken_translation", True) else "recit", out, vcfg, hook, bg_path, theme)
         print(f"ok {out} ({dur:.1f}s, {cfg_global['_reciter']}, versets {items[0]['s']}:{items[0]['a']} -> {items[-1]['s']}:{items[-1]['a']})")
 
 
