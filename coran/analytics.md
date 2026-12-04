@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-04 — ⚠ vidéo « Yunus et le poisson » (01/12) absente des stats → pause de 48 h
+- Metricool la donne « publiée » (https://www.tiktok.com/@lem7710/video/7714259734634745110) mais elle n'apparaît toujours pas dans les stats, alors que « La réponse de 'Issa » (02/12, publiée après) y est (759 vues). Probablement retirée / bloquée par TikTok (ou son retiré). Récitateur : Al-Minshawi (ancien style), pas Maher.
+- Règle appliquée : aucune vidéo programmée dans les 48 h (rien à mettre en brouillon) et PAS de publication aujourd'hui ni demain. Reprise prévue le 06/12 avec c0195 (Az-Zukhruf 67-80, Maher, noir-halo), sauf nouveau problème. Yanis prévenu : vérifier le motif dans TikTok (Profil → ☰ → Paramètres → Statut du compte) et faire appel.
+- Décembre : 2/20 publications (cible du jour 3).
+- Stats 30 j (vues / j'aime / partages) : Nouh 1 221 / 260 / 2 ; Al-Muzzammil 888 / 197 / 2 ; Moussa et Al-Khidr 761 / 50 ; 'Issa 759 / 129 / 1 ; Ibrahim et le feu 742 / 108 / 1 ; Madyan 706 / 95 ; Al-Imran 706 / 96 ; Youssouf parents 705 / 66 ; Adam 689 ; Luqman 672 ; Ya-Sin 668 ; Ta-Ha 641 ; Ibrahim 640 ; Magiciens 603 ; Ibrahim et son fils 563 ; Al-Waqi'a 510 ; Youssouf début 325.
+- Compte : 48 abonnés (02/12, +4 depuis le 30/11). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : toujours vides dans Metricool.
+- Comparaison ancien / nouveau style : pas encore assez de données (0 vidéo noir-halo publiée). Stock prêt : c0195-c0200 (6 vidéos), 64 passages libres.
+
 ## 2026-12-03 — MIGRATION au style « noir-halo » + Maher Al-Muaiqly (demande de Yanis du 02/12)
 - generate.py : nouveau fond HaloBackground (noir profond + halo chaud rouge-orangé très sombre au centre, qui « respire » sur ~10 s), un verset à la fois, arabe blanc en police Amiri Quran (avec ﴿n﴾), traduction Hamidullah en blanc (Amiri, à empattements), fondu doux 0,45 s, petite mention en italique en bas à gauche « Sourate X (v–v) • Maher Al-Muaiqly ». Polices livrées dans coran/fonts (licence OFL). Récitation dès la 1re image.
 - config.json : "style": "noir-halo", récitateur unique Maher Al-Muaiqly (MaherAlMuaiqly128kbps) ; secours si son retiré : Yasser Ad-Dossari puis Mishary Alafasy. ⚠ Historique : en octobre, TikTok avait retiré le son d'une vidéo Maher (c0039) et d'une Dossari (c0036) — à surveiller de près sur les premières vidéos.
