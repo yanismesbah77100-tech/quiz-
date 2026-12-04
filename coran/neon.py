@@ -78,7 +78,12 @@ def text_layer(F, AR_QURAN, FR_SERIF, FR_SERIF_I, page, n_lit, accent, caption):
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d, dg = ImageDraw.Draw(layer), ImageDraw.Draw(glow)
     kw = dict(direction="rtl", language="ar")
-    words = page["words"]
+    words = []
+    for w in page["words"]:  # un signe de pause seul reste collé au mot précédent (sinon cercle pointillé)
+        if words and all(c in "ۖۗۚۛۙۘۜ۝" for c in w):
+            words[-1] += " " + w
+        else:
+            words.append(w)
     for size in (84, 78, 72, 66, 60, 54, 48):
         af = F(AR_QURAN, size)
         lines = ar_lines(d, words, af, W - 160)
@@ -152,9 +157,9 @@ def wrap_lat(d, text, fnt, maxw):
 
 # ---------------------------------------------------------------- illustrations au néon
 MOTIFS = [
-    ("balance", r"just|injust|balance|pes[ée]|poids|compte|r[ée]tribu|jug|[ée]quit"),
-    ("feu", r"\bfeu|enfer|br[ûu]l|flamm|fournaise|châtiment|chatiment|tourment"),
     ("lanternes", r"paradis|jardin|martyr|r[ée]compens|d[ée]lice|f[ée]licit|honor|demeure"),
+    ("feu", r"\bfeu|enfer|br[ûu]l|flamm|fournaise|châtiment|chatiment|tourment"),
+    ("balance", r"\bjuste|injust|balance|pes[ée]e|poids|r[ée]tribu|\bjug|[ée]quit"),
     ("escalier", r"[ée]lev|sup[ée]rieur|degr[ée]|mont[ée]|rang|haut"),
     ("roue", r"\bjours?\b|\bnuits?\b|altern|soleil|lune|ann[ée]es|matin|soir|aube"),
     ("pluie", r"pluie|\beaux?\b|nuage|vents?\b|orage|tonnerre"),

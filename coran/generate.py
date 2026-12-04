@@ -592,7 +592,7 @@ SPLIT_FR, SPLIT_AR = 150, 20  # au-delà (caractères FR / mots arabes), le vers
 WAQF = "ۖۗۚۛۙۘ"
 
 
-def split_verse(ay, split_fr=None, split_ar=None):
+def split_verse(ay, split_fr=None, split_ar=None, waqf_only=False):
     """Découpe un long verset en morceaux plus courts (texte complet, rien n'est retiré ni réécrit).
     Arabe coupé de préférence aux signes de pause (waqf), traduction coupée à la ponctuation
     la plus proche de la même proportion. Renvoie [(ar, fr, part_du_temps), ...]."""
@@ -609,6 +609,9 @@ def split_verse(ay, split_fr=None, split_ar=None):
     for j in range(1, k):
         target = j / k
         cands = [i for i in range(last + (1 if split_ar else 2), len(ar_w) - 2)]
+        if waqf_only:  # on ne coupe qu'aux pauses marquées dans le texte (le sens reste aligné avec la traduction)
+            cands = [i for i in cands if any(c in ar_w[i] for c in WAQF) or (i + 1 < len(ar_w) and ar_w[i + 1] in WAQF)]
+            cands = [i for i in cands if i + 1 not in cuts and (i + 2) not in cuts]
         if not cands:
             break
         def score(i):
@@ -659,7 +662,9 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
                 parts = [(ay["ar"], ay["fr"], 1.0)]
             elif neon_style:
                 import neon
-                parts = split_verse(ay, neon.SPLIT_FR, neon.SPLIT_AR)
+                parts = split_verse(ay, neon.SPLIT_FR, neon.SPLIT_AR, waqf_only=True)
+                if len(parts) == 1:
+                    parts = split_verse(ay)  # pas de pause marquée : découpage habituel (versets longs seulement)
             else:
                 parts = split_verse(ay)
             tp = t
@@ -762,7 +767,12 @@ def render_neon(pages, segs, total, wav, out_path, seed):
     sys.path.insert(0, HERE)
     import neon
     for pg in pages:
-        w = pg["ar"].split()
+        w = []
+        for x in pg["ar"].split():  # signe de pause seul : collé au mot précédent
+            if w and all(c in "ۖۗۚۛۙۘۜ\u06dd" for c in x):
+                w[-1] += " " + x
+            else:
+                w.append(x)
         if not (pg.get("basmala") or pg.get("nonum")):
             w.append(f"﴿{to_ar_digits(pg['a'])}﴾")
         pg["words"] = w
