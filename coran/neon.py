@@ -19,8 +19,9 @@ from PIL import Image, ImageDraw, ImageFilter
 W, H = 1080, 1920
 ACCENTS = [(255, 214, 120), (120, 220, 255), (190, 165, 255), (130, 240, 180), (255, 140, 170)]
 WHITE = (255, 255, 255)
-TEXT_TOP = 430          # haut du bloc texte
-MOTIF_Y0, MOTIF_H = 1000, 560   # zone de l'illustration
+TEXT_TOP = 400
+TEXT_BOTTOM = 1030          # haut du bloc texte
+MOTIF_Y0, MOTIF_H = 1070, 520   # zone de l'illustration
 GROUND_Y = 1530        # ligne d'horizon lumineuse (coordonnée écran)
 SPLIT_FR, SPLIT_AR = 85, 9  # morceaux plus courts que le style noir-halo
 
@@ -84,10 +85,12 @@ def text_layer(F, AR_QURAN, FR_SERIF, FR_SERIF_I, page, n_lit, accent, caption):
             words[-1] += " " + w
         else:
             words.append(w)
-    for size in (84, 78, 72, 66, 60, 54, 48):
-        af = F(AR_QURAN, size)
+    fr = page["fr"]
+    for size, fs in ((84, 42), (78, 40), (72, 38), (66, 36), (60, 34), (56, 32), (52, 30), (48, 28)):
+        af, ff = F(AR_QURAN, size), F(FR_SERIF, fs)
         lines = ar_lines(d, words, af, W - 160)
-        if len(lines) <= 3:
+        fl = wrap_lat(d, fr, ff, W - 180)
+        if TEXT_TOP + len(lines) * int(size * 1.9) + 18 + len(fl) * int(fs * 1.4) <= TEXT_BOTTOM:
             break
     lh = int(size * 1.9)
     sp = d.textlength(" ", font=af, **kw) or size * 0.25
@@ -108,12 +111,6 @@ def text_layer(F, AR_QURAN, FR_SERIF, FR_SERIF_I, page, n_lit, accent, caption):
             x -= sp
         y += lh
     # traduction
-    fr = page["fr"]
-    for fs in (42, 39, 36, 33, 30):
-        ff = F(FR_SERIF, fs)
-        fl = wrap_lat(d, fr, ff, W - 180)
-        if len(fl) <= 3:
-            break
     y += 18
     flh = int(fs * 1.4)
     for line in fl:

@@ -574,6 +574,18 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Ne perdez pas courage",
    "style": "etoiles-neon",
+   "a_valider": true,
+   "ancien_style": true
+  },
+  {
+   "name": "c0203",
+   "surah": 3,
+   "from": 139,
+   "to": 143,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Ne perdez pas courage",
+   "style": "etoiles-neon",
    "a_valider": true
   }
  ]
