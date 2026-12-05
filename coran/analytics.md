@@ -2,6 +2,10 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-05 (suite) — style original « scene-vivante » (Yanis : « fais mieux, cherche une originalité »)
+- Concept : UN seul paysage lumineux (crépuscule, soleil, montagnes, mer, étoiles) qui se transforme au rythme des versets. Chaque événement se déclenche quand le mot apparaît dans la traduction affichée (coran/scene.py) : soleil qui s'enroule et s'éteint, étoiles qui tombent, montagnes en poussière, mer qui s'embrase, pages qui s'ouvrent, ciel qui se déchire, braises, lanternes du Paradis, tout s'efface (« chaque âme saura »), planètes, nuit, puis l'aube qui se lève jusqu'à la fin.
+- Test : c0205 Sourate At-Takwir en entier (1-29), Maher, 1 min 45. Les 15 événements se sont déclenchés dans l'ordre, au bon verset. En attente de l'avis de Yanis ("a_valider"). Série possible avec la même mécanique : Al-Infitar, Al-Inshiqaq, Az-Zalzala, Al-Qari'a.
+
 ## 2026-12-05 — nouveau style « etoiles-neon » préparé (modèle envoyé par Yanis : Al-Imran 139-140 de @cj.v1ce, 54 s)
 - Modèle : fond noir étoilé, court morceau de verset en haut avec mots colorés, traduction juste dessous, petite animation au trait lumineux qui illustre le sens (escalier, balance, roue jour/nuit, lanternes, « الله » entouré de particules), personnages en bâtonnets.
 - Fait : coran/neon.py + option "style": "etoiles-neon" par vidéo dans queue.json. Découpage uniquement aux pauses marquées du texte arabe (le français reste aligné), mots arabes colorés au fil de la récitation, « Allah » en doré dans la traduction, 14 illustrations choisies selon les mots de la traduction. Sans personnages.
