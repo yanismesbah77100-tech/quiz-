@@ -35,7 +35,7 @@ class StarBackground:
         # voile très léger bleuté au centre (profondeur), quasi noir
         g = np.exp(-(((x - W / 2) / (W * 0.8)) ** 2 + ((y - H * 0.5) / (H * 0.6)) ** 2))
         base += g[..., None] * np.array([6, 7, 14], np.float32)
-        self.base = Image.fromarray(np.clip(base + 2, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+        self.base = Image.fromarray(np.clip(base + 2, 0, 255).astype(np.uint8), "RGB")
         self.dots = [(rnd.uniform(0, W), rnd.uniform(0, H), rnd.choice([1.2, 1.6, 2.2]), rnd.uniform(0, 6.28),
                       rnd.uniform(0.3, 1.1)) for _ in range(170)]
         self.sparks = [(rnd.uniform(60, W - 60), rnd.uniform(150, H - 300), rnd.uniform(9, 16), rnd.uniform(0, 6.28),
@@ -43,7 +43,7 @@ class StarBackground:
 
     def frame(self, t):
         img = self.base.copy()
-        d = ImageDraw.Draw(img)
+        d = ImageDraw.Draw(img, "RGBA")  # sur une image RGB : l'opacité des étoiles est bien respectée
         for x, y, r, ph, sp in self.dots:
             a = int(70 + 120 * (0.5 + 0.5 * math.sin(t * sp + ph)))
             d.ellipse((x - r, y - r, x + r, y + r), fill=(235, 240, 255, a))
@@ -54,7 +54,7 @@ class StarBackground:
             d.line((x - L, y, x + L, y), fill=(255, 255, 255, a), width=2)
             d.line((x, y - L, x, y + L), fill=(255, 255, 255, a), width=2)
             d.ellipse((x - 2.5, y - 2.5, x + 2.5, y + 2.5), fill=(255, 255, 255, 255))
-        return img
+        return img.convert("RGBA")
 
 
 # ---------------------------------------------------------------- texte

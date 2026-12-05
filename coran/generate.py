@@ -645,7 +645,7 @@ def split_verse(ay, split_fr=None, split_ar=None, waqf_only=False):
 
 
 def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
-    neon_style = cfg.get("style") == "etoiles-neon"
+    neon_style = cfg.get("style") in ("etoiles-neon", "scene-vivante")
     with tempfile.TemporaryDirectory() as tmp:
         # le tout premier verset démarre sans blanc
         first = items[0]["rec"]
@@ -697,7 +697,7 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             w.writeframes((audio * 32767).astype(np.int16).tobytes())
 
         if neon_style:
-            render_neon(pages, segs, total, wav, out_path, items[0]["s"])
+            render_neon(pages, segs, total, wav, out_path, items[0]["s"], scene_mode=cfg.get("style") == "scene-vivante")
             return total
         noir = cfg.get("style") == "noir-halo"
         fade = 0.45 if noir else 0.25  # apparition en fondu doux
@@ -762,7 +762,7 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
     return total
 
 
-def render_neon(pages, segs, total, wav, out_path, seed):
+def render_neon(pages, segs, total, wav, out_path, seed, scene_mode=False):
     """Style « etoiles-neon » : voir coran/neon.py."""
     sys.path.insert(0, HERE)
     import neon
@@ -785,7 +785,13 @@ def render_neon(pages, segs, total, wav, out_path, seed):
             run = seg_of[i][1] if i in seg_of else 0.0
         mstart[i] = run
         prev = motifs[i]
-    bg = neon.StarBackground(seed)
+    if scene_mode:  # style « scene-vivante » : un seul paysage qui réagit au texte (coran/scene.py)
+        import scene
+        starts = [seg_of[i][1] if i in seg_of else 0.0 for i in range(len(pages))]
+        bg = scene.Scene(scene.find_events(pages, starts), seed)
+        print("événements :", {k: round(v, 1) for k, v in sorted(bg.ev.items(), key=lambda x: x[1])})
+    else:
+        bg = neon.StarBackground(seed)
     cap = cfg_global.get("_caption")
     tcache, mcache = {}, {}
     empty = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -803,6 +809,8 @@ def render_neon(pages, segs, total, wav, out_path, seed):
         _, st, dur, idx, _ = page_segs[si]
         pg = pages[idx]
         accent = neon.ACCENTS[idx % len(neon.ACCENTS)]
+        if scene_mode:
+            accent = scene.ACCENT.get(bg.mood(st + 0.5), (255, 214, 120))
         # mots arabes colorés au fil de la récitation (proportionnel à la longueur des mots)
         ws = pg["words"]
         lens = np.cumsum([len(w) + 1 for w in ws]) / sum(len(w) + 1 for w in ws)
@@ -817,11 +825,14 @@ def render_neon(pages, segs, total, wav, out_path, seed):
         p = (tt - mstart[idx]) / 1.4
         mq = round(tt * 15) / 15 if p >= 1 else tt  # animation lente : 15 im/s suffisent
         mkey = (motifs[idx], round(min(p, 1.0), 2), mq, accent)
-        if mkey not in mcache:
+        if scene_mode:
+            pass
+        elif mkey not in mcache:
             if len(mcache) > 8:
                 mcache.clear()
             mcache[mkey] = neon.motif_layer(motifs[idx], min(1.0, max(0.0, p)), mq, accent, F, AR_QURAN)
-        frame.alpha_composite(mcache[mkey], (0, neon.MOTIF_Y0))
+        if not scene_mode:
+            frame.alpha_composite(mcache[mkey], (0, neon.MOTIF_Y0))
         lay = tcache[key]
         lt = tt - st
         if lt < 0.3 and tt >= 0.3:
