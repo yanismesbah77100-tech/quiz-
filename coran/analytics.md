@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-05 (matin) — point quotidien
+- Publication : aucune (fin de la pause de 48 h décidée le 04/12 après l'absence de « Yunus et le poisson » dans les stats). Reprise le 06/12 avec c0195 (Az-Zukhruf 67-80, Maher, noir-halo). Décembre : 2/20 (cible du jour 4).
+- Statuts Metricool : 01/12 et 02/12 « publiées », aucune erreur, rien de programmé. Yunus (01/12) toujours absent des stats → ne pas republier.
+- Stats 30 j identiques à hier (Metricool n'a rien après le 02/12) : Nouh 1 221 ; Al-Muzzammil 888 ; Moussa et Al-Khidr 761 ; 'Issa 759 / 129 j'aime ; Ibrahim et le feu 742 ; Madyan 706 ; Al-Imran 706 ; Youssouf parents 705 ; Adam 689 ; Luqman 672 ; Ya-Sin 668 ; Ta-Ha 641 ; Ibrahim 640 ; Magiciens 603 ; Ibrahim et son fils 563 ; Al-Waqi'a 510.
+- Compte : 48 abonnés (02/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : toujours vides.
+- Ancien / nouveau style : pas encore assez de données (0 vidéo noir-halo publiée). Aucun changement. Stock : c0195-c0200 (6 prêtes), 63 passages libres.
+
 ## 2026-12-05 (suite) — style original « scene-vivante » (Yanis : « fais mieux, cherche une originalité »)
 - Concept : UN seul paysage lumineux (crépuscule, soleil, montagnes, mer, étoiles) qui se transforme au rythme des versets. Chaque événement se déclenche quand le mot apparaît dans la traduction affichée (coran/scene.py) : soleil qui s'enroule et s'éteint, étoiles qui tombent, montagnes en poussière, mer qui s'embrase, pages qui s'ouvrent, ciel qui se déchire, braises, lanternes du Paradis, tout s'efface (« chaque âme saura »), planètes, nuit, puis l'aube qui se lève jusqu'à la fin.
 - Test : c0205 Sourate At-Takwir en entier (1-29), Maher, 1 min 45. Les 15 événements se sont déclenchés dans l'ordre, au bon verset. En attente de l'avis de Yanis ("a_valider"). Série possible avec la même mécanique : Al-Infitar, Al-Inshiqaq, Az-Zalzala, Al-Qari'a.
