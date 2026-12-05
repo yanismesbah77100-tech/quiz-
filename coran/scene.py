@@ -182,7 +182,7 @@ class Scene:
         if dawn is not None:
             k = _e(dawn / 7)
             R = 120
-            cy = HORIZON + 60 - 150 * k
+            cy = HORIZON + 60 - 150 * k - min(260, 4 * max(0, dawn - 7))  # puis il continue de monter doucement
             g.ellipse((sx - R * 2.6, cy - R * 2.6, sx + R * 2.6, cy + R * 2.6), fill=(255, 200, 110, int(70 * k)))
             d.ellipse((sx - R, cy - R, sx + R, cy + R), fill=(255, 215, 140, int(255 * k)))
             for j in range(16):  # rayons
@@ -190,6 +190,17 @@ class Scene:
                 L = 220 + 60 * math.sin(t * 1.5 + j)
                 g.line((sx + 140 * math.cos(a), cy + 140 * math.sin(a), sx + L * 1.6 * math.cos(a), cy + L * 1.6 * math.sin(a)),
                        fill=(255, 210, 130, int(120 * k)), width=4)
+
+        # après l'aube : poussière dorée qui monte lentement (la scène reste vivante jusqu'à la fin)
+        if dawn is not None:
+            k = _e((dawn - 3) / 4)
+            for x, ph, sp, r in self.embers[:60]:
+                y = HORIZON - ((t * sp * 0.35 + ph * 900) % 1100)
+                xx = x + 25 * math.sin(t * 0.5 + ph * 10)
+                al = int(170 * k * (0.5 + 0.5 * math.sin(t * 1.5 + ph * 20)))
+                if al > 2:
+                    g.ellipse((xx - r * 2, y - r * 2, xx + r * 2, y + r * 2), fill=(255, 210, 140, al // 2))
+                    d.ellipse((xx - r * 0.8, y - r * 0.8, xx + r * 0.8, y + r * 0.8), fill=(255, 235, 190, al))
 
         # --- planètes qui gravitent puis se cachent
         pl = self.since("planetes", t)

@@ -597,6 +597,18 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Quand le soleil sera obscurci",
    "style": "scene-vivante",
+   "a_valider": true,
+   "ancien_style": true
+  },
+  {
+   "name": "c0205",
+   "surah": 81,
+   "from": 1,
+   "to": 29,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Quand le soleil sera obscurci",
+   "style": "scene-vivante",
    "a_valider": true
   }
  ]
