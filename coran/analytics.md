@@ -2,6 +2,11 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-05 — nouveau style « etoiles-neon » préparé (modèle envoyé par Yanis : Al-Imran 139-140 de @cj.v1ce, 54 s)
+- Modèle : fond noir étoilé, court morceau de verset en haut avec mots colorés, traduction juste dessous, petite animation au trait lumineux qui illustre le sens (escalier, balance, roue jour/nuit, lanternes, « الله » entouré de particules), personnages en bâtonnets.
+- Fait : coran/neon.py + option "style": "etoiles-neon" par vidéo dans queue.json. Découpage uniquement aux pauses marquées du texte arabe (le français reste aligné), mots arabes colorés au fil de la récitation, « Allah » en doré dans la traduction, 14 illustrations choisies selon les mots de la traduction. Sans personnages.
+- Test : c0203 (Al-Imran 139-144, Maher, 1 min 24), en attente de l'avis de Yanis ("a_valider" : jamais publiée automatiquement). c0201/c0202 = essais intermédiaires, écartés.
+
 ## 2026-12-04 — ⚠ vidéo « Yunus et le poisson » (01/12) absente des stats → pause de 48 h
 - Metricool la donne « publiée » (https://www.tiktok.com/@lem7710/video/7714259734634745110) mais elle n'apparaît toujours pas dans les stats, alors que « La réponse de 'Issa » (02/12, publiée après) y est (759 vues). Probablement retirée / bloquée par TikTok (ou son retiré). Récitateur : Al-Minshawi (ancien style), pas Maher.
 - Règle appliquée : aucune vidéo programmée dans les 48 h (rien à mettre en brouillon) et PAS de publication aujourd'hui ni demain. Reprise prévue le 06/12 avec c0195 (Az-Zukhruf 67-80, Maher, noir-halo), sauf nouveau problème. Yanis prévenu : vérifier le motif dans TikTok (Profil → ☰ → Paramètres → Statut du compte) et faire appel.
