@@ -738,5 +738,18 @@
   "compte": "lem7710",
   "long": false,
   "reciter": "Mishary Alafasy"
+ },
+ {
+  "video": "c0195",
+  "surah": 43,
+  "from": 67,
+  "to": 80,
+  "date": "2026-12-06T18:00:00+01:00",
+  "metricool_id": 456088644,
+  "title": "Sourate Az-Zukhruf (67-80) | Maher Al-Muaiqly | Le Jour du Jugement",
+  "compte": "lem7710",
+  "long": true,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo"
  }
 ]

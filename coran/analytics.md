@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-06 — point quotidien (reprise après la pause)
+- Publication : c0195 Az-Zukhruf 67-80 (Maher Al-Muaiqly, noir-halo, longue 1 min 59) programmée aujourd'hui 18:00 (soir pour une longue ; 10:00 déjà trop proche), id 456088644. Vidéo vérifiée (fond noir + halo, arabe et français lisibles, mention en bas, son dès le début, finit à 43:80). Décembre : 3/20 (cible du jour 4).
+- 1re vidéo Maher depuis la migration : surveiller dès demain que le son n'est pas retiré (déjà arrivé en octobre sur une vidéo Maher).
+- Statuts : 01/12 et 02/12 « publiées », aucune erreur. Yunus (01/12) toujours absent des stats → ne pas republier.
+- Stats 30 j : inchangées (Metricool n'a rien après le 02/12). Nouh 1 221 ; Al-Muzzammil 888 ; Moussa et Al-Khidr 761 ; 'Issa 759 ; Ibrahim et le feu 742.
+- Compte : 48 abonnés (02/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : toujours vides.
+- Ancien / nouveau style : pas encore assez de données. Aucun changement. Stock : c0196-c0200 (5 prêtes), 63 passages libres.
+
 ## 2026-12-05 (matin) — point quotidien
 - Publication : aucune (fin de la pause de 48 h décidée le 04/12 après l'absence de « Yunus et le poisson » dans les stats). Reprise le 06/12 avec c0195 (Az-Zukhruf 67-80, Maher, noir-halo). Décembre : 2/20 (cible du jour 4).
 - Statuts Metricool : 01/12 et 02/12 « publiées », aucune erreur, rien de programmé. Yunus (01/12) toujours absent des stats → ne pas republier.
