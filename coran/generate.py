@@ -322,17 +322,19 @@ def layout_noir(pages, idx):
     a = pages[idx]
     ar = a["ar"] if (a.get("basmala") or a.get("nonum")) else f"{a['ar']} ﴿{to_ar_digits(a['a'])}﴾"
     fr = a["fr"]
-    top, bottom = 360, 1400
-    for size in (92, 86, 80, 74, 68, 62, 56, 50, 46, 42):
+    # 06/12 (Yanis : « texte trop gros ») : tailles réduites et marges larges pour rester
+    # dans la zone visible de TikTok (boutons à droite, légende en bas)
+    top, bottom = 430, 1330
+    for size in (66, 62, 58, 54, 50, 46, 42, 38):
         af = F(AR_QURAN, size)
-        al = wrap(d, ar, af, W - 150, rtl=True)
+        al = wrap(d, ar, af, W - 300, rtl=True)
         alh = int(size * 1.85)
         if len(al) * alh <= (bottom - top) * 0.60:
             break
-    gap = 70
-    for fsize in (46, 43, 40, 37, 34, 31, 28, 26):
+    gap = 50
+    for fsize in (38, 36, 34, 32, 30, 28, 26, 24):
         ff = F(FR_SERIF, fsize)
-        fl = wrap(d, fr, ff, W - 170)
+        fl = wrap(d, fr, ff, W - 320)
         flh = int(fsize * 1.38)
         if len(al) * alh + gap + len(fl) * flh <= bottom - top:
             break
@@ -342,9 +344,9 @@ def layout_noir(pages, idx):
     text_block(d, fl, ff, y + gap, flh, (236, 232, 226))
     cap = cfg_global.get("_caption")
     if cap:
-        cf = F(FR_SERIF_I, 31)
+        cf = F(FR_SERIF_I, 28)
         l, t, r, b = d.textbbox((0, 0), cap, font=cf)
-        d.text((64 - l, 1478 - t), cap, font=cf, fill=(215, 205, 192, 190))
+        d.text((70 - l, 1400 - t), cap, font=cf, fill=(215, 205, 192, 190))
     return layer
 
 
