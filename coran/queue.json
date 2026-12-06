@@ -624,7 +624,8 @@
    "to": 80,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Le Jour du Jugement"
+   "hook": "Le Jour du Jugement",
+   "ancien_style": true
   },
   {
    "name": "c0207",
@@ -633,7 +634,8 @@
    "to": 37,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Le Jour du Jugement"
+   "hook": "Le Jour du Jugement",
+   "ancien_style": true
   },
   {
    "name": "c0208",
@@ -642,7 +644,8 @@
    "to": 83,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "La résurrection"
+   "hook": "La résurrection",
+   "ancien_style": true
   },
   {
    "name": "c0209",
@@ -651,7 +654,8 @@
    "to": 35,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "La mort et le Jugement"
+   "hook": "La mort et le Jugement",
+   "ancien_style": true
   },
   {
    "name": "c0210",
@@ -660,10 +664,66 @@
    "to": 78,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Les deux jardins"
+   "hook": "Les deux jardins",
+   "ancien_style": true
   },
   {
    "name": "c0211",
+   "surah": 2,
+   "from": 152,
+   "to": 157,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La patience",
+   "ancien_style": true
+  },
+  {
+   "name": "c0212",
+   "surah": 43,
+   "from": 67,
+   "to": 80,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0213",
+   "surah": 69,
+   "from": 13,
+   "to": 37,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0214",
+   "surah": 36,
+   "from": 77,
+   "to": 83,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La résurrection"
+  },
+  {
+   "name": "c0215",
+   "surah": 50,
+   "from": 16,
+   "to": 35,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La mort et le Jugement"
+  },
+  {
+   "name": "c0216",
+   "surah": 55,
+   "from": 46,
+   "to": 78,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Les deux jardins"
+  },
+  {
+   "name": "c0217",
    "surah": 2,
    "from": 152,
    "to": 157,

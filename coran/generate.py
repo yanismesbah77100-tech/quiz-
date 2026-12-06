@@ -327,14 +327,14 @@ def layout_noir(pages, idx):
     top, bottom = 430, 1330
     for size in (66, 62, 58, 54, 50, 46, 42, 38):
         af = F(AR_QURAN, size)
-        al = wrap(d, ar, af, W - 300, rtl=True)
+        al = wrap(d, ar, af, W - 440, rtl=True)
         alh = int(size * 1.85)
         if len(al) * alh <= (bottom - top) * 0.60:
             break
     gap = 50
     for fsize in (38, 36, 34, 32, 30, 28, 26, 24):
         ff = F(FR_SERIF, fsize)
-        fl = wrap(d, fr, ff, W - 320)
+        fl = wrap(d, fr, ff, W - 460)
         flh = int(fsize * 1.38)
         if len(al) * alh + gap + len(fl) * flh <= bottom - top:
             break
@@ -346,7 +346,7 @@ def layout_noir(pages, idx):
     if cap:
         cf = F(FR_SERIF_I, 28)
         l, t, r, b = d.textbbox((0, 0), cap, font=cf)
-        d.text((70 - l, 1400 - t), cap, font=cf, fill=(215, 205, 192, 190))
+        d.text((130 - l, 1400 - t), cap, font=cf, fill=(215, 205, 192, 190))
     return layer
 
 
