@@ -2,6 +2,10 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-06 (fin d'après-midi) — marges encore plus larges (Yanis : « pas gêné par les touches sur le côté ? »)
+- Sur les téléphones allongés, TikTok recadre les côtés (~95 px de chaque côté) : la colonne de boutons arrive vers x 880. Texte arabe limité à 640 px de large, traduction 620 px (x ≈ 220-860), mention en bas décalée à x 130. Vérifié avec une maquette des zones TikTok.
+- c0206-c0211 marquées "ancien_style", refaites en c0212-c0217. Post de 18:00 = c0212 (id Metricool 456507190).
+
 ## 2026-12-06 (après-midi) — texte plus petit (demande de Yanis : « trop gros, sur TikTok les gens le verront mal »)
 - generate.py (layout_noir) : arabe 92 → 66 px max, traduction 46 → 38 px max, marges larges (texte dans 780-830 px au centre), bloc entre y 430 et 1330, mention en bas remontée à y 1400 (28 px) → rien sous les boutons TikTok à droite ni sous la légende en bas.
 - c0195-c0200 (ancienne taille) marquées "ancien_style" ; refaites en c0206-c0211 (mêmes passages, même ordre). Le post de 18:00 utilise maintenant c0206 (id Metricool 456470963).
