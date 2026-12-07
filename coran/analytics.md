@@ -2,6 +2,12 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-07 — point quotidien
+- Publication : c0213 Al-Haqqa 13-37 (Maher Al-Muaiqly, noir-halo, longue 2 min 06) programmée aujourd'hui 18:00 (meilleure heure du jour, soir pour une longue), id 457239413. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 4/20 (cible du jour 5).
+- Statuts : 01/12, 02/12 et 06/12 (Az-Zukhruf, 1re Maher noir-halo) « publiées », aucune erreur. Az-Zukhruf pas encore dans les stats (Metricool n'a rien après le 02/12) → son à surveiller.
+- Stats 30 j inchangées : Nouh 1 224 ; Al-Muzzammil 888 ; 'Issa 767 ; Moussa et Al-Khidr 765 ; Ibrahim et le feu 747. Compte : 47 abonnés (05/12). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides.
+- Ancien / nouveau style : pas encore assez de données (1 seule vidéo noir-halo publiée). Aucun changement. Stock : c0214-c0217 (4 prêtes) → génération de 3 de plus lancée ; 63 passages libres.
+
 ## 2026-12-06 (fin d'après-midi) — marges encore plus larges (Yanis : « pas gêné par les touches sur le côté ? »)
 - Sur les téléphones allongés, TikTok recadre les côtés (~95 px de chaque côté) : la colonne de boutons arrive vers x 880. Texte arabe limité à 640 px de large, traduction 620 px (x ≈ 220-860), mention en bas décalée à x 130. Vérifié avec une maquette des zones TikTok.
 - c0206-c0211 marquées "ancien_style", refaites en c0212-c0217. Post de 18:00 = c0212 (id Metricool 456507190).

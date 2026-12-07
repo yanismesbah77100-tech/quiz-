@@ -495,7 +495,7 @@
    "to": 120,
    "mode": "recit",
    "reciter": "Alafasy_128kbps",
-   "hook": "La réponse de 'Issa",
+   "hook": "La r\u00e9ponse de 'Issa",
    "name": "c0170",
    "remplace": "c0168"
   },
@@ -526,7 +526,7 @@
    "to": 83,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "La résurrection",
+   "hook": "La r\u00e9surrection",
    "ancien_style": true
   },
   {
@@ -644,7 +644,7 @@
    "to": 83,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "La résurrection",
+   "hook": "La r\u00e9surrection",
    "ancien_style": true
   },
   {
@@ -702,7 +702,7 @@
    "to": 83,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "La résurrection"
+   "hook": "La r\u00e9surrection"
   },
   {
    "name": "c0215",
@@ -730,6 +730,33 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La patience"
+  },
+  {
+   "name": "c0218",
+   "surah": 12,
+   "from": 88,
+   "to": 98,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le pardon de Youssouf"
+  },
+  {
+   "name": "c0219",
+   "surah": 39,
+   "from": 68,
+   "to": 75,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0220",
+   "surah": 3,
+   "from": 42,
+   "to": 47,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'annonce faite \u00e0 Maryam"
   }
  ]
 }
