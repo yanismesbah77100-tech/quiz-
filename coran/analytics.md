@@ -2,6 +2,12 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-08 — point quotidien
+- Publication : c0214 Ya-Sin 77-83 (Maher Al-Muaiqly, noir-halo, courte 1 min 07) programmée aujourd'hui 10:00 (meilleur créneau du jour : 10 h = 1136, 18 h = 1119), id 458875746. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 5/20 (cible du jour 6).
+- Statuts : 01/12, 02/12, 06/12 (Az-Zukhruf) et 07/12 (Al-Haqqa) « publiées », aucune erreur. Les deux vidéos noir-halo ne sont toujours pas dans les stats Metricool (rien après le 02/12) → retard de Metricool probable, à surveiller.
+- Stats 30 j inchangées : Nouh 1 224 vues ; Al-Muzzammil 888 ; 'Issa 767 ; Moussa et Al-Khidr 765 ; Ibrahim et le feu 747. Compte : 47 abonnés (05/12). Temps moyen regardé, % jusqu'au bout, sexe, pays : vides.
+- Ancien / nouveau style : pas encore assez de données (2 vidéos noir-halo publiées, sans stats). Aucun changement. Stock : c0215-c0220 (6 prêtes) ; 60 passages libres.
+
 ## 2026-12-07 — point quotidien
 - Publication : c0213 Al-Haqqa 13-37 (Maher Al-Muaiqly, noir-halo, longue 2 min 06) programmée aujourd'hui 18:00 (meilleure heure du jour, soir pour une longue), id 457239413. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 4/20 (cible du jour 5).
 - Statuts : 01/12, 02/12 et 06/12 (Az-Zukhruf, 1re Maher noir-halo) « publiées », aucune erreur. Az-Zukhruf pas encore dans les stats (Metricool n'a rien après le 02/12) → son à surveiller.
