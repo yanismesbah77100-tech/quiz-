@@ -777,5 +777,18 @@
   "long": false,
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo"
+ },
+ {
+  "video": "c0215",
+  "surah": 50,
+  "from": 16,
+  "to": 35,
+  "date": "2026-12-09T18:00:00+01:00",
+  "metricool_id": 460359566,
+  "title": "Sourate Qaf (16-35) | Maher Al-Muaiqly | La mort et le Jugement",
+  "compte": "lem7710",
+  "long": true,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo"
  }
 ]

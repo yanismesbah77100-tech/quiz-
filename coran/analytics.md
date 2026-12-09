@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-09 — point quotidien
+- Publication : c0215 Qaf 16-35 (Maher Al-Muaiqly, noir-halo, longue 2 min 23) programmée aujourd'hui 18:00 (soir pour une longue ; 10 h = 1432, 18 h = 1386), id 460359566. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 6/20 (cible du jour 6).
+- Statuts : 01/12, 02/12, 06/12, 07/12 et 08/12 « publiées », aucune erreur.
+- ⚠ Stats Metricool toujours bloquées au 02/12 (aucune vidéo après, compte : dernier relevé 05/12, 47 abonnés). Les 3 vidéos noir-halo n'y sont pas, mais aucune vidéo d'après le 02/12 n'y est → retard de Metricool plutôt que blocage. À vérifier par Yanis directement dans TikTok.
+- Stats 30 j inchangées : Nouh 1 224 vues ; Al-Muzzammil 888 ; 'Issa 767 ; Moussa et Al-Khidr 765 ; Ibrahim et le feu 747. Temps moyen regardé, % jusqu'au bout, sexe, pays : vides.
+- Ancien / nouveau style : pas encore assez de données. Aucun changement. Stock : c0216-c0220 (5 prêtes) ; 60 passages libres.
+
 ## 2026-12-08 — point quotidien
 - Publication : c0214 Ya-Sin 77-83 (Maher Al-Muaiqly, noir-halo, courte 1 min 07) programmée aujourd'hui 10:00 (meilleur créneau du jour : 10 h = 1136, 18 h = 1119), id 458875746. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 5/20 (cible du jour 6).
 - Statuts : 01/12, 02/12, 06/12 (Az-Zukhruf) et 07/12 (Al-Haqqa) « publiées », aucune erreur. Les deux vidéos noir-halo ne sont toujours pas dans les stats Metricool (rien après le 02/12) → retard de Metricool probable, à surveiller.
