@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-10 — ⚠ « Al-Haqqa 13-37 » (07/12) absente des stats → pause de 48 h
+- Les stats Metricool sont reparties : Az-Zukhruf 67-80 (06/12) 749 vues / 139 j'aime (18,6 %) / 2 partages ; Ya-Sin 77-83 (08/12) 585 vues / 67 j'aime (11,5 %). Mais Al-Haqqa 13-37 (07/12, Maher, noir-halo, https://www.tiktok.com/@lem7710/video/7716614371111095574) n'y est PAS alors que la vidéo du lendemain y est → probablement bloquée / retirée par TikTok (ou son retiré). Qaf 16-35 (09/12 18:00) pas encore dans les stats (trop récente, à vérifier demain).
+- Metricool donne toutes les vidéos « publiées », aucune erreur. Impossible de vérifier TikTok directement d'ici.
+- Règle appliquée : rien de programmé dans les 48 h (rien à mettre en brouillon) ; PAS de publication aujourd'hui ni demain, reprise prévue le 12/12 avec c0216 (Ar-Rahman 46-78). Yanis prévenu (motif dans TikTok + appel). Ne jamais republier Al-Haqqa 13-37.
+- Les 2 autres vidéos Maher ont gardé leur son → pas de changement de récitateur pour l'instant.
+- Décembre : 6/20 (cible du jour 7). Compte : 47 abonnés (08/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Ancien / nouveau style : pas encore assez de données (2 vidéos noir-halo avec stats). Premier signe : Az-Zukhruf a le meilleur % de j'aime du mois après Al-Muzzammil et Nouh. Aucun changement. Stock : c0216-c0220 (5 prêtes) ; 60 passages libres.
+
 ## 2026-12-09 — point quotidien
 - Publication : c0215 Qaf 16-35 (Maher Al-Muaiqly, noir-halo, longue 2 min 23) programmée aujourd'hui 18:00 (soir pour une longue ; 10 h = 1432, 18 h = 1386), id 460359566. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 6/20 (cible du jour 6).
 - Statuts : 01/12, 02/12, 06/12, 07/12 et 08/12 « publiées », aucune erreur.
