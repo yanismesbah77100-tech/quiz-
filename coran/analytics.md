@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-11 — pause de 48 h respectée (pas de publication)
+- Pas de publication aujourd'hui : pause décidée le 10/12 après l'absence d'Al-Haqqa 13-37 dans les stats. Reprise prévue le 12/12 avec c0216 (Ar-Rahman 46-78), sauf nouveau souci.
+- Statuts Metricool : toutes les vidéos de décembre « publiées », aucune erreur. Décembre : 6/20 (cible du jour 8).
+- Stats 30 j identiques à hier (Metricool n'a pas de nouvelle donnée) : Az-Zukhruf 67-80 749 vues / 139 j'aime (18,6 %) ; Ya-Sin 77-83 585 vues / 67 j'aime (11,5 %). Al-Haqqa 13-37 toujours absente. Qaf 16-35 (09/12 18:00) pas encore dans les stats → à vérifier demain avant de publier ; si toujours absente alors que des vidéos plus récentes… (il n'y en a pas) → regarder si Metricool a avancé.
+- Compte : 47 abonnés (08/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Ancien / nouveau style : pas encore assez de données (2 vidéos noir-halo avec stats). Aucun changement. Stock : c0216-c0220 (5 prêtes) ; 60 passages libres.
+
 ## 2026-12-10 — ⚠ « Al-Haqqa 13-37 » (07/12) absente des stats → pause de 48 h
 - Les stats Metricool sont reparties : Az-Zukhruf 67-80 (06/12) 749 vues / 139 j'aime (18,6 %) / 2 partages ; Ya-Sin 77-83 (08/12) 585 vues / 67 j'aime (11,5 %). Mais Al-Haqqa 13-37 (07/12, Maher, noir-halo, https://www.tiktok.com/@lem7710/video/7716614371111095574) n'y est PAS alors que la vidéo du lendemain y est → probablement bloquée / retirée par TikTok (ou son retiré). Qaf 16-35 (09/12 18:00) pas encore dans les stats (trop récente, à vérifier demain).
 - Metricool donne toutes les vidéos « publiées », aucune erreur. Impossible de vérifier TikTok directement d'ici.
