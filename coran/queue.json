@@ -757,6 +757,33 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "L'annonce faite \u00e0 Maryam"
+  },
+  {
+   "name": "c0221",
+   "surah": 26,
+   "from": 69,
+   "to": 89,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'histoire d'Ibrahim"
+  },
+  {
+   "name": "c0222",
+   "surah": 23,
+   "from": 101,
+   "to": 118,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0223",
+   "surah": 17,
+   "from": 23,
+   "to": 27,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Les parents"
   }
  ]
 }

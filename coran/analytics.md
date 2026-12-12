@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-12 — reprise après la pause
+- Publication : c0216 Ar-Rahman 46-78 (Maher Al-Muaiqly, noir-halo, longue 2 min 55) programmée aujourd'hui 18:00 (soir pour une longue ; 10 h = 852, 18 h = 709), id 464876593. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 7/20 (cible du jour 8).
+- Statuts Metricool : toutes les vidéos de décembre « publiées », aucune erreur.
+- Stats 30 j : Az-Zukhruf 67-80 759 vues / 140 j'aime (18,4 %) / 2 partages ; Ya-Sin 77-83 588 vues / 68 j'aime (11,6 %). Al-Haqqa 13-37 toujours absente. ⚠ Qaf 16-35 (09/12) pas encore dans les stats (Metricool n'a aucune vidéo après le 08/12, donc retard possible) → à surveiller ; si elle reste absente quand une vidéo plus récente apparaît, la traiter comme bloquée.
+- Compte : 48 abonnés (10/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Ancien / nouveau style : pas encore assez de données (2 vidéos noir-halo avec stats). Aucun changement. Stock : c0217-c0220 (4 prêtes) → génération de 3 de plus lancée.
+
 ## 2026-12-11 — pause de 48 h respectée (pas de publication)
 - Pas de publication aujourd'hui : pause décidée le 10/12 après l'absence d'Al-Haqqa 13-37 dans les stats. Reprise prévue le 12/12 avec c0216 (Ar-Rahman 46-78), sauf nouveau souci.
 - Statuts Metricool : toutes les vidéos de décembre « publiées », aucune erreur. Décembre : 6/20 (cible du jour 8).
