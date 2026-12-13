@@ -803,5 +803,18 @@
   "long": true,
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo"
+ },
+ {
+  "video": "c0217",
+  "surah": 2,
+  "from": 152,
+  "to": 157,
+  "date": "2026-12-13T10:00:00+01:00",
+  "metricool_id": 465916597,
+  "title": "Sourate Al-Baqara (152-157) | Maher Al-Muaiqly | La patience",
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo"
  }
 ]
