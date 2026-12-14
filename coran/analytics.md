@@ -2,6 +2,12 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-14 (soir) — NOUVEAU FORMAT demandé par Yanis (vues bloquées autour de 700)
+- Constat après 1 mois (~70 vidéos) : vues entre 250 et 1 800, le plus souvent 600-900, quelle que soit la durée (Al-Waqi'a 6 min = 513 vues, Ya-Sin 1 min = 588). Les j'aime sont bons (10-18 %), donc le contenu plaît, mais TikTok ne pousse pas plus loin : il faut garder les gens plus longtemps. Temps moyen regardé et % jusqu'au bout : toujours absents dans Metricool.
+- Changements (choix de Yanis) : titre du thème en haut pendant toute la vidéo ; mots forts de la traduction en couleur (rouge : mort, Jugement, Enfer, châtiment… ; doré : Paradis, pardon, miséricorde, patience…) ; fond selon le thème (Jugement/mort -> nuit étoilée ou aurore, paradis/miséricorde -> lumière dorée, le reste en alternance) ; vidéos plus courtes : 2 courtes (60-90 s) pour 1 longue.
+- Réglages dans coran/config.json (fond "theme", titre_haut, mots_couleur). Ancien stock c0219-c0223 remplacé par c0224-c0228 (mêmes passages, nouveau format) + c0229-c0230. passages.json réordonné : courte, courte, longue.
+- À suivre : comparer les vidéos à partir de c0224 avec les précédentes noir-halo dès ~5 vidéos avec stats.
+
 ## 2026-12-14 — point quotidien
 - Publication : c0218 Yusuf 88-98 (Maher Al-Muaiqly, noir-halo, longue 2 min 29) programmée aujourd'hui 18:00 (18 h = 1096, 10 h = 1089 ; soir pour une longue), id 467135056. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 10/20 (cible du jour 10).
 - Statuts Metricool : toutes les vidéos de décembre « publiées », aucune erreur ni son retiré.
