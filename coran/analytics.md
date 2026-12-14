@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-14 — point quotidien
+- Publication : c0218 Yusuf 88-98 (Maher Al-Muaiqly, noir-halo, longue 2 min 29) programmée aujourd'hui 18:00 (18 h = 1096, 10 h = 1089 ; soir pour une longue), id 467135056. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 10/20 (cible du jour 10).
+- Statuts Metricool : toutes les vidéos de décembre « publiées », aucune erreur ni son retiré.
+- Stats 30 j : toujours rien après le 08/12 dans Metricool (Qaf 16-35, Ar-Rahman 46-78, Al-Baqara 152-157 en attente ; Al-Haqqa 13-37 toujours absente). Ya-Sin 77-83 : 588 vues / 68 j'aime ; Az-Zukhruf 67-80 : 759 vues / 140 j'aime (18 %) / 2 partages.
+- Compte : 48 abonnés (10/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Ancien / nouveau style : pas encore assez de données (2 vidéos noir-halo avec stats). Aucun changement. Stock : c0219-c0223 (5 prêtes) ; 57 passages libres.
+
 ## 2026-12-13 — point quotidien
 - Publication : c0217 Al-Baqara 152-157 (Maher Al-Muaiqly, noir-halo, courte 1 min 13) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 816, 18 h = 677), id 465916597. Vidéo vérifiée (fond noir + halo, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 9/20 (cible du jour 9).
 - Statuts Metricool : toutes les vidéos de décembre « publiées », aucune erreur.

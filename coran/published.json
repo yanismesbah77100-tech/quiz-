@@ -816,5 +816,18 @@
   "long": false,
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo"
+ },
+ {
+  "video": "c0218",
+  "surah": 12,
+  "from": 88,
+  "to": 98,
+  "date": "2026-12-14T18:00:00+01:00",
+  "metricool_id": 467135056,
+  "title": "Sourate Yusuf (88-98) | Maher Al-Muaiqly | Le pardon de Youssouf",
+  "compte": "lem7710",
+  "long": true,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo"
  }
 ]
