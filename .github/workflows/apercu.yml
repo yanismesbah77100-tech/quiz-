@@ -1,0 +1,32 @@
+name: Aperçus vidéos versets
+
+# Vidéos de test (jamais publiées) : coran/apercu.json -> release « apercu »
+
+on:
+  push:
+    branches: [main]
+    paths: [coran/apercu.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apercu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installer les outils
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-dejavu-core fonts-hosny-amiri libraqm0 libfribidi0 libharfbuzz0b
+          pip install edge-tts gTTS pillow numpy
+      - name: Générer et mettre en ligne
+        run: |
+          gh release view apercu >/dev/null 2>&1 || gh release create apercu --title "Aperçus (tests)" --notes "Vidéos de test, jamais publiées." --prerelease
+          mkdir -p out
+          python3 coran/generate.py --queue coran/apercu.json --out out
+          gh release upload apercu out/*.mp4 --clobber

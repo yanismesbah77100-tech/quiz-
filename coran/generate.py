@@ -233,6 +233,78 @@ class HaloBackground:
         return self.cache[k].copy()
 
 
+class FondAnime:
+    """Fonds sombres animés pour le style noir-halo (14/12, demande de Yanis : changer le fond).
+    nuit   : bleu nuit, halo bleuté, petites étoiles qui scintillent et dérivent lentement
+    or     : noir, halo doré, fines poussières de lumière dorée qui montent doucement
+    aurore : voiles de lumière (bleu, sarcelle, violet) qui ondulent lentement, comme une aurore
+    Aucune image, aucune personne, aucun texte."""
+
+    def __init__(self, kind, seed=1):
+        self.kind = kind
+        rng = np.random.default_rng(seed)
+        y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+        r2 = ((x - W / 2) / (W * 0.58)) ** 2 + ((y - H * 0.45) / (H * 0.28)) ** 2
+        g = np.exp(-r2 * 1.6)[..., None]
+        if kind == "nuit":
+            grad = (1 - y / H)[..., None] * np.array([6, 10, 26], np.float32) + np.array([2, 3, 9], np.float32)
+            self.base = grad + g * np.array([18, 34, 70], np.float32)
+            n = 170
+            self.p = dict(x=rng.uniform(0, W, n), y=rng.uniform(0, H, n), r=rng.uniform(0.8, 2.4, n),
+                          ph=rng.uniform(0, 6.28, n), sp=rng.uniform(0.4, 1.4, n), vx=rng.uniform(2, 6, n))
+        elif kind == "or":
+            self.base = g * np.array([70, 44, 12], np.float32) + 1
+            n = 70
+            self.p = dict(x=rng.uniform(0, W, n), y=rng.uniform(0, H, n), r=rng.uniform(1.5, 4.5, n),
+                          ph=rng.uniform(0, 6.28, n), sp=rng.uniform(0.3, 0.9, n), vy=rng.uniform(12, 35, n))
+        else:  # aurore : calculée en petit puis agrandie (rapide)
+            self.sw, self.sh = 108, 192
+            yy, xx = np.mgrid[0:self.sh, 0:self.sw].astype(np.float32)
+            self.xx, self.yy = xx / self.sw, yy / self.sh
+            self.base = None
+
+    @staticmethod
+    def zone(x, y):
+        """Particules presque éteintes derrière le texte (lisibilité), transition douce."""
+        dx = max(0.0, abs(x - W / 2) - 330) / 120
+        dy = max(0.0, abs(y - 880) - 470) / 120
+        return 0.12 + 0.88 * min(1.0, math.hypot(dx, dy))
+
+    def frame(self, t):
+        if self.kind == "aurore":
+            xx, yy = self.xx, self.yy
+            img = np.zeros((self.sh, self.sw, 3), np.float32) + np.array([2, 3, 8], np.float32)
+            for cx, cy, col, sx, sy, per in ((0.3, 0.35, (10, 70, 80), 0.35, 0.22, 23.0),
+                                             (0.7, 0.5, (55, 20, 85), 0.32, 0.25, 29.0),
+                                             (0.45, 0.62, (12, 38, 95), 0.4, 0.2, 31.0)):
+                ox = cx + 0.12 * math.sin(2 * math.pi * t / per)
+                oy = cy + 0.06 * math.cos(2 * math.pi * t / (per * 1.3))
+                band = np.exp(-(((xx - ox) / sx) ** 2 + ((yy - oy - 0.05 * np.sin(xx * 6 + t / 4)) / sy) ** 2))
+                img += band[..., None] * np.array(col, np.float32)
+            small = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB")
+            return small.resize((W, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(6)).convert("RGBA")
+        if not hasattr(self, "_base_img"):
+            self._base_img = Image.fromarray(np.clip(self.base + 0.5, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+        img = self._base_img.copy()
+        d = ImageDraw.Draw(img)
+        p = self.p
+        if self.kind == "nuit":
+            xs = (p["x"] + p["vx"] * t) % W
+            al = 0.35 + 0.65 * (0.5 + 0.5 * np.sin(p["ph"] + t * p["sp"]))
+            for x_, y_, r_, a_ in zip(xs, p["y"], p["r"], al):
+                a_ *= self.zone(x_, y_)
+                c = int(20 + 230 * a_)
+                d.ellipse((x_ - r_, y_ - r_, x_ + r_, y_ + r_), fill=(c, c, min(255, c + 20), 255))
+        else:
+            ys = (p["y"] - p["vy"] * t) % H
+            xs = p["x"] + 14 * np.sin(p["ph"] + t * p["sp"])
+            al = 0.4 + 0.6 * (0.5 + 0.5 * np.sin(p["ph"] * 2 + t * p["sp"] * 1.7))
+            for x_, y_, r_, a_ in zip(xs, ys, p["r"], al):
+                a_ *= self.zone(x_, y_)
+                d.ellipse((x_ - r_, y_ - r_, x_ + r_, y_ + r_), fill=(int(10 + 220 * a_), int(6 + 160 * a_), int(2 + 58 * a_), 255))
+        return img
+
+
 class SolidBackground:
     """Fond noir uni."""
 
@@ -314,7 +386,45 @@ def text_block(d, lines, fnt, y, lh, fill, rtl=False, stroke=0):
     return y
 
 
-def layout_noir(pages, idx):
+# 14/12 (Yanis) : mots forts de la traduction en couleur (le texte n'est pas modifié, seule la couleur change)
+MOTS_ROUGES = {"enfer", "feu", "châtiment", "châtiments", "géhenne", "fournaise", "brasier", "supplice", "tourment",
+               "mort", "morts", "jugement", "résurrection", "rétribution", "douloureux", "perdants", "Heure", "Trompe"}
+MOTS_OR = {"paradis", "jardin", "jardins", "pardon", "pardonneur", "pardonne", "pardonnera", "miséricorde",
+           "miséricordieux", "récompense", "patience", "patients", "repentir", "repentez", "lumière", "paix",
+           "délices", "bienfaisants", "agréé", "agréés", "satisfait", "satisfaits"}
+ROUGE = (235, 92, 80)
+OR_ = (242, 198, 112)
+
+
+def mot_couleur(w, fill):
+    m = w.strip("«»“”\"'’.,;:!?()[]-–… ")
+    for pre in ("l'", "d'", "qu'", "s'", "n'", "j'", "c'", "l’", "d’", "qu’", "s’", "n’"):
+        if m.lower().startswith(pre):
+            m = m[len(pre):]
+            break
+    # « Heure » et « Trompe » seulement avec majuscule (sens du Jour dernier) ; les autres sans tenir compte de la casse
+    if m in MOTS_ROUGES or (m.lower() in MOTS_ROUGES and m.lower() not in ("heure", "trompe")):
+        return ROUGE
+    if m.lower() in MOTS_OR:
+        return OR_
+    return fill
+
+
+def text_block_couleur(d, lines, fnt, y, lh, fill):
+    """Comme text_block (texte latin), mais chaque mot fort prend sa couleur."""
+    sp = d.textlength(" ", font=fnt)
+    for line in lines:
+        l, t, r, b = d.textbbox((0, 0), line, font=fnt)
+        x = (W - (r - l)) / 2 - l
+        yy = y - t + (lh - (b - t)) / 2
+        for w in line.split(" "):
+            d.text((x, yy), w, font=fnt, fill=mot_couleur(w, fill))
+            x += d.textlength(w, font=fnt) + sp
+        y += lh
+    return y
+
+
+def layout_noir(pages, idx, titre=None):
     """Style « noir-halo » : un verset (ou morceau de verset) à la fois, arabe blanc en grand
     avec son numéro ﴿…﴾, traduction Hamidullah dessous ; petite mention en bas à gauche."""
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -341,7 +451,17 @@ def layout_noir(pages, idx):
     total = len(al) * alh + gap + len(fl) * flh
     y = top + (bottom - top - total) / 2
     y = text_block(d, al, af, y, alh, (255, 255, 255), rtl=True)
-    text_block(d, fl, ff, y + gap, flh, (236, 232, 226))
+    if cfg_global.get("mots_couleur"):
+        text_block_couleur(d, fl, ff, y + gap, flh, (236, 232, 226))
+    else:
+        text_block(d, fl, ff, y + gap, flh, (236, 232, 226))
+    if titre:  # 14/12 : thème affiché en haut pendant toute la vidéo
+        for ts in (66, 60, 54, 48):
+            tf = F(FR_SERIF, ts)
+            if d.textlength(titre, font=tf) <= W - 300:
+                break
+        l, t, r, b = d.textbbox((0, 0), titre, font=tf)
+        d.text(((W - (r - l)) / 2 - l, 290 - t), titre, font=tf, fill=(240, 202, 140, 245))
     cap = cfg_global.get("_caption")
     if cap:
         cf = F(FR_SERIF_I, 28)
@@ -703,7 +823,9 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             return total
         noir = cfg.get("style") == "noir-halo"
         fade = 0.45 if noir else 0.25  # apparition en fondu doux
-        if noir:
+        if noir and cfg.get("fond", "halo") != "halo":
+            bg = FondAnime(cfg["fond"], seed=items[0]["s"] * 1000 + items[0]["a"])
+        elif noir:
             bg = HaloBackground()
         elif cfg.get("minimal", False):
             bg = SolidBackground()
@@ -735,7 +857,7 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
                 elif kind == "end":
                     cache[key] = end_layer(cfg)
                 elif noir:
-                    cache[key] = layout_noir(pages, idx)
+                    cache[key] = layout_noir(pages, idx, theme if cfg.get("titre_haut") else None)
                 else:
                     cache[key] = layout(pages, cfg, fr_on, idx, th)
             frame = bg.frame(tt)
@@ -896,7 +1018,11 @@ def main():
                 for p in (json.load(open(pp, encoding="utf-8")) if os.path.exists(pp) else []):
                     if (p["surah"], p["from"], p["to"]) == (v["surah"], v["from"], v["to"]):
                         theme = p.get("hook")
-            vcfg = dict(cfg, style=v["style"]) if v.get("style") else cfg
+            vcfg = dict(cfg, style=v["style"]) if v.get("style") else dict(cfg)
+            for k in ("fond", "titre_haut", "mots_couleur"):  # réglages par vidéo (aperçus)
+                if k in v:
+                    vcfg[k] = v[k]
+            cfg_global["mots_couleur"] = vcfg.get("mots_couleur", False)
             dur = build(items, v["mode"] if cfg.get("spoken_translation", True) else "recit", out, vcfg, hook, bg_path, theme)
         print(f"ok {out} ({dur:.1f}s, {cfg_global['_reciter']}, versets {items[0]['s']}:{items[0]['a']} -> {items[-1]['s']}:{items[-1]['a']})")
 

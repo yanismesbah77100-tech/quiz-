@@ -1,0 +1,5 @@
+{"videos": [
+ {"name": "apercu_nuit", "surah": 50, "from": 19, "to": 22, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mort et le Jugement", "fond": "nuit", "titre_haut": true, "mots_couleur": true},
+ {"name": "apercu_or", "surah": 50, "from": 19, "to": 22, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mort et le Jugement", "fond": "or", "titre_haut": true, "mots_couleur": true},
+ {"name": "apercu_aurore", "surah": 50, "from": 19, "to": 22, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mort et le Jugement", "fond": "aurore", "titre_haut": true, "mots_couleur": true}
+]}
