@@ -388,7 +388,7 @@ def text_block(d, lines, fnt, y, lh, fill, rtl=False, stroke=0):
 
 # 14/12 (Yanis) : mots forts de la traduction en couleur (le texte n'est pas modifié, seule la couleur change)
 MOTS_ROUGES = {"enfer", "feu", "châtiment", "châtiments", "géhenne", "fournaise", "brasier", "supplice", "tourment",
-               "mort", "morts", "jugement", "résurrection", "rétribution", "douloureux", "perdants", "Heure", "Trompe"}
+               "mort", "morts", "jugement", "résurrection", "rétribution", "douloureux", "perdants", "menace", "Heure", "Trompe"}
 MOTS_OR = {"paradis", "jardin", "jardins", "pardon", "pardonneur", "pardonne", "pardonnera", "miséricorde",
            "miséricordieux", "récompense", "patience", "patients", "repentir", "repentez", "lumière", "paix",
            "délices", "bienfaisants", "agréé", "agréés", "satisfait", "satisfaits"}
@@ -968,6 +968,18 @@ def render_neon(pages, segs, total, wav, out_path, seed, scene_mode=False):
         raise RuntimeError("ffmpeg a échoué")
 
 
+def fond_selon_theme(texte, num):
+    """Jugement, mort, enfer -> nuit / aurore (en alternance) ; paradis, miséricorde, pardon,
+    patience, réconfort -> lumière dorée ; le reste (prophètes, signes...) -> les 3 en alternance."""
+    t = texte.lower()
+    if any(m in t for m in ("jugement", "mort", "enfer", "résurrection", "heure", "châtiment", "fin du monde", "menace")):
+        return ("nuit", "aurore")[num % 2]
+    if any(m in t for m in ("paradis", "jardin", "miséricord", "pardon", "patience", "réconfort", "repentir",
+                            "apaisée", "espoir", "invocation", "lumière", "parents")):
+        return "or"
+    return ("nuit", "or", "aurore")[num % 3]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--queue")
@@ -1022,6 +1034,8 @@ def main():
             for k in ("fond", "titre_haut", "mots_couleur"):  # réglages par vidéo (aperçus)
                 if k in v:
                     vcfg[k] = v[k]
+            if vcfg.get("fond") == "theme":  # 14/12 (Yanis) : fond choisi selon le thème
+                vcfg["fond"] = fond_selon_theme(" ".join(str(x) for x in (theme, passage.get("theme"), passage.get("cible")) if x), num)
             cfg_global["mots_couleur"] = vcfg.get("mots_couleur", False)
             dur = build(items, v["mode"] if cfg.get("spoken_translation", True) else "recit", out, vcfg, hook, bg_path, theme)
         print(f"ok {out} ({dur:.1f}s, {cfg_global['_reciter']}, versets {items[0]['s']}:{items[0]['a']} -> {items[-1]['s']}:{items[-1]['a']})")

@@ -31,5 +31,9 @@
   "Salah Bukhatir"
  ],
  "note": "02/12/2026 : Yanis veut Maher Al-Muaiqly pour toutes les vidéos (style noir-halo). Secours seulement si TikTok retire le son.",
- "style": "noir-halo"
+ "style": "noir-halo",
+ "fond": "theme",
+ "titre_haut": true,
+ "mots_couleur": true,
+ "note_14_12": "14/12/2026 (Yanis) : titre du thème en haut, mots forts de la traduction en couleur (rouge = Jugement/enfer, doré = paradis/pardon), fond selon le thème (nuit / aurore / or), vidéos plus courtes (2 courtes de 60-90 s pour 1 longue)."
 }

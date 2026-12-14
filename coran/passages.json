@@ -369,17 +369,6 @@
   "long": false
  },
  {
-  "surah": 75,
-  "from": 20,
-  "to": 40,
-  "nom": "Al-Qiyama",
-  "theme": "La mort",
-  "hook": "La mort",
-  "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "mort",
-  "long": true
- },
- {
   "surah": 81,
   "from": 1,
   "to": 29,
@@ -389,6 +378,20 @@
   "reciter": "MaherAlMuaiqly128kbps",
   "cible": "jugement",
   "long": true
+ },
+ {
+  "surah": 20,
+  "from": 1,
+  "to": 8,
+  "theme": "Ta-Ha",
+  "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 20,
+  "from": 25,
+  "to": 36,
+  "theme": "L'invocation de Moussa",
+  "reciter": "MaherAlMuaiqly128kbps"
  },
  {
   "surah": 82,
@@ -402,28 +405,6 @@
   "long": false
  },
  {
-  "surah": 19,
-  "from": 41,
-  "to": 50,
-  "nom": "Maryam",
-  "theme": "Ibrahim et son père",
-  "hook": "Ibrahim et son père",
-  "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "prophètes",
-  "long": true
- },
- {
-  "surah": 89,
-  "from": 1,
-  "to": 30,
-  "nom": "Al-Fajr",
-  "theme": "L'âme apaisée",
-  "hook": "L'âme apaisée",
-  "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "mort",
-  "long": true
- },
- {
   "surah": 23,
   "from": 1,
   "to": 11,
@@ -435,25 +416,14 @@
   "long": false
  },
  {
-  "surah": 84,
-  "from": 1,
-  "to": 25,
-  "nom": "Al-Inshiqaq",
-  "theme": "Le Jour du Jugement",
-  "hook": "Le Jour du Jugement",
+  "surah": 75,
+  "from": 20,
+  "to": 40,
+  "nom": "Al-Qiyama",
+  "theme": "La mort",
+  "hook": "La mort",
   "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "jugement",
-  "long": true
- },
- {
-  "surah": 25,
-  "from": 63,
-  "to": 77,
-  "nom": "Al-Furqan",
-  "theme": "Les serviteurs du Tout Miséricordieux",
-  "hook": "Les serviteurs du Tout Miséricordieux",
-  "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "miséricorde",
+  "cible": "mort",
   "long": true
  },
  {
@@ -468,28 +438,6 @@
   "long": false
  },
  {
-  "surah": 88,
-  "from": 1,
-  "to": 26,
-  "nom": "Al-Ghashiya",
-  "theme": "Le Jour du Jugement",
-  "hook": "Le Jour du Jugement",
-  "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "jugement",
-  "long": true
- },
- {
-  "surah": 11,
-  "from": 36,
-  "to": 48,
-  "theme": "Nouh, l'arche et son fils",
-  "hook": "Nouh et son fils",
-  "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "prophètes",
-  "morale": "La foi avant tout, même face à sa famille",
-  "long": true
- },
- {
   "surah": 38,
   "from": 41,
   "to": 44,
@@ -498,6 +446,17 @@
   "reciter": "MaherAlMuaiqly128kbps",
   "cible": "prophètes",
   "morale": "La patience dans l'épreuve"
+ },
+ {
+  "surah": 19,
+  "from": 41,
+  "to": 50,
+  "nom": "Maryam",
+  "theme": "Ibrahim et son père",
+  "hook": "Ibrahim et son père",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "long": true
  },
  {
   "surah": 27,
@@ -510,17 +469,6 @@
   "morale": "La gratitude et l'humilité"
  },
  {
-  "surah": 27,
-  "from": 20,
-  "to": 44,
-  "theme": "Sulayman et la reine de Saba",
-  "hook": "Sulayman et la reine de Saba",
-  "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "prophètes",
-  "morale": "La sagesse et la soumission à Allah",
-  "long": true
- },
- {
   "surah": 28,
   "from": 76,
   "to": 83,
@@ -529,6 +477,17 @@
   "reciter": "MaherAlMuaiqly128kbps",
   "cible": "prophètes",
   "morale": "L'orgueil de la richesse mène à la perte"
+ },
+ {
+  "surah": 89,
+  "from": 1,
+  "to": 30,
+  "nom": "Al-Fajr",
+  "theme": "L'âme apaisée",
+  "hook": "L'âme apaisée",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "mort",
+  "long": true
  },
  {
   "surah": 12,
@@ -551,6 +510,17 @@
   "morale": "La justice et le repentir"
  },
  {
+  "surah": 84,
+  "from": 1,
+  "to": 25,
+  "nom": "Al-Inshiqaq",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
   "surah": 2,
   "from": 67,
   "to": 73,
@@ -570,13 +540,15 @@
   "cible": "femmes / mères"
  },
  {
-  "surah": 78,
-  "from": 1,
-  "to": 40,
-  "hook": "Sourate An-Naba en entier",
-  "long": true,
+  "surah": 25,
+  "from": 63,
+  "to": 77,
+  "nom": "Al-Furqan",
+  "theme": "Les serviteurs du Tout Miséricordieux",
+  "hook": "Les serviteurs du Tout Miséricordieux",
   "reciter": "MaherAlMuaiqly128kbps",
-  "cible": "tous (sourate complète)"
+  "cible": "miséricorde",
+  "long": true
  },
  {
   "surah": 30,
@@ -597,6 +569,17 @@
   "cible": "couples / parents"
  },
  {
+  "surah": 88,
+  "from": 1,
+  "to": 26,
+  "nom": "Al-Ghashiya",
+  "theme": "Le Jour du Jugement",
+  "hook": "Le Jour du Jugement",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "jugement",
+  "long": true
+ },
+ {
   "surah": 46,
   "from": 15,
   "to": 16,
@@ -613,6 +596,17 @@
   "reciter": "MaherAlMuaiqly128kbps"
  },
  {
+  "surah": 11,
+  "from": 36,
+  "to": 48,
+  "theme": "Nouh, l'arche et son fils",
+  "hook": "Nouh et son fils",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "La foi avant tout, même face à sa famille",
+  "long": true
+ },
+ {
   "surah": 3,
   "from": 26,
   "to": 27,
@@ -627,11 +621,15 @@
   "reciter": "MaherAlMuaiqly128kbps"
  },
  {
-  "surah": 20,
-  "from": 1,
-  "to": 8,
-  "theme": "Ta-Ha",
-  "reciter": "MaherAlMuaiqly128kbps"
+  "surah": 27,
+  "from": 20,
+  "to": 44,
+  "theme": "Sulayman et la reine de Saba",
+  "hook": "Sulayman et la reine de Saba",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "prophètes",
+  "morale": "La sagesse et la soumission à Allah",
+  "long": true
  },
  {
   "surah": 3,
@@ -645,6 +643,15 @@
   "from": 1,
   "to": 8,
   "reciter": "MaherAlMuaiqly128kbps"
+ },
+ {
+  "surah": 78,
+  "from": 1,
+  "to": 40,
+  "hook": "Sourate An-Naba en entier",
+  "long": true,
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "tous (sourate complète)"
  },
  {
   "surah": 103,
@@ -824,13 +831,6 @@
   "surah": 49,
   "from": 10,
   "to": 13,
-  "reciter": "MaherAlMuaiqly128kbps"
- },
- {
-  "surah": 20,
-  "from": 25,
-  "to": 36,
-  "theme": "L'invocation de Moussa",
   "reciter": "MaherAlMuaiqly128kbps"
  }
 ]

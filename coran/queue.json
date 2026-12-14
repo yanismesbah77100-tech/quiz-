@@ -747,7 +747,8 @@
    "to": 75,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Le Jour du Jugement"
+   "hook": "Le Jour du Jugement",
+   "ancien_style": true
   },
   {
    "name": "c0220",
@@ -756,7 +757,8 @@
    "to": 47,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "L'annonce faite \u00e0 Maryam"
+   "hook": "L'annonce faite \u00e0 Maryam",
+   "ancien_style": true
   },
   {
    "name": "c0221",
@@ -765,7 +767,8 @@
    "to": 89,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "L'histoire d'Ibrahim"
+   "hook": "L'histoire d'Ibrahim",
+   "ancien_style": true
   },
   {
    "name": "c0222",
@@ -774,7 +777,8 @@
    "to": 118,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Le Jour du Jugement"
+   "hook": "Le Jour du Jugement",
+   "ancien_style": true
   },
   {
    "name": "c0223",
@@ -783,7 +787,71 @@
    "to": 27,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Les parents",
+   "ancien_style": true
+  },
+  {
+   "name": "c0224",
+   "surah": 39,
+   "from": 68,
+   "to": 75,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0225",
+   "surah": 3,
+   "from": 42,
+   "to": 47,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'annonce faite \u00e0 Maryam"
+  },
+  {
+   "name": "c0226",
+   "surah": 26,
+   "from": 69,
+   "to": 89,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'histoire d'Ibrahim"
+  },
+  {
+   "name": "c0227",
+   "surah": 17,
+   "from": 23,
+   "to": 27,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Les parents"
+  },
+  {
+   "name": "c0228",
+   "surah": 23,
+   "from": 101,
+   "to": 118,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0229",
+   "surah": 82,
+   "from": 1,
+   "to": 19,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0230",
+   "surah": 23,
+   "from": 1,
+   "to": 11,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Les croyants qui r\u00e9ussissent"
   }
  ]
 }
