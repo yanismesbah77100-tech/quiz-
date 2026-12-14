@@ -791,15 +791,6 @@
    "ancien_style": true
   },
   {
-   "name": "c0224",
-   "surah": 39,
-   "from": 68,
-   "to": 75,
-   "mode": "recit",
-   "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Le Jour du Jugement"
-  },
-  {
    "name": "c0225",
    "surah": 3,
    "from": 42,
@@ -807,6 +798,15 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "L'annonce faite \u00e0 Maryam"
+  },
+  {
+   "name": "c0224",
+   "surah": 39,
+   "from": 68,
+   "to": 75,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
   },
   {
    "name": "c0226",
