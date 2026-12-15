@@ -2,6 +2,15 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-15 — ⚠ « Qaf 16-35 » (09/12) absente des stats → pause de 48 h
+- Les stats Metricool sont reparties : les vidéos des 12, 13 et 14/12 y sont, mais PAS Qaf 16-35 (09/12 18:00, id 460359566, https://www.tiktok.com/@lem7710/video/7717353077057031446) → traitée comme bloquée / retirée (motif et état du son non vérifiables d'ici). Al-Haqqa 13-37 (07/12) toujours absente aussi. Ne republier ni l'une ni l'autre.
+- Règle appliquée : rien n'était programmé (rien à mettre en brouillon) ; PAS de publication les 15 et 16/12, reprise prévue le 17/12 avec c0225. De toute façon la cible du jour était déjà atteinte : décembre 10/20 (cible 10). Yanis prévenu.
+- Les autres vidéos de Maher sont bien dans les stats → récitateur inchangé (pas de preuve de son retiré).
+- Vidéos noir-halo : Yusuf 88-98 202 vues / 39 j'aime (moins d'un jour) ; Al-Baqara 152-157 1077 / 186 / 11 partages (la plus vue des 30 derniers jours) ; Ar-Rahman 46-78 154 / 47 (faible) ; Ya-Sin 77-83 591 / 68 ; Az-Zukhruf 67-80 764 / 141 / 2 partages.
+- Première comparaison (petit échantillon, vidéos absentes non comptées) : noir-halo 5 vidéos, 558 vues en moyenne (647 sans Yusuf, trop récente), 17,3 % de j'aime, 13 partages (dont 11 sur une seule) ; ancien style 11 vidéos, 689 vues en moyenne, 12,6 % de j'aime, 8 partages. Plus de j'aime, mais pas plus de vues. Aucun changement : le format du 14/12 (titre, couleurs, fond par thème) n'a pas encore été publié.
+- Compte : 50 abonnés (13/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Stock : c0225, c0224, c0226-c0230 (7 prêtes) ; 55 passages libres. c0225 (Al-Imran 42-47, 1 min 19) vérifiée d'avance : texte arabe et français lisibles, non coupés, mention en bas.
+
 ## 2026-12-14 (soir) — NOUVEAU FORMAT demandé par Yanis (vues bloquées autour de 700)
 - Constat après 1 mois (~70 vidéos) : vues entre 250 et 1 800, le plus souvent 600-900, quelle que soit la durée (Al-Waqi'a 6 min = 513 vues, Ya-Sin 1 min = 588). Les j'aime sont bons (10-18 %), donc le contenu plaît, mais TikTok ne pousse pas plus loin : il faut garder les gens plus longtemps. Temps moyen regardé et % jusqu'au bout : toujours absents dans Metricool.
 - Changements (choix de Yanis) : titre du thème en haut pendant toute la vidéo ; mots forts de la traduction en couleur (rouge : mort, Jugement, Enfer, châtiment… ; doré : Paradis, pardon, miséricorde, patience…) ; fond selon le thème (Jugement/mort -> nuit étoilée ou aurore, paradis/miséricorde -> lumière dorée, le reste en alternance) ; vidéos plus courtes : 2 courtes (60-90 s) pour 1 longue.
