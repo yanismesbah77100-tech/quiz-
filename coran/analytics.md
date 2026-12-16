@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-16 — pause de 48 h respectée (pas de publication)
+- Publication : aucune, 2e jour de la pause décidée le 15/12 (Qaf 16-35 absente des stats). Reprise prévue le 17/12 avec c0225 (Al-Imran 42-47).
+- Correction du compteur : décembre = 9/20 dans Metricool (1, 2, 6, 7, 8, 9, 12, 13, 14/12), et non 10 comme noté les 14 et 15/12. Cible du jour : 11.
+- Statuts Metricool : les 9 vidéos sont « publiées », aucune erreur, rien de programmé. Toujours absentes des stats : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12), soit 3 sur 9 ce mois-ci. Cause inconnue (pages TikTok non consultables d'ici) ; ne pas les republier.
+- Stats 30 j identiques à hier (Metricool n'a pas de nouvelle donnée) : même comparaison noir-halo / ancien style que le 15/12, aucun changement.
+- Compte : 50 abonnés (13/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Stock : 7 prêtes (c0225, c0224, c0226-c0230) ; 55 passages libres.
+
 ## 2026-12-15 — ⚠ « Qaf 16-35 » (09/12) absente des stats → pause de 48 h
 - Les stats Metricool sont reparties : les vidéos des 12, 13 et 14/12 y sont, mais PAS Qaf 16-35 (09/12 18:00, id 460359566, https://www.tiktok.com/@lem7710/video/7717353077057031446) → traitée comme bloquée / retirée (motif et état du son non vérifiables d'ici). Al-Haqqa 13-37 (07/12) toujours absente aussi. Ne republier ni l'une ni l'autre.
 - Règle appliquée : rien n'était programmé (rien à mettre en brouillon) ; PAS de publication les 15 et 16/12, reprise prévue le 17/12 avec c0225. De toute façon la cible du jour était déjà atteinte : décembre 10/20 (cible 10). Yanis prévenu.
