@@ -829,5 +829,19 @@
   "long": true,
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo"
+ },
+ {
+  "video": "c0225",
+  "surah": 3,
+  "from": 42,
+  "to": 47,
+  "date": "2026-12-17T10:00:00+01:00",
+  "metricool_id": 472311204,
+  "title": "Sourate Al-Imran (42-47) | Maher Al-Muaiqly | L'annonce faite à Maryam",
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "format": "theme-titre-couleurs"
  }
 ]

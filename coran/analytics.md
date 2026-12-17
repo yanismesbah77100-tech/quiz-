@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-17 — reprise après la pause, 1re vidéo du format du 14/12
+- Publication : c0225 Al-Imran 42-47 « L'annonce faite à Maryam » (Maher Al-Muaiqly, courte 1 min 19) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 1471, 18 h = 1378), id 472311204. Vidéo vérifiée (titre en haut, fond nuit étoilée, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 10/20 (cible du jour 11).
+- Statuts Metricool : les 9 vidéos précédentes sont « publiées », aucune erreur. Toujours absentes des stats : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12). Cause inconnue ; ne pas les republier.
+- Stats 30 j identiques aux 15 et 16/12 (Metricool n'a pas de nouvelle donnée). Noir-halo : 5 vidéos, 558 vues en moyenne, 17,3 % de j'aime, 13 partages. Ancien style : 10 vidéos Coran (sans la vidéo personnelle du 26/11), 687 vues en moyenne, 13,0 % de j'aime, 8 partages. Petit échantillon, aucun changement.
+- Compte : 50 abonnés (13/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Dans published.json, « format »: « theme-titre-couleurs » repère les vidéos du format du 14/12, à comparer dès ~5 vidéos avec stats. Stock : 6 prêtes (c0224, c0226-c0230) ; 55 passages libres.
+
 ## 2026-12-16 — pause de 48 h respectée (pas de publication)
 - Publication : aucune, 2e jour de la pause décidée le 15/12 (Qaf 16-35 absente des stats). Reprise prévue le 17/12 avec c0225 (Al-Imran 42-47).
 - Correction du compteur : décembre = 9/20 dans Metricool (1, 2, 6, 7, 8, 9, 12, 13, 14/12), et non 10 comme noté les 14 et 15/12. Cible du jour : 11.
