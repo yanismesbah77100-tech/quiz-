@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-18 — point quotidien
+- Publication : c0224 Az-Zumar 68-75 « Le Jour du Jugement » (Maher Al-Muaiqly, longue 2 min 31) programmée aujourd'hui 18:00 (10 h = 1379, 18 h = 1222 ; soir pour une longue), id 473972544. Vidéo vérifiée (titre en haut, fond nuit étoilée, arabe et français lisibles et non coupés, mention en bas, aucun silence). Décembre : 11/20 (cible du jour 12).
+- Statuts Metricool : les 10 vidéos précédentes sont « publiées », aucune erreur. c0225 Al-Imran 42-47 (17/12) bien publiée, pas encore dans les stats : normal, Metricool n'a aucune donnée après le 14/12. Toujours absentes : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12) ; ne pas les republier.
+- Stats 30 j (chiffres inchangés depuis le 15/12) : noir-halo 5 vidéos, 558 vues en moyenne, 17,3 % de j'aime, 13 partages ; ancien style 9 vidéos Coran (fenêtre depuis le 18/11), 664 vues en moyenne, 11,6 % de j'aime, 6 partages. Petit échantillon, aucun changement.
+- Compte : 50 abonnés (13/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Stock : 5 prêtes (c0226-c0230) ; 55 passages libres.
+
 ## 2026-12-17 — reprise après la pause, 1re vidéo du format du 14/12
 - Publication : c0225 Al-Imran 42-47 « L'annonce faite à Maryam » (Maher Al-Muaiqly, courte 1 min 19) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 1471, 18 h = 1378), id 472311204. Vidéo vérifiée (titre en haut, fond nuit étoilée, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 10/20 (cible du jour 11).
 - Statuts Metricool : les 9 vidéos précédentes sont « publiées », aucune erreur. Toujours absentes des stats : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12). Cause inconnue ; ne pas les republier.
