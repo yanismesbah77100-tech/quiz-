@@ -852,6 +852,33 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Les croyants qui r\u00e9ussissent"
+  },
+  {
+   "name": "c0231",
+   "surah": 75,
+   "from": 20,
+   "to": 40,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La mort"
+  },
+  {
+   "name": "c0232",
+   "surah": 18,
+   "from": 1,
+   "to": 10,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le d\u00e9but d'Al-Kahf"
+  },
+  {
+   "name": "c0233",
+   "surah": 38,
+   "from": 41,
+   "to": 44,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La patience d'Ayyoub"
   }
  ]
 }

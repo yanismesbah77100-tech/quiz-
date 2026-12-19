@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-19 — point quotidien
+- Publication : c0226 Ash-Shu'ara 69-89 « L'histoire d'Ibrahim » (Maher Al-Muaiqly, courte 1 min 46) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 852, 18 h = 709), id 475523282. Vidéo vérifiée (titre en haut, fond lumière dorée, arabe et français lisibles et non coupés, mention en bas, aucun silence). Décembre : 12/20 (cible du jour 13).
+- Statuts Metricool : les 11 vidéos précédentes sont « publiées », aucune erreur. Az-Zumar 68-75 (18/12 au soir) pas encore dans les stats : à surveiller demain. Toujours absentes : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12) ; ne pas les republier.
+- Stats reparties. 1re vidéo du format du 14/12 (titre, couleurs) : Al-Imran 42-47, 364 vues / 61 j'aime (16,8 %) en moins de 2 jours ; pas encore assez de données sur ce format.
+- Noir-halo : 6 vidéos, 534 vues en moyenne, 17,0 % de j'aime, 14 partages (dont 12 sur Al-Baqara 152-157, 1108 vues). Ancien style depuis le 19/11 : 9 vidéos Coran, 666 vues en moyenne, 11,6 % de j'aime, 6 partages. Plus de j'aime, pas plus de vues ; petit échantillon et vidéos plus récentes, aucun changement.
+- Compte : 50 abonnés (17/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Stock : 4 prêtes (c0227-c0230) + 3 en génération (c0231-c0233) ; 52 passages libres.
+
 ## 2026-12-18 — point quotidien
 - Publication : c0224 Az-Zumar 68-75 « Le Jour du Jugement » (Maher Al-Muaiqly, longue 2 min 31) programmée aujourd'hui 18:00 (10 h = 1379, 18 h = 1222 ; soir pour une longue), id 473972544. Vidéo vérifiée (titre en haut, fond nuit étoilée, arabe et français lisibles et non coupés, mention en bas, aucun silence). Décembre : 11/20 (cible du jour 12).
 - Statuts Metricool : les 10 vidéos précédentes sont « publiées », aucune erreur. c0225 Al-Imran 42-47 (17/12) bien publiée, pas encore dans les stats : normal, Metricool n'a aucune donnée après le 14/12. Toujours absentes : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12) ; ne pas les republier.
