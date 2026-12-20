@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-20 — point quotidien
+- Publication : c0227 Al-Isra 23-28 « Les parents » (Maher Al-Muaiqly, courte 1 min 11) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 816, 18 h = 677), id 476661418. Vidéo vérifiée (titre en haut, fond doré, arabe et français lisibles et non coupés, mention en bas, aucun silence). Prévue 23-27, le générateur a ajouté le verset 28 pour dépasser 1 minute : légende et published.json indiquent 23-28. Décembre : 13/20 (cible du jour 13).
+- Statuts Metricool : les 12 vidéos précédentes sont « publiées », aucune erreur. Az-Zumar 68-75 (18/12) et Ash-Shu'ara 69-89 (19/12) pas encore dans les stats, mais Metricool n'a aucune nouvelle donnée depuis hier : pas considérées bloquées, à vérifier demain. Toujours absentes : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12) ; ne pas les republier.
+- Stats par vidéo identiques à hier. Noir-halo : 6 vidéos, 534 vues en moyenne, 17,0 % de j'aime, 14 partages (dont 12 sur Al-Baqara 152-157). Ancien style depuis le 20/11 : 8 vidéos Coran, 665 vues en moyenne, 11,8 % de j'aime, 5 partages. Plus de j'aime, pas plus de vues ; petit échantillon, aucun changement. Format du 14/12 : 1 seule vidéo avec stats, pas encore assez de données.
+- Compte : 50 abonnés (17/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Stock : 6 prêtes (c0228-c0233) ; 52 passages libres.
+
 ## 2026-12-19 — point quotidien
 - Publication : c0226 Ash-Shu'ara 69-89 « L'histoire d'Ibrahim » (Maher Al-Muaiqly, courte 1 min 46) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 852, 18 h = 709), id 475523282. Vidéo vérifiée (titre en haut, fond lumière dorée, arabe et français lisibles et non coupés, mention en bas, aucun silence). Décembre : 12/20 (cible du jour 13).
 - Statuts Metricool : les 11 vidéos précédentes sont « publiées », aucune erreur. Az-Zumar 68-75 (18/12 au soir) pas encore dans les stats : à surveiller demain. Toujours absentes : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12) ; ne pas les republier.
