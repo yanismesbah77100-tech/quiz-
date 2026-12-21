@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-21 — point quotidien
+- Publication : c0228 Al-Mu'minun 101-118 « Le Jour du Jugement » (Maher Al-Muaiqly, longue 2 min 54) programmée aujourd'hui 18:00 (meilleur créneau : 18 h = 1096, 10 h = 1089), id 477952923. Vidéo vérifiée (titre en haut, fond nuit, arabe et français lisibles et non coupés, mention en bas, aucun silence). Décembre : 14/20 (cible du jour 14).
+- Statuts Metricool : les 13 vidéos de décembre sont « publiées », aucune erreur. Metricool n'a toujours pas de nouvelles stats par vidéo depuis le 19/12 (chiffres identiques) : Az-Zumar 68-75, Ash-Shu'ara 69-89, Al-Isra 23-28 pas encore visibles, non considérées bloquées. Toujours absentes : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12) ; ne pas les republier.
+- Noir-halo : 6 vidéos avec stats, 534 vues en moyenne, 17,0 % de j'aime. Ancien style : ~665 vues, ~11,7 % de j'aime. Plus de j'aime, pas plus de vues ; aucun changement. Format du 14/12 : pas encore assez de données.
+- Compte : 50 abonnés (17/12). Temps moyen regardé, % jusqu'au bout, enregistrements, sexe, pays : vides.
+- Stock : 5 prêtes (c0229-c0233) ; 52 passages libres.
+
 ## 2026-12-20 — point quotidien
 - Publication : c0227 Al-Isra 23-28 « Les parents » (Maher Al-Muaiqly, courte 1 min 11) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 816, 18 h = 677), id 476661418. Vidéo vérifiée (titre en haut, fond doré, arabe et français lisibles et non coupés, mention en bas, aucun silence). Prévue 23-27, le générateur a ajouté le verset 28 pour dépasser 1 minute : légende et published.json indiquent 23-28. Décembre : 13/20 (cible du jour 13).
 - Statuts Metricool : les 12 vidéos précédentes sont « publiées », aucune erreur. Az-Zumar 68-75 (18/12) et Ash-Shu'ara 69-89 (19/12) pas encore dans les stats, mais Metricool n'a aucune nouvelle donnée depuis hier : pas considérées bloquées, à vérifier demain. Toujours absentes : Yunus 37:139-148 (01/12), Al-Haqqa 13-37 (07/12), Qaf 16-35 (09/12) ; ne pas les republier.
