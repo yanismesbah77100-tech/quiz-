@@ -879,6 +879,33 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La patience d'Ayyoub"
+  },
+  {
+   "name": "c0234",
+   "surah": 19,
+   "from": 41,
+   "to": 50,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Ibrahim et son p\u00e8re"
+  },
+  {
+   "name": "c0235",
+   "surah": 27,
+   "from": 15,
+   "to": 19,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Sulayman et la fourmi"
+  },
+  {
+   "name": "c0236",
+   "surah": 28,
+   "from": 76,
+   "to": 83,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Qarun et sa richesse"
   }
  ]
 }
