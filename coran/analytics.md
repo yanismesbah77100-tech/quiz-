@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-23 — point quotidien
+- Publication : aucune aujourd'hui. Décembre : 15/20, cible du jour 15 (arrondi sup. de 20×23/31) → on est pile dans le rythme.
+- Statuts Metricool : les 15 vidéos de décembre sont « publiées », aucune erreur. Les stats par vidéo sont reparties : Az-Zumar 68-75 (705 vues), Ash-Shu'ara 69-89 (765), Al-Isra 23-28 (393), Al-Mu'minun 101-118 (711) et Al-Infitar 1-19 (442, < 24 h) sont bien là. Toujours absentes : Yunus 37:139-148, Al-Haqqa 13-37, Qaf 16-35 (déjà signalées, ne pas republier).
+- Noir-halo (11 vidéos visibles) : 571 vues en moyenne, 15,3 % de j'aime ; ancien style (6 vidéos fin nov.–2/12) : 667 vues, 12,2 % de j'aime. Longues ≈ 557 vues, courtes ≈ 589 vues : pas d'écart net. Aucun changement.
+- Compte : 53 abonnés (21/12). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides dans Metricool.
+- Stock : 7 prêtes (c0230-c0236), 49 passages libres → pas de génération.
+
 ## 2026-12-22 — point quotidien
 - Publication : c0229 Al-Infitar 1-19 « Le Jour du Jugement » (Maher Al-Muaiqly, courte 1 min 27) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 1136, 18 h = 1119), id 479854145. Vidéo vérifiée (titre en haut, fond nuit, arabe et français lisibles et non coupés, mention en bas). Décembre : 15/20 (cible du jour 15).
 - Statuts Metricool : les 14 vidéos de décembre sont « publiées », aucune erreur. Stats par vidéo toujours figées depuis le 19/12 (mêmes chiffres) : Az-Zumar 68-75, Ash-Shu'ara 69-89, Al-Isra 23-28, Al-Mu'minun 101-118 pas encore visibles, non considérées bloquées. Toujours absentes : Yunus 37:139-148, Al-Haqqa 13-37, Qaf 16-35.
