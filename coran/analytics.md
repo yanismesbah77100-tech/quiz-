@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-24 — point quotidien
+- Publication : c0230 Al-Mu'minun 1-12 « Les croyants qui réussissent » (Maher Al-Muaiqly, courte 1 min 02) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 1471, 18 h = 1378), id 483714201. Vidéo vérifiée (fond noir halo, arabe et français lisibles et non coupés, mention en bas « (1–12) »). Décembre : 16/20 (cible du jour 16).
+- Statuts Metricool : les 15 vidéos précédentes de décembre sont « publiées », aucune erreur. Stats par vidéo identiques à hier (Metricool pas encore rafraîchi). Toujours absentes : Yunus 37:139-148, Al-Haqqa 13-37, Qaf 16-35 (ne pas republier).
+- Noir-halo vs ancien style : inchangé (≈571 vs ≈667 vues, 15,3 % vs 12,2 % de j'aime). Longues/courtes : pas d'écart net. Aucun changement.
+- Compte : 53 abonnés (21/12). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides dans Metricool.
+- Stock : 6 prêtes (c0231-c0236), 49 passages libres → pas de génération.
+
 ## 2026-12-23 — point quotidien
 - Publication : aucune aujourd'hui. Décembre : 15/20, cible du jour 15 (arrondi sup. de 20×23/31) → on est pile dans le rythme.
 - Statuts Metricool : les 15 vidéos de décembre sont « publiées », aucune erreur. Les stats par vidéo sont reparties : Az-Zumar 68-75 (705 vues), Ash-Shu'ara 69-89 (765), Al-Isra 23-28 (393), Al-Mu'minun 101-118 (711) et Al-Infitar 1-19 (442, < 24 h) sont bien là. Toujours absentes : Yunus 37:139-148, Al-Haqqa 13-37, Qaf 16-35 (déjà signalées, ne pas republier).
