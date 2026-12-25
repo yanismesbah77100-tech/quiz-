@@ -871,7 +871,7 @@
    "hook": "L'invocation d'Assiya",
    "court": true,
    "min_dur": 18,
-   "name": "c0243"
+   "name": "c0258"
   },
   {
    "name": "c0244",
@@ -891,7 +891,7 @@
    "hook": "Homme ou femme",
    "court": true,
    "min_dur": 18,
-   "name": "c0245"
+   "name": "c0259"
   },
   {
    "name": "c0246",
@@ -911,7 +911,7 @@
    "hook": "Une vie heureuse",
    "court": true,
    "min_dur": 18,
-   "name": "c0247"
+   "name": "c0260"
   },
   {
    "name": "c0248",
@@ -931,7 +931,7 @@
    "hook": "Les croyants et les croyantes",
    "court": true,
    "min_dur": 18,
-   "name": "c0249"
+   "name": "c0261"
   },
   {
    "name": "c0250",
@@ -996,7 +996,7 @@
    "min_dur": 18
   },
   {
-   "name": "c0256",
+   "name": "c0262",
    "surah": 14,
    "from": 7,
    "to": 7,
@@ -1007,7 +1007,7 @@
    "min_dur": 18
   },
   {
-   "name": "c0257",
+   "name": "c0263",
    "surah": 40,
    "from": 60,
    "to": 60,

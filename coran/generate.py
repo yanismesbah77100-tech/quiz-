@@ -1018,7 +1018,8 @@ def main():
                     passage = p
             items, _ = gather(v, tmp, rec["folder"])
             nom = v.get("nom") or passage.get("nom") or items[0]["surah"]
-            cfg_global["_caption"] = f"Sourate {nom} ({items[0]['a'] or 1}–{items[-1]['a']})  •  {rec['name']}"
+            _v1, _v2 = items[0]['a'] or 1, items[-1]['a']
+            cfg_global["_caption"] = f"Sourate {nom} ({_v1 if _v1 == _v2 else f'{_v1}–{_v2}'})  •  {rec['name']}"
             num = int(v["name"].lstrip("c") or 0)
             hook = HOOKS[num % len(HOOKS)]
             bgs = json.load(open(os.path.join(HERE, "backgrounds.json"), encoding="utf-8"))
