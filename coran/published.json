@@ -927,5 +927,19 @@
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo",
   "format": "theme-titre-couleurs"
+ },
+ {
+  "video": "c0231",
+  "surah": 75,
+  "from": 20,
+  "to": 40,
+  "date": "2026-12-25T10:00:00+01:00",
+  "metricool_id": 485191881,
+  "title": "Sourate Al-Qiyama (20-40) | Maher Al-Muaiqly | La mort",
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "format": "theme-titre-couleurs"
  }
 ]

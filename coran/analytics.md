@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-25 — point quotidien
+- Publication : c0231 Al-Qiyama 20-40 « La mort » (Maher Al-Muaiqly, courte 1 min 11) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 1379, 18 h = 1222), id 485191881. Vidéo vérifiée (fond nuit, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 17/20 (cible du jour 17).
+- Statuts Metricool : les 16 vidéos précédentes de décembre sont « publiées », aucune erreur. Stats par vidéo identiques à hier ; Al-Mu'minun 1-12 (24/12) pas encore visible (< 24 h, normal). Toujours absentes : Yunus 37:139-148, Al-Haqqa 13-37, Qaf 16-35 (ne pas republier).
+- Noir-halo vs ancien style : inchangé (≈571 vs ≈667 vues, 15,3 % vs 12,2 % de j'aime). Aucun changement.
+- Compte : 53 abonnés (21/12). Temps moyen regardé, % jusqu'au bout, sexe, pays : toujours vides dans Metricool.
+- Stock : 5 prêtes (c0232-c0236), 49 passages libres → pas de génération.
+
 ## 2026-12-24 — point quotidien
 - Publication : c0230 Al-Mu'minun 1-12 « Les croyants qui réussissent » (Maher Al-Muaiqly, courte 1 min 02) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 1471, 18 h = 1378), id 483714201. Vidéo vérifiée (fond noir halo, arabe et français lisibles et non coupés, mention en bas « (1–12) »). Décembre : 16/20 (cible du jour 16).
 - Statuts Metricool : les 15 vidéos précédentes de décembre sont « publiées », aucune erreur. Stats par vidéo identiques à hier (Metricool pas encore rafraîchi). Toujours absentes : Yunus 37:139-148, Al-Haqqa 13-37, Qaf 16-35 (ne pas republier).
