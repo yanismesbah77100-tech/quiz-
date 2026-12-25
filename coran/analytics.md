@@ -2,6 +2,12 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-25 (après-midi) — changement de stratégie avec Yanis
+- Constat : vues plafonnées à 300-800. Meilleures vidéos = courtes et versets très connus (Al-Baqara 286 : 1 892 ; Ayat al-Kursi : 1 782 ; Al-Baqara 152-157 : 1 130). Longues 2-4 min souvent les plus faibles (Ar-Rahman 46-78 : 167 ; Yusuf 88-98 : 225).
+- Décision de Yanis : alternance 1 courte / 1 d'environ 1 min, plus de longues ; il poste lui-même 1-2 vidéos de plus par jour.
+- Fait : generate.py accepte "min_dur" par vidéo ; 21 passages courts ajoutés ; 6 courtes générées (c0237-c0242, 11 à 27 s, vérifiées) et intercalées avec c0232-c0236. Pour les prochaines courtes, minimum 18 s (le verset suivant est ajouté si besoin).
+- Audience (sexe, âge, pays, source des vues, temps regardé) : VIDE dans Metricool, tous les indicateurs testés (TKDG, TKDC, TKDS, TKDV, TKPO13-23). Le compte n'est probablement pas en compte professionnel. Captures demandées à Yanis avant de changer le visuel.
+
 ## 2026-12-25 — point quotidien
 - Publication : c0231 Al-Qiyama 20-40 « La mort » (Maher Al-Muaiqly, courte 1 min 11) programmée aujourd'hui 10:00 (meilleur créneau : 10 h = 1379, 18 h = 1222), id 485191881. Vidéo vérifiée (fond nuit, arabe et français lisibles et non coupés, mention en bas, son dès le début). Décembre : 17/20 (cible du jour 17).
 - Statuts Metricool : les 16 vidéos précédentes de décembre sont « publiées », aucune erreur. Stats par vidéo identiques à hier ; Al-Mu'minun 1-12 (24/12) pas encore visible (< 24 h, normal). Toujours absentes : Yunus 37:139-148, Al-Haqqa 13-37, Qaf 16-35 (ne pas republier).

@@ -44,7 +44,7 @@ def main():
     for p in free[:n]:
         num += 1
         name = f"c{num:04d}"
-        queue["videos"].append({"name": name, "surah": p["surah"], "from": p["from"], "to": p["to"], "mode": "recit", **({"reciter": p["reciter"]} if p.get("reciter") else {}), **({"hook": p["hook"]} if p.get("hook") else {}), **({"court": True, "min_dur": 0} if p.get("court") else {})})
+        queue["videos"].append({"name": name, "surah": p["surah"], "from": p["from"], "to": p["to"], "mode": "recit", **({"reciter": p["reciter"]} if p.get("reciter") else {}), **({"hook": p["hook"]} if p.get("hook") else {}), **({"court": True, "min_dur": 18} if p.get("court") else {})})
         added.append(name)
     if len(added) < n:
         sys.exit("Plus assez de passages dans coran/passages.json")
