@@ -435,16 +435,17 @@ def layout_noir(pages, idx, titre=None):
     # 06/12 (Yanis : « texte trop gros ») : tailles réduites et marges larges pour rester
     # dans la zone visible de TikTok (boutons à droite, légende en bas)
     top, bottom = 430, 1330
-    for size in (66, 62, 58, 54, 50, 46, 42, 38):
+    # 25/12 : public à 85 % en France → traduction française plus grande, arabe un peu réduit
+    for size in (60, 56, 52, 48, 44, 40, 36):
         af = F(AR_QURAN, size)
         al = wrap(d, ar, af, W - 440, rtl=True)
         alh = int(size * 1.85)
-        if len(al) * alh <= (bottom - top) * 0.60:
+        if len(al) * alh <= (bottom - top) * 0.52:
             break
     gap = 50
-    for fsize in (38, 36, 34, 32, 30, 28, 26, 24):
+    for fsize in (48, 46, 44, 42, 40, 38, 36, 34, 32, 30, 28, 26):
         ff = F(FR_SERIF, fsize)
-        fl = wrap(d, fr, ff, W - 460)
+        fl = wrap(d, fr, ff, W - 380)
         flh = int(fsize * 1.38)
         if len(al) * alh + gap + len(fl) * flh <= bottom - top:
             break
@@ -974,11 +975,11 @@ def fond_selon_theme(texte, num):
     patience, réconfort -> lumière dorée ; le reste (prophètes, signes...) -> les 3 en alternance."""
     t = texte.lower()
     if any(m in t for m in ("jugement", "mort", "enfer", "résurrection", "heure", "châtiment", "fin du monde", "menace")):
-        return ("nuit", "aurore")[num % 2]
+        return "nuit"  # 25/12 : plus de fond « aurore » bleu-violet
     if any(m in t for m in ("paradis", "jardin", "miséricord", "pardon", "patience", "réconfort", "repentir",
                             "apaisée", "espoir", "invocation", "lumière", "parents")):
         return "or"
-    return ("nuit", "or", "aurore")[num % 3]
+    return "or"  # 25/12 : fond doré chaud par défaut
 
 
 def main():

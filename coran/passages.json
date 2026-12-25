@@ -1020,5 +1020,45 @@
   "long": true,
   "reciter": "MaherAlMuaiqly128kbps",
   "cible": "tous (sourate complète)"
+ },
+ {
+  "surah": 66,
+  "from": 11,
+  "to": 11,
+  "hook": "L'invocation d'Assiya",
+  "theme": "L'invocation d'Assiya",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "femmes",
+  "court": true
+ },
+ {
+  "surah": 3,
+  "from": 195,
+  "to": 195,
+  "hook": "Homme ou femme",
+  "theme": "Homme ou femme",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "femmes",
+  "court": true
+ },
+ {
+  "surah": 16,
+  "from": 97,
+  "to": 97,
+  "hook": "Une vie heureuse",
+  "theme": "Une vie heureuse",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "femmes",
+  "court": true
+ },
+ {
+  "surah": 33,
+  "from": 35,
+  "to": 35,
+  "hook": "Les croyants et les croyantes",
+  "theme": "Les croyants et les croyantes",
+  "reciter": "MaherAlMuaiqly128kbps",
+  "cible": "femmes",
+  "court": true
  }
 ]

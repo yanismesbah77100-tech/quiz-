@@ -2,6 +2,12 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-25 (soir) — analyse du public (captures TikTok de Yanis, 25/10-23/12)
+- 22,2 K vues en 60 j (4 K sur les 7 derniers jours), 2,9 K j'aime, 58 commentaires, 38 partages, 101 vues du profil.
+- Public : 64 % femmes, 35 % hommes. 25-34 ans 39 %, 18-24 ans 27,5 %, 35-44 ans 17,6 %, 45-54 ans 11,8 %. France 85 %, Belgique 5 %, La Réunion 1,3 %.
+- Sources : « Pour toi » 94,6 %, recherche 3,9 %, profil 1,5 %, abonnés 0 %. Recherches : « sourate 59 verset 21 à 24 », « galou nouh », « Al baqarah 286 », « sourate taha », « muhammad hamidullah ».
+- Changements : traduction française agrandie (jusqu'à 48 au lieu de 38), arabe un peu réduit ; fond doré chaud par défaut, fond nuit seulement pour Jugement/mort, plus de fond aurore bleu-violet ; titre et légende au format « Sourate X verset(s) … » (comme les recherches) ; 4 passages courts ajoutés (66:11, 3:195, 16:97, 33:35). Stock refait avec le nouveau visuel : c0243-c0257 (anciennes c0232-c0242 abandonnées, jamais publiées).
+
 ## 2026-12-25 (après-midi) — changement de stratégie avec Yanis
 - Constat : vues plafonnées à 300-800. Meilleures vidéos = courtes et versets très connus (Al-Baqara 286 : 1 892 ; Ayat al-Kursi : 1 782 ; Al-Baqara 152-157 : 1 130). Longues 2-4 min souvent les plus faibles (Ar-Rahman 46-78 : 167 ; Yusuf 88-98 : 225).
 - Décision de Yanis : alternance 1 courte / 1 d'environ 1 min, plus de longues ; il poste lui-même 1-2 vidéos de plus par jour.
