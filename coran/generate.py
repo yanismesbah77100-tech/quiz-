@@ -693,7 +693,8 @@ def gather(v, tmp, folder):
 
     for n in range(v["from"], v["to"] + 1):
         add(v["surah"], n)
-    while duration() < MIN_DUR:
+    min_dur = float(v.get("min_dur", MIN_DUR))  # vidéos courtes (25/12) : "min_dur": 0, pas d'extension
+    while duration() < min_dur:
         last = items[-1]
         if last["a"] < last["n_ayahs"]:
             add(last["s"], last["a"] + 1)

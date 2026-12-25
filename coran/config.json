@@ -35,5 +35,6 @@
  "fond": "theme",
  "titre_haut": true,
  "mots_couleur": true,
- "note_14_12": "14/12/2026 (Yanis) : titre du thème en haut, mots forts de la traduction en couleur (rouge = Jugement/enfer, doré = paradis/pardon), fond selon le thème (nuit / aurore / or), vidéos plus courtes (2 courtes de 60-90 s pour 1 longue)."
+ "note_14_12": "14/12/2026 (Yanis) : titre du thème en haut, mots forts de la traduction en couleur (rouge = Jugement/enfer, doré = paradis/pardon), fond selon le thème (nuit / aurore / or), vidéos plus courtes (2 courtes de 60-90 s pour 1 longue).",
+ "note_25_12": "25/12/2026 (Yanis) : vues plafonnées < 800 → alternance 1 courte (20-45 s, versets forts et connus, \"court\": true, sans extension) / 1 d'environ 1 min ; plus de longues de 2-4 min pour l'instant. Yanis poste lui-même 1-2 vidéos de plus par jour (liens envoyés chaque jour)."
 }

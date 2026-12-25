@@ -863,6 +863,17 @@
    "hook": "La mort"
   },
   {
+   "name": "c0237",
+   "surah": 3,
+   "from": 173,
+   "to": 174,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "court": true,
+   "min_dur": 0,
+   "hook": "Allah nous suffit"
+  },
+  {
    "name": "c0232",
    "surah": 18,
    "from": 1,
@@ -870,6 +881,17 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Le d\u00e9but d'Al-Kahf"
+  },
+  {
+   "name": "c0238",
+   "surah": 103,
+   "from": 1,
+   "to": 3,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "court": true,
+   "min_dur": 0,
+   "hook": "Le temps"
   },
   {
    "name": "c0233",
@@ -881,6 +903,17 @@
    "hook": "La patience d'Ayyoub"
   },
   {
+   "name": "c0239",
+   "surah": 13,
+   "from": 28,
+   "to": 29,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "court": true,
+   "min_dur": 0,
+   "hook": "Les c\u0153urs s'apaisent"
+  },
+  {
    "name": "c0234",
    "surah": 19,
    "from": 41,
@@ -888,6 +921,17 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Ibrahim et son p\u00e8re"
+  },
+  {
+   "name": "c0240",
+   "surah": 3,
+   "from": 8,
+   "to": 9,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Un c\u0153ur ferme",
+   "court": true,
+   "min_dur": 0
   },
   {
    "name": "c0235",
@@ -899,6 +943,17 @@
    "hook": "Sulayman et la fourmi"
   },
   {
+   "name": "c0241",
+   "surah": 14,
+   "from": 7,
+   "to": 7,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La reconnaissance",
+   "court": true,
+   "min_dur": 0
+  },
+  {
    "name": "c0236",
    "surah": 28,
    "from": 76,
@@ -906,6 +961,17 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Qarun et sa richesse"
+  },
+  {
+   "name": "c0242",
+   "surah": 40,
+   "from": 60,
+   "to": 60,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Invoquez-Moi",
+   "court": true,
+   "min_dur": 0
   }
  ]
 }
