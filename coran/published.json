@@ -941,5 +941,37 @@
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo",
   "format": "theme-titre-couleurs"
+ },
+ {
+  "video": "c0258",
+  "surah": 66,
+  "from": 11,
+  "to": 11,
+  "date": "2026-12-26T13:00:00+01:00",
+  "title": "Sourate At-Tahrim verset 11 | Maher Al-Muaiqly | L'invocation d'Assiya",
+  "court": true,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12",
+  "manuel": true,
+  "metricool_id": null
+ },
+ {
+  "video": "c0244",
+  "surah": 18,
+  "from": 1,
+  "to": 10,
+  "date": "2026-12-26T20:00:00+01:00",
+  "title": "Sourate Al-Kahf versets 1 à 10 | Maher Al-Muaiqly | Le début d'Al-Kahf",
+  "court": false,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12",
+  "manuel": true,
+  "metricool_id": null
  }
 ]

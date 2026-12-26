@@ -2,6 +2,12 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-26 — point quotidien
+- Metricool : pas de publication aujourd'hui (décembre 17/20, cible du jour 17 → quota respecté). Les 17 vidéos de décembre sont « publiées », aucune erreur.
+- Stats Metricool non rafraîchies depuis le 22/12 (dernières valeurs identiques, abonnés 53 au 21/12) : Al-Mu'minun 1-12 (24/12) et Al-Qiyama 20-40 (25/12) pas encore visibles — retard de synchronisation probable, pas un blocage. À revérifier demain.
+- Vidéos manuelles préparées pour Yanis (nouveau visuel 25-12) : c0258 At-Tahrim 11 « L'invocation d'Assiya » (24 s, 13:00) et c0244 Al-Kahf 1-10 (1 min 37, 20:00). Vérifiées (texte lisible, mention en bas, son dès le début).
+- Tests courtes vs ~1 min et ancien vs nouveau visuel : pas encore assez de données (premières vidéos nouveau visuel aujourd'hui). Aucun changement de generate.py.
+
 ## 2026-12-25 (soir) — analyse du public (captures TikTok de Yanis, 25/10-23/12)
 - 22,2 K vues en 60 j (4 K sur les 7 derniers jours), 2,9 K j'aime, 58 commentaires, 38 partages, 101 vues du profil.
 - Public : 64 % femmes, 35 % hommes. 25-34 ans 39 %, 18-24 ans 27,5 %, 35-44 ans 17,6 %, 45-54 ans 11,8 %. France 85 %, Belgique 5 %, La Réunion 1,3 %.
