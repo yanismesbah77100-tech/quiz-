@@ -973,5 +973,53 @@
   "visuel": "25-12",
   "manuel": true,
   "metricool_id": null
+ },
+ {
+  "video": "c0259",
+  "surah": 3,
+  "from": 195,
+  "to": 195,
+  "date": "2026-12-27T10:00:00+01:00",
+  "metricool_id": 487759731,
+  "title": "Sourate Al-Imran verset 195 | Maher Al-Muaiqly | Homme ou femme",
+  "court": true,
+  "manuel": false,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
+ },
+ {
+  "video": "c0246",
+  "surah": 38,
+  "from": 41,
+  "to": 48,
+  "date": "2026-12-27T13:00:00+01:00",
+  "metricool_id": null,
+  "title": "Sourate Sad versets 41 à 48 | Maher Al-Muaiqly | La patience d'Ayyoub",
+  "court": false,
+  "manuel": true,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
+ },
+ {
+  "video": "c0261",
+  "surah": 33,
+  "from": 35,
+  "to": 35,
+  "date": "2026-12-27T20:00:00+01:00",
+  "metricool_id": null,
+  "title": "Sourate Al-Ahzab verset 35 | Maher Al-Muaiqly | Les croyants et les croyantes",
+  "court": true,
+  "manuel": true,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
  }
 ]

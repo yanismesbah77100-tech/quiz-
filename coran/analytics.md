@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-27 — point quotidien
+- Metricool : c0259 Al-Imran 195 « Homme ou femme » (courte, 46 s, nouveau visuel) programmée aujourd'hui 10:00 (10 h = 816, 18 h = 677), id 487759731. Vérifiée. Décembre : 18/20 (cible du jour 18). Les 17 vidéos précédentes sont « publiées », aucune erreur.
+- Stats rafraîchies : Al-Qiyama 20-40 (25/12) 679 vues, 15,5 % de j'aime ; Al-Mu'minun 1-12 (24/12) 698 vues, 17,2 % de j'aime. Abonnés : 57 (25/12, +4).
+- Vidéo manuelle c0258 At-Tahrim 11 (24 s) postée par Yanis le 26/12 vers 13:57, légende « #islam » seulement : 308 vues, 16 j'aime (5,2 %) en moins d'un jour. c0244 Al-Kahf 1-10 (manuelle, 26/12 20:00) pas encore dans les stats (< 3 jours, normal).
+- Problème trouvé : c0260 An-Nahl 97 « Une vie heureuse » avait le fond bleu nuit (le mot « heureuse » contient « heure », pris pour le Jugement). Corrigé dans generate.py (« heure » en mot entier, testé) ; vidéo refaite sous le nom c0264, c0260 jamais utilisée. Aucune autre vidéo prête touchée.
+- c0246 Sad : prévue 41-44, la vidéo va jusqu'au verset 48 → légende 41 à 48.
+- Tests courtes vs ~1 min et ancien vs nouveau visuel : pas encore assez de données (1 seule vidéo nouveau visuel dans les stats).
+
 ## 2026-12-26 — point quotidien
 - Metricool : pas de publication aujourd'hui (décembre 17/20, cible du jour 17 → quota respecté). Les 17 vidéos de décembre sont « publiées », aucune erreur.
 - Stats Metricool non rafraîchies depuis le 22/12 (dernières valeurs identiques, abonnés 53 au 21/12) : Al-Mu'minun 1-12 (24/12) et Al-Qiyama 20-40 (25/12) pas encore visibles — retard de synchronisation probable, pas un blocage. À revérifier demain.

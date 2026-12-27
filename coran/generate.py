@@ -19,6 +19,7 @@ import json
 import math
 import os
 import random
+import re
 import subprocess
 import sys
 import tempfile
@@ -974,7 +975,8 @@ def fond_selon_theme(texte, num):
     """Jugement, mort, enfer -> nuit / aurore (en alternance) ; paradis, miséricorde, pardon,
     patience, réconfort -> lumière dorée ; le reste (prophètes, signes...) -> les 3 en alternance."""
     t = texte.lower()
-    if any(m in t for m in ("jugement", "mort", "enfer", "résurrection", "heure", "châtiment", "fin du monde", "menace")):
+    # 27/12 : « heure » en mot entier (sinon « heureuse » donnait le fond nuit)
+    if any(m in t for m in ("jugement", "mort", "enfer", "résurrection", "châtiment", "fin du monde", "menace")) or re.search(r"\bheure\b", t):
         return "nuit"  # 25/12 : plus de fond « aurore » bleu-violet
     if any(m in t for m in ("paradis", "jardin", "miséricord", "pardon", "patience", "réconfort", "repentir",
                             "apaisée", "espoir", "invocation", "lumière", "parents")):
