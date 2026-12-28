@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-28 — point quotidien
+- Metricool : c0264 An-Nahl 97-98 « Une vie heureuse » (courte, 23 s, nouveau visuel, fond doré) programmée aujourd'hui 18:00 (18 h = 1096, 10 h = 1089), id 489369224. Vérifiée. Décembre : 19/20 (cible du jour 19). Les 18 vidéos précédentes sont « publiées », aucune erreur.
+- Vidéos manuelles pour Yanis : c0250 An-Naml 15-19 « Sulayman et la fourmi » (1 min 21, 13:00) et c0251 Al-Imran 173-174 « Allah nous suffit » (27 s, 20:00). Vérifiées.
+- c0248 Maryam 41-50 écartée : 1 min 51, trop longue pour le format ~1 min (marquée a_valider dans la file).
+- Stats : Metricool pas rafraîchi depuis hier (mêmes chiffres). Al-Imran 195 (27/12) pas encore visible (< 24 h). Manuelles : c0244 Al-Kahf 1-10 (26/12) pas encore dans les stats (2 jours, à revoir demain) ; c0246 et c0261 (27/12) pas encore. Abonnés : 57 (25/12).
+- Tests courtes vs ~1 min et ancien vs nouveau visuel : pas encore assez de données.
+
 ## 2026-12-27 — point quotidien
 - Metricool : c0259 Al-Imran 195 « Homme ou femme » (courte, 46 s, nouveau visuel) programmée aujourd'hui 10:00 (10 h = 816, 18 h = 677), id 487759731. Vérifiée. Décembre : 18/20 (cible du jour 18). Les 17 vidéos précédentes sont « publiées », aucune erreur.
 - Stats rafraîchies : Al-Qiyama 20-40 (25/12) 679 vues, 15,5 % de j'aime ; Al-Mu'minun 1-12 (24/12) 698 vues, 17,2 % de j'aime. Abonnés : 57 (25/12, +4).

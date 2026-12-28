@@ -920,7 +920,9 @@
    "to": 50,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Ibrahim et son p\u00e8re"
+   "hook": "Ibrahim et son p\u00e8re",
+   "a_valider": true,
+   "note": "28/12 : 1 min 51, trop longue (> 100 s), non utilis\u00e9e"
   },
   {
    "surah": 33,

@@ -1021,5 +1021,53 @@
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo",
   "visuel": "25-12"
+ },
+ {
+  "video": "c0264",
+  "surah": 16,
+  "from": 97,
+  "to": 98,
+  "date": "2026-12-28T18:00:00+01:00",
+  "metricool_id": 489369224,
+  "title": "Sourate An-Nahl versets 97 à 98 | Maher Al-Muaiqly | Une vie heureuse",
+  "court": true,
+  "manuel": false,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
+ },
+ {
+  "video": "c0250",
+  "surah": 27,
+  "from": 15,
+  "to": 19,
+  "date": "2026-12-28T13:00:00+01:00",
+  "metricool_id": null,
+  "title": "Sourate An-Naml versets 15 à 19 | Maher Al-Muaiqly | Sulayman et la fourmi",
+  "court": false,
+  "manuel": true,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
+ },
+ {
+  "video": "c0251",
+  "surah": 3,
+  "from": 173,
+  "to": 174,
+  "date": "2026-12-28T20:00:00+01:00",
+  "metricool_id": null,
+  "title": "Sourate Al-Imran versets 173 à 174 | Maher Al-Muaiqly | Allah nous suffit",
+  "court": true,
+  "manuel": true,
+  "compte": "lem7710",
+  "long": false,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
  }
 ]
