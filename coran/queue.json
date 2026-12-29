@@ -962,7 +962,8 @@
    "to": 83,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Qarun et sa richesse"
+   "hook": "Qarun et sa richesse",
+   "a_valider": "2 min 40, trop longue pour le format ~1 min (29/12)"
   },
   {
    "name": "c0253",
@@ -1016,6 +1017,66 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Invoquez-Moi",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0265",
+   "surah": 12,
+   "from": 36,
+   "to": 42,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Youssouf en prison"
+  },
+  {
+   "name": "c0266",
+   "surah": 3,
+   "from": 185,
+   "to": 185,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Toute \u00e2me go\u00fbtera la mort",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0267",
+   "surah": 38,
+   "from": 21,
+   "to": 26,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Dawud et les deux plaideurs"
+  },
+  {
+   "name": "c0268",
+   "surah": 55,
+   "from": 26,
+   "to": 27,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Tout dispara\u00eetra",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0269",
+   "surah": 2,
+   "from": 67,
+   "to": 73,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Moussa et la vache"
+  },
+  {
+   "name": "c0270",
+   "surah": 2,
+   "from": 201,
+   "to": 202,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'invocation du bien",
    "court": true,
    "min_dur": 18
   }
