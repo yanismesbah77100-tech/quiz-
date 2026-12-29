@@ -1069,5 +1069,39 @@
   "reciter": "Maher Al-Muaiqly",
   "style": "noir-halo",
   "visuel": "25-12"
+ },
+ {
+  "video": "c0253",
+  "surah": 103,
+  "from": 1,
+  "to": 3,
+  "date": "2026-12-29T13:00:00+01:00",
+  "title": "Sourate Al-Asr versets 1 à 3 | Maher Al-Muaiqly | Le temps",
+  "url": "https://github.com/yanismesbah77100-tech/quiz-/releases/download/coran/c0253.mp4",
+  "compte": "lem7710",
+  "long": false,
+  "court": true,
+  "manuel": true,
+  "metricool_id": null,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
+ },
+ {
+  "video": "c0254",
+  "surah": 13,
+  "from": 28,
+  "to": 29,
+  "date": "2026-12-29T20:00:00+01:00",
+  "title": "Sourate Ar-Ra'd versets 28 à 29 | Maher Al-Muaiqly | Les cœurs s'apaisent",
+  "url": "https://github.com/yanismesbah77100-tech/quiz-/releases/download/coran/c0254.mp4",
+  "compte": "lem7710",
+  "long": false,
+  "court": true,
+  "manuel": true,
+  "metricool_id": null,
+  "reciter": "Maher Al-Muaiqly",
+  "style": "noir-halo",
+  "visuel": "25-12"
  }
 ]

@@ -1027,7 +1027,8 @@
    "to": 42,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Youssouf en prison"
+   "hook": "Youssouf en prison",
+   "a_valider": "2 min 40, trop longue pour le format ~1 min (29/12)"
   },
   {
    "name": "c0266",
@@ -1047,7 +1048,8 @@
    "to": 26,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Dawud et les deux plaideurs"
+   "hook": "Dawud et les deux plaideurs",
+   "a_valider": "1 min 45, trop longue pour le format ~1 min (29/12)"
   },
   {
    "name": "c0268",
@@ -1067,7 +1069,8 @@
    "to": 73,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Moussa et la vache"
+   "hook": "Moussa et la vache",
+   "a_valider": "1 min 47, trop longue pour le format ~1 min (29/12)"
   },
   {
    "name": "c0270",
@@ -1077,6 +1080,46 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "L'invocation du bien",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0271",
+   "surah": 3,
+   "from": 35,
+   "to": 37,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La m\u00e8re de Maryam"
+  },
+  {
+   "name": "c0272",
+   "surah": 7,
+   "from": 23,
+   "to": 23,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le repentir d'Adam",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0273",
+   "surah": 30,
+   "from": 20,
+   "to": 25,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Parmi Ses signes"
+  },
+  {
+   "name": "c0274",
+   "surah": 15,
+   "from": 97,
+   "to": 99,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Quand le c\u0153ur se serre",
    "court": true,
    "min_dur": 18
   }

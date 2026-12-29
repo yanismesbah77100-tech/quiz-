@@ -2,6 +2,13 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-29 — point quotidien
+- Metricool : pas de publication aujourd'hui (décembre 19/20, cible du jour 19 → quota respecté). Les 19 vidéos de décembre sont « publiées », aucune erreur.
+- Vidéos manuelles pour Yanis : c0253 Al-Asr 1-3 « Le temps » (22 s, 13:00) et c0254 Ar-Ra'd 28-29 « Les cœurs s'apaisent » (28 s, 20:00). Vérifiées. Deux courtes aujourd'hui : aucune vidéo ~1 min dans la bonne durée.
+- Problème : les passages « ~1 min » de 6-7 versets sortent trop longs avec Maher Al-Muaiqly : c0252 Al-Qasas 76-83 (2 min 40), c0265 Yusuf 36-42 (2 min 40), c0267 Sad 21-26 (1 min 45), c0269 Al-Baqara 67-73 (1 min 47) → écartées (a_valider). Pour les prochains passages ~1 min : 2 à 4 versets moyens. 4 vidéos en plus lancées (c0271-c0274, dont 2 de 3 et 6 versets), à vérifier demain.
+- Stats : Metricool pas rafraîchi (dernière vidéo visible : c0258 du 26/12, 308 vues). Al-Imran 195 (27/12) et An-Nahl 97-98 (28/12) pas encore visibles. Manuelle c0244 Al-Kahf 1-10 (26/12 20:00) : pas encore dans les stats après 3 jours → pas encore postée ? (mais Metricool n'a rien de nouveau depuis le 26/12, à revoir). Abonnés : 57 (25/12).
+- Tests courtes vs ~1 min et ancien vs nouveau visuel : pas encore assez de données.
+
 ## 2026-12-28 — point quotidien
 - Metricool : c0264 An-Nahl 97-98 « Une vie heureuse » (courte, 23 s, nouveau visuel, fond doré) programmée aujourd'hui 18:00 (18 h = 1096, 10 h = 1089), id 489369224. Vérifiée. Décembre : 19/20 (cible du jour 19). Les 18 vidéos précédentes sont « publiées », aucune erreur.
 - Vidéos manuelles pour Yanis : c0250 An-Naml 15-19 « Sulayman et la fourmi » (1 min 21, 13:00) et c0251 Al-Imran 173-174 « Allah nous suffit » (27 s, 20:00). Vérifiées.
