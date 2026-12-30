@@ -1,5 +1,5 @@
 {"videos": [
- {"name": "c9104", "surah": 3, "from": 35, "to": 37, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mère de Maryam", "fond": "or", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "ecraser"},
- {"name": "c9105", "surah": 30, "from": 20, "to": 25, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "Parmi Ses signes", "fond": "or", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "ecraser"},
- {"name": "c9106", "surah": 3, "from": 185, "to": 185, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "Toute âme goûtera la mort", "fond": "nuit", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "ecraser"}
+ {"name": "c9107", "surah": 3, "from": 35, "to": 37, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mère de Maryam", "fond": "or", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "sablier"},
+ {"name": "c9108", "surah": 30, "from": 20, "to": 25, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "Parmi Ses signes", "fond": "or", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "engrenages"},
+ {"name": "c9109", "surah": 2, "from": 152, "to": 157, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La patience", "fond": "or", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "spirale"}
 ]}

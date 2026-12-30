@@ -10,6 +10,11 @@ Scènes :
   moulin   : des billes tombent dans le cercle et sont brassées par 3 pales courbes qui tournent
   anneaux  : une bille rebondit dans des anneaux qui tournent ; elle s'échappe par l'ouverture
              et l'anneau éclate en morceaux, puis tout recommence
+  sablier  : deux cônes ; les boules arrivent une à une et s'empilent par couches de couleurs ;
+             quand c'est plein, le sablier se retourne et les boules coulent par le milieu
+  engrenages : couronne dentée + 3 roues dentées qui tournent ; chaque boule écrasée par une dent
+             en fait naître une nouvelle (petites boules couleur sable)
+  spirale  : une spirale tourne ; les boules naissent au centre et sont poussées vers l'extérieur
   grandir  : une bille rebondit et grandit un peu à chaque rebond, en laissant des cercles fins
 
 Utilisation : bg = Satisfaisant(W, H, cx, cy, R, scene, palette, seed) ; bg.frame(t) -> image RGBA
@@ -19,7 +24,9 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-SCENES = ("ecraser", "moulin", "anneaux", "grandir")
+SCENES = ("ecraser", "sablier", "engrenages", "spirale", "moulin", "anneaux", "grandir")
+# 30/12 (Yanis) : modèles qui tournent d'une vidéo à l'autre (jamais deux pareils de suite)
+ROTATION = ("ecraser", "sablier", "engrenages", "spirale")
 PALETTES = {
     # fond doré (par défaut) : billes or, ambre, crème, sable
     "or": [(242, 198, 112), (226, 150, 70), (250, 236, 205), (205, 120, 60), (255, 214, 150)],
@@ -380,6 +387,274 @@ class Satisfaisant:
         col = self.cols[self.ci % len(self.cols)]
         X, Y, rr = (self.bp[0] + o) * k, (self.bp[1] + o) * k, self.br * k
         d.ellipse((X - rr, Y - rr, X + rr, Y + rr), fill=col + (int(255 * a),))
+
+    # ------------------------------------------------------------------ moteur commun (boules)
+    def _eng_init(self, br, Nmax, T_fill):
+        self.br, self.Nmax, self.T_fill = br, Nmax, T_fill
+        self._eng_reset()
+
+    def _eng_reset(self):
+        self.p = np.zeros((0, 2))
+        self.pp = np.zeros((0, 2))
+        self.cool = np.zeros(0)
+        self.bcol = []
+        self.flash = []
+        self.start = self.t
+        self.full_at = None
+        self.fade = None
+
+    def _eng_add(self, pos, col, vel=(0.0, 0.0), flash=False):
+        pos = np.asarray(pos, float)
+        self.p = np.vstack([self.p, pos[None]])
+        self.pp = np.vstack([self.pp, (pos - np.asarray(vel) * self.dt)[None]])
+        self.cool = np.append(self.cool, 0.4)
+        self.bcol.append(col)
+        if flash:
+            self.flash.append([pos[0], pos[1], 0.0])
+
+    def _eng_allowed(self):
+        el = self.t - self.start
+        return 1 + (self.Nmax - 1) * min(1.0, el / self.T_fill) ** 1.5
+
+    def _eng_physics(self, dt, obs, obs_r, wall_r=None, grav=2.0):
+        """Verlet : billes entre elles, obstacles (petits disques de masse infinie), bord du cercle.
+        Renvoie les billes poussées par un obstacle (pour « écraser »)."""
+        R, r = self.R, self.br
+        wall_r = R if wall_r is None else wall_r
+        hit = np.zeros(len(self.p), bool)
+        if not len(self.p):
+            return hit
+        v = (self.p - self.pp) * 0.992
+        self.pp = self.p.copy()
+        self.p = self.p + v + np.array([0, grav * R]) * dt * dt
+        self.cool -= dt
+        for it in range(3):
+            if len(self.p) > 1:
+                d = self.p[:, None, :] - self.p[None, :, :]
+                dist = np.sqrt((d ** 2).sum(-1)) + np.eye(len(self.p)) * 1e9
+                ov = np.clip(2 * r - dist, 0, None)
+                self.p += ((d / dist[..., None]) * (ov[..., None] * 0.5)).sum(1)
+            if obs is not None and len(obs):
+                d = self.p[:, None, :] - obs[None, :, :]
+                dist = np.sqrt((d ** 2).sum(-1)) + 1e-9
+                ov = np.clip(r + obs_r - dist, 0, None)
+                if it == 0:
+                    hit |= ov.max(1) > 0.01 * r
+                self.p += ((d / dist[..., None]) * ov[..., None]).sum(1)
+            dd = np.sqrt((self.p ** 2).sum(-1)) + 1e-9
+            out = dd > wall_r - r
+            self.p[out] *= ((wall_r - r) / dd[out])[:, None]
+        self.flash = [[x, y, a + dt] for x, y, a in self.flash if a + dt < 0.35]
+        return hit
+
+    def _eng_draw(self, d, k, style="brillant"):
+        o = self.S / 2
+        a = 1.0 if self.fade is None else max(0.0, 1 - self.fade / 1.2)
+        r = self.br * k
+        A = int(255 * a)
+        for (x, y), col in zip(self.p, self.bcol):
+            X, Y = (x + o) * k, (y + o) * k
+            if style == "plat":  # boule mate avec un fin contour plus foncé
+                d.ellipse((X - r, Y - r, X + r, Y + r), fill=col + (A,), outline=tuple(int(c * 0.6) for c in col) + (A,), width=max(1, int(0.18 * r)))
+            elif style == "grain":  # petit grain sans reflet
+                d.ellipse((X - r, Y - r, X + r, Y + r), fill=col + (A,))
+            else:
+                d.ellipse((X - r, Y - r, X + r, Y + r), fill=col + (A,))
+                hl = r * 0.36
+                d.ellipse((X - r * 0.42 - hl / 2, Y - r * 0.42 - hl / 2, X - r * 0.42 + hl / 2, Y - r * 0.42 + hl / 2),
+                          fill=(255, 255, 255, int(140 * a)))
+        for x, y, age in self.flash:
+            X, Y = (x + o) * k, (y + o) * k
+            rr = r * (1 + 2.2 * age / 0.35)
+            d.ellipse((X - rr, Y - rr, X + rr, Y + rr), outline=(255, 255, 255, int(200 * (1 - age / 0.35))), width=int(2 * k))
+
+    @staticmethod
+    def _rot(pts, ang, c=(0.0, 0.0)):
+        cs, sn = math.cos(ang), math.sin(ang)
+        q = pts - np.asarray(c)
+        return np.stack([q[:, 0] * cs - q[:, 1] * sn, q[:, 0] * sn + q[:, 1] * cs], 1) + np.asarray(c)
+
+    # ------------------------------------------------------------------ sablier
+    SAB_COLS = [(255, 138, 170), (255, 170, 102), (255, 222, 110), (150, 225, 120), (100, 220, 210), (110, 165, 255), (175, 135, 245), (240, 120, 220)]
+
+    def _init_sablier(self):
+        R = self.R
+        self._eng_init(R * 0.05, 250, 46.0)
+        self.br_obs = R * 0.022
+        pts = []
+        for sgn in (-1, 1):  # cône du haut (-1) et du bas (+1)
+            apex = np.array([0.0, sgn * 0.075 * R])
+            for side in (-1, 1):
+                base = np.array([side * 0.2 * R, sgn * 0.985 * R])
+                for u in np.linspace(0, 1, 40):
+                    pts.append(apex + (base - apex) * u)
+        self.cone = np.array(pts)
+        self.ang = 0.0
+        self.flip = None  # (début, angle de départ)
+        self.next_drop = 0.0
+        self.side = 1
+
+    def _step_sablier(self, dt):
+        R = self.R
+        if self.fade is not None:
+            self.fade += dt
+            if self.fade > 1.6:
+                self._eng_reset()
+                self.ang = 0.0
+                self.flip = None
+            return
+        n = len(self.p)
+        if self.full_at is None and n < self.Nmax and n < self._eng_allowed() and self.t >= self.next_drop:
+            self.side = -self.side
+            col = self.SAB_COLS[(n // 30) % len(self.SAB_COLS)]
+            # les boules arrivent par le haut, d'un côté puis de l'autre du cône
+            c = math.cos(self.ang); sn = math.sin(self.ang)
+            x, y = self.side * 0.5 * R, -0.62 * R
+            self._eng_add((x * c - y * sn, x * sn + y * c), col)
+            self.next_drop = self.t + 0.12
+        if self.full_at is None and n >= self.Nmax:
+            self.full_at = self.t
+        # plein -> on retourne le sablier toutes les 16 s (rotation de 3 s), 3 fois, puis on recommence
+        if self.full_at is not None:
+            el = self.t - self.full_at
+            cyc = int((el - 3) // 16) if el >= 3 else -1
+            if cyc >= 3:
+                self.fade = 0.0
+                return
+            if cyc >= 0:
+                ph = (el - 3) - cyc * 16
+                k = min(1.0, ph / 3.0)
+                k = k * k * (3 - 2 * k)
+                self.ang = math.pi * (cyc + k)
+        obs = self._rot(self.cone, self.ang)
+        self._eng_physics(dt, obs, self.br_obs)
+
+    def _draw_sablier(self, d, k):
+        o = self.S / 2
+        a = 1.0 if self.fade is None else max(0.0, 1 - self.fade / 1.2)
+        self._eng_draw(d, k, "plat")
+        R = self.R
+        for sgn in (-1, 1):
+            tri = np.array([[0, sgn * 0.075 * R], [-0.2 * R, sgn * 0.985 * R], [0.2 * R, sgn * 0.985 * R]])
+            tri = self._rot(tri, self.ang)
+            d.polygon([((x + o) * k, (y + o) * k) for x, y in tri], fill=(150, 152, 160, 255), outline=(200, 202, 210, 255))
+
+    # ------------------------------------------------------------------ engrenages
+    ENG_COLS = [(222, 200, 160), (196, 140, 96), (150, 170, 120), (130, 170, 210), (240, 232, 214), (210, 120, 90), (180, 160, 200)]
+
+    @staticmethod
+    def _gear(rg, h, nt, npts):
+        th = np.linspace(0, 2 * math.pi, npts, endpoint=False)
+        ph = (th * nt / (2 * math.pi)) % 1.0
+        prof = np.clip(np.minimum(ph, 1 - ph) * 4 - 0.3, 0, 1)  # dent trapézoïdale
+        rr = rg + h * prof
+        return np.stack([rr * np.cos(th), rr * np.sin(th)], 1)
+
+    def _init_engrenages(self):
+        R = self.R
+        self._eng_init(R * 0.037, 400, 45.0)
+        self.gear = self._gear(0.17 * R, 0.05 * R, 11, 110)
+        th = np.linspace(0, 2 * math.pi, 300, endpoint=False)  # couronne : dents vers l'intérieur
+        ph = (th * 40 / (2 * math.pi)) % 1.0
+        prof = np.clip(np.minimum(ph, 1 - ph) * 4 - 0.3, 0, 1)
+        rr = R - 0.05 * R * prof
+        self.ring = np.stack([rr * np.cos(th), rr * np.sin(th)], 1)
+        self.ga, self.ra, self.oa = 0.0, 0.0, 0.0
+        self.next_drop = 0.0
+
+    def _gear_centers(self):
+        R = self.R
+        return [np.array([0.52 * R * math.cos(self.oa + i * 2 * math.pi / 3), 0.52 * R * math.sin(self.oa + i * 2 * math.pi / 3)]) for i in range(3)]
+
+    def _step_engrenages(self, dt):
+        R = self.R
+        if self.fade is not None:
+            self.fade += dt
+            if self.fade > 1.6:
+                self._eng_reset()
+            return
+        self.ga += 1.6 * dt   # roues sur elles-mêmes
+        self.oa += 0.35 * dt  # les 3 roues tournent ensemble autour du centre
+        self.ra -= 0.25 * dt  # couronne
+        n = len(self.p)
+        if n < 6 and self.t >= self.next_drop:  # quelques boules au départ, ensuite elles naissent écrasées
+            self._eng_add((self.rng.uniform(-0.2, 0.2) * R, -0.8 * R), self.ENG_COLS[n % len(self.ENG_COLS)])
+            self.next_drop = self.t + 1.5
+        obs = [self._rot(self.ring, self.ra)] + [self._rot(self.gear, self.ga + i) + c for i, c in enumerate(self._gear_centers())]
+        obs = np.vstack(obs)
+        hit = self._eng_physics(dt, obs, R * 0.012, wall_r=R * 0.99)
+        allowed = self._eng_allowed()
+        for i in np.where(hit & (self.cool <= 0))[0]:
+            if len(self.p) >= allowed or len(self.p) >= self.Nmax:
+                break
+            off = self.rng.normal(0, 0.3 * self.br, 2)
+            self.cool[i] = 0.3
+            self._eng_add(self.p[i] + off, self.ENG_COLS[int(self.rng.integers(len(self.ENG_COLS)))], flash=True)
+        if self.full_at is None and len(self.p) >= self.Nmax:
+            self.full_at = self.t
+        if self.full_at is not None and self.t - self.full_at > 14:
+            self.fade = 0.0
+
+    def _draw_engrenages(self, d, k):
+        o = self.S / 2
+        R = self.R
+        ring = self._rot(self.ring, self.ra)
+        outer = [((x + o) * k, (y + o) * k) for x, y in (ring / np.linalg.norm(ring, axis=1)[:, None] * R * 1.0)]
+        d.polygon([((x + o) * k, (y + o) * k) for x, y in ring], outline=(190, 192, 200, 255), width=int(3 * k))
+        self._eng_draw(d, k, "grain")
+        for i, c in enumerate(self._gear_centers()):
+            g = self._rot(self.gear, self.ga + i) + c
+            d.polygon([((x + o) * k, (y + o) * k) for x, y in g], fill=(176, 178, 186, 255), outline=(220, 222, 228, 255))
+            cx, cy = (c[0] + o) * k, (c[1] + o) * k
+            for rr, col in ((0.1 * R, (140, 142, 150)), (0.04 * R, (70, 72, 78))):
+                d.ellipse((cx - rr * k, cy - rr * k, cx + rr * k, cy + rr * k), fill=col + (255,))
+        del outer
+
+    # ------------------------------------------------------------------ spirale
+    def _init_spirale(self):
+        R = self.R
+        self._eng_init(R * 0.04, 360, 50.0)
+        pts = []
+        th = 0.0
+        while True:  # spirale d'Archimède, points espacés régulièrement
+            rr = 0.1 * R + (0.78 * R) * th / (2.6 * 2 * math.pi)
+            if rr > 0.88 * R:
+                break
+            pts.append((rr * math.cos(th), rr * math.sin(th)))
+            th += (0.018 * R) / rr
+        self.spi = np.array(pts)
+        self.ang = 0.0
+        self.next_drop = 0.0
+        self.hue0 = self.rng.uniform(0, 1)
+
+    def _step_spirale(self, dt):
+        R = self.R
+        if self.fade is not None:
+            self.fade += dt
+            if self.fade > 1.6:
+                self._eng_reset()
+            return
+        self.ang -= 1.1 * dt
+        n = len(self.p)
+        if n < self.Nmax and n < self._eng_allowed() and self.t >= self.next_drop:
+            free = n == 0 or np.min(np.sqrt((self.p ** 2).sum(-1))) > 2.2 * self.br
+            if free:  # une nouvelle boule naît au centre
+                self._eng_add((0.0, 0.0), self._hsv(self.hue0 + n / 90.0), flash=True)
+                self.next_drop = self.t + 0.15
+        self._eng_physics(dt, self._rot(self.spi, self.ang), R * 0.018, grav=1.6)
+        if self.full_at is None and len(self.p) >= self.Nmax:
+            self.full_at = self.t
+        if self.full_at is not None and self.t - self.full_at > 14:
+            self.fade = 0.0
+
+    def _draw_spirale(self, d, k):
+        o = self.S / 2
+        sp = self._rot(self.spi, self.ang)
+        d.line([((x + o) * k, (y + o) * k) for x, y in sp], fill=(160, 162, 170, 255), width=int(self.R * 0.036 * k), joint="curve")
+        for x, y in (sp[0], sp[-1]):
+            X, Y, rr = (x + o) * k, (y + o) * k, self.R * 0.018 * k
+            d.ellipse((X - rr, Y - rr, X + rr, Y + rr), fill=(160, 162, 170, 255))
+        self._eng_draw(d, k, "brillant")
 
     # ------------------------------------------------------------------ image
     def frame(self, t):

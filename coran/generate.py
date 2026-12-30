@@ -1057,8 +1057,10 @@ def main():
                 vcfg["fond"] = fond_selon_theme(" ".join(str(x) for x in (theme, passage.get("theme"), passage.get("cible")) if x), num)
             cfg_global["mots_couleur"] = vcfg.get("mots_couleur", False)
             cfg_global["_satis"] = bool(vcfg.get("satisfaisant"))
-            if vcfg.get("satisfaisant") and not vcfg.get("scene"):  # 30/12 (Yanis) : la barre qui écrase les boules
-                vcfg["scene"] = "ecraser"
+            if vcfg.get("satisfaisant") and not vcfg.get("scene"):  # 30/12 (Yanis) : un modèle différent à chaque vidéo
+                sys.path.insert(0, HERE)
+                import satisfy
+                vcfg["scene"] = satisfy.ROTATION[num % len(satisfy.ROTATION)]
             dur = build(items, v["mode"] if cfg.get("spoken_translation", True) else "recit", out, vcfg, hook, bg_path, theme)
         print(f"ok {out} ({dur:.1f}s, {cfg_global['_reciter']}, versets {items[0]['s']}:{items[0]['a']} -> {items[-1]['s']}:{items[-1]['a']})")
 
