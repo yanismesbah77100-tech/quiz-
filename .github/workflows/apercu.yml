@@ -23,7 +23,7 @@ jobs:
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg fonts-dejavu-core fonts-hosny-amiri libraqm0 libfribidi0 libharfbuzz0b
-          pip install edge-tts gTTS pillow numpy
+          pip install edge-tts gTTS pillow numpy numba
       - name: Générer et mettre en ligne
         run: |
           gh release view apercu >/dev/null 2>&1 || gh release create apercu --title "Aperçus (tests)" --notes "Vidéos de test, jamais publiées." --prerelease

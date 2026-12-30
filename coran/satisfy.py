@@ -24,9 +24,9 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-SCENES = ("ecraser", "sablier", "engrenages", "spirale", "moulin", "anneaux", "grandir")
+SCENES = ("billes", "ecraser", "sablier", "engrenages", "spirale", "moulin", "anneaux", "grandir")
 # 30/12 (Yanis) : modèles qui tournent d'une vidéo à l'autre (jamais deux pareils de suite)
-ROTATION = ("ecraser", "sablier", "engrenages", "spirale")
+ROTATION = ("billes", "sablier", "engrenages", "spirale")  # « billes » : coran/billes.py (2 barres, billes de verre)
 PALETTES = {
     # fond doré (par défaut) : billes or, ambre, crème, sable
     "or": [(242, 198, 112), (226, 150, 70), (250, 236, 205), (205, 120, 60), (255, 214, 150)],
@@ -39,7 +39,13 @@ SS = 2  # suréchantillonnage (bords lisses)
 class Satisfaisant:
     def __init__(self, W, H, cx, cy, R, scene="moulin", palette="or", seed=1, fps=30):
         self.W, self.H, self.cx, self.cy, self.R = W, H, cx, cy, R
-        self.scene = scene if scene in SCENES else "ecraser"
+        self.scene = scene if scene in SCENES else "billes"
+        if self.scene == "billes":
+            import os, sys
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            from billes import Billes
+            self.impl = Billes(W, H, cx, cy, R, palette, seed, fps)
+            return
         self.cols = PALETTES.get(palette, PALETTES["or"])
         self.rng = np.random.default_rng(seed)
         self.t = 0.0
@@ -412,6 +418,20 @@ class Satisfaisant:
         if flash:
             self.flash.append([pos[0], pos[1], 0.0])
 
+    def _eng_crush(self, hit, colfn, per=2, cool=0.25):
+        """30/12 (Yanis) : une bille ne se multiplie que lorsqu'elle est écrasée."""
+        allowed = min(self.Nmax, self._eng_allowed())
+        for i in np.where(hit & (self.cool <= 0))[0]:
+            if len(self.p) >= allowed:
+                break
+            for _k in range(per):
+                if len(self.p) >= allowed:
+                    break
+                self._eng_add(self.p[i] + self.rng.normal(0, 0.3 * self.br, 2), colfn(len(self.p)))
+                self.cool[-1] = 0.3
+            self.cool[i] = cool
+            self.flash.append([self.p[i][0], self.p[i][1], 0.0])
+
     def _eng_allowed(self):
         el = self.t - self.start
         return 1 + (self.Nmax - 1) * min(1.0, el / self.T_fill) ** 1.5
@@ -504,14 +524,11 @@ class Satisfaisant:
                 self.flip = None
             return
         n = len(self.p)
-        if self.full_at is None and n < self.Nmax and n < self._eng_allowed() and self.t >= self.next_drop:
-            self.side = -self.side
-            col = self.SAB_COLS[(n // 30) % len(self.SAB_COLS)]
-            # les boules arrivent par le haut, d'un côté puis de l'autre du cône
-            c = math.cos(self.ang); sn = math.sin(self.ang)
-            x, y = self.side * 0.5 * R, -0.62 * R
-            self._eng_add((x * c - y * sn, x * sn + y * c), col)
-            self.next_drop = self.t + 0.12
+        if n == 0:  # une seule bille au départ ; les cônes tournent et l'écrasent
+            self._eng_add((0.45 * R, 0.75 * R), self.SAB_COLS[0])
+        if self.full_at is None:
+            self.ang += 0.9 * dt
+            self.ang0 = self.ang
         if self.full_at is None and n >= self.Nmax:
             self.full_at = self.t
         # plein -> on retourne le sablier toutes les 16 s (rotation de 3 s), 3 fois, puis on recommence
@@ -525,9 +542,11 @@ class Satisfaisant:
                 ph = (el - 3) - cyc * 16
                 k = min(1.0, ph / 3.0)
                 k = k * k * (3 - 2 * k)
-                self.ang = math.pi * (cyc + k)
+                self.ang = self.ang0 + math.pi * (cyc + k)
         obs = self._rot(self.cone, self.ang)
-        self._eng_physics(dt, obs, self.br_obs)
+        hit = self._eng_physics(dt, obs, self.br_obs)
+        if self.full_at is None:
+            self._eng_crush(hit, lambda k: self.SAB_COLS[(k // 30) % len(self.SAB_COLS)], per=3, cool=0.12)
 
     def _draw_sablier(self, d, k):
         o = self.S / 2
@@ -577,19 +596,12 @@ class Satisfaisant:
         self.oa += 0.35 * dt  # les 3 roues tournent ensemble autour du centre
         self.ra -= 0.25 * dt  # couronne
         n = len(self.p)
-        if n < 6 and self.t >= self.next_drop:  # quelques boules au départ, ensuite elles naissent écrasées
-            self._eng_add((self.rng.uniform(-0.2, 0.2) * R, -0.8 * R), self.ENG_COLS[n % len(self.ENG_COLS)])
-            self.next_drop = self.t + 1.5
+        if n == 0:  # une seule bille au départ, ensuite elles naissent écrasées
+            self._eng_add((0.1 * R, 0.85 * R), self.ENG_COLS[0])
         obs = [self._rot(self.ring, self.ra)] + [self._rot(self.gear, self.ga + i) + c for i, c in enumerate(self._gear_centers())]
         obs = np.vstack(obs)
         hit = self._eng_physics(dt, obs, R * 0.012, wall_r=R * 0.99)
-        allowed = self._eng_allowed()
-        for i in np.where(hit & (self.cool <= 0))[0]:
-            if len(self.p) >= allowed or len(self.p) >= self.Nmax:
-                break
-            off = self.rng.normal(0, 0.3 * self.br, 2)
-            self.cool[i] = 0.3
-            self._eng_add(self.p[i] + off, self.ENG_COLS[int(self.rng.integers(len(self.ENG_COLS)))], flash=True)
+        self._eng_crush(hit, lambda k: self.ENG_COLS[int(self.rng.integers(len(self.ENG_COLS)))], per=3, cool=0.12)
         if self.full_at is None and len(self.p) >= self.Nmax:
             self.full_at = self.t
         if self.full_at is not None and self.t - self.full_at > 14:
@@ -617,8 +629,8 @@ class Satisfaisant:
         pts = []
         th = 0.0
         while True:  # spirale d'Archimède, points espacés régulièrement
-            rr = 0.1 * R + (0.78 * R) * th / (2.6 * 2 * math.pi)
-            if rr > 0.88 * R:
+            rr = 0.1 * R + (0.85 * R) * th / (2.6 * 2 * math.pi)
+            if rr > 0.95 * R:  # le bout de la spirale frôle le bord : il écrase les billes
                 break
             pts.append((rr * math.cos(th), rr * math.sin(th)))
             th += (0.018 * R) / rr
@@ -635,13 +647,10 @@ class Satisfaisant:
                 self._eng_reset()
             return
         self.ang -= 1.1 * dt
-        n = len(self.p)
-        if n < self.Nmax and n < self._eng_allowed() and self.t >= self.next_drop:
-            free = n == 0 or np.min(np.sqrt((self.p ** 2).sum(-1))) > 2.2 * self.br
-            if free:  # une nouvelle boule naît au centre
-                self._eng_add((0.0, 0.0), self._hsv(self.hue0 + n / 90.0), flash=True)
-                self.next_drop = self.t + 0.15
-        self._eng_physics(dt, self._rot(self.spi, self.ang), R * 0.018, grav=1.6)
+        if len(self.p) == 0:  # une seule bille au départ
+            self._eng_add((0.0, 0.8 * R), self._hsv(self.hue0))
+        hit = self._eng_physics(dt, self._rot(self.spi, self.ang), R * 0.018, grav=1.6)
+        self._eng_crush(hit, lambda k: self._hsv(self.hue0 + k / 90.0), per=3, cool=0.12)
         if self.full_at is None and len(self.p) >= self.Nmax:
             self.full_at = self.t
         if self.full_at is not None and self.t - self.full_at > 14:
@@ -658,6 +667,8 @@ class Satisfaisant:
 
     # ------------------------------------------------------------------ image
     def frame(self, t):
+        if self.scene == "billes":
+            return self.impl.frame(t)
         step = getattr(self, "_step_" + self.scene)
         while self.t < t:
             step(self.dt)

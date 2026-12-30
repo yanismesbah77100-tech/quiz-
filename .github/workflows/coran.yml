@@ -28,7 +28,7 @@ jobs:
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg fonts-dejavu-core fonts-hosny-amiri libraqm0 libfribidi0 libharfbuzz0b
-          pip install edge-tts gTTS pillow numpy
+          pip install edge-tts gTTS pillow numpy numba
           python3 -c "from PIL import features; assert features.check('raqm'), 'raqm manquant'; print('raqm ok')"
           fc-list | grep -i amiri
 

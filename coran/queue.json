@@ -1203,7 +1203,8 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "L'invocation de Zakariya",
-   "satisfaisant": true
+   "satisfaisant": true,
+   "ancien_style": true
   },
   {
    "name": "c0282",
@@ -1213,7 +1214,8 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Envers ses parents",
-   "satisfaisant": true
+   "satisfaisant": true,
+   "ancien_style": true
   },
   {
    "name": "c0283",
@@ -1223,7 +1225,8 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Invoquez-Moi",
-   "satisfaisant": true
+   "satisfaisant": true,
+   "ancien_style": true
   },
   {
    "name": "c0284",
@@ -1233,7 +1236,8 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Tout dispara\u00eetra",
-   "satisfaisant": true
+   "satisfaisant": true,
+   "ancien_style": true
   },
   {
    "name": "c0285",
@@ -1243,10 +1247,72 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Le repentir d'Adam",
-   "satisfaisant": true
+   "satisfaisant": true,
+   "ancien_style": true
   },
   {
    "name": "c0286",
+   "surah": 14,
+   "from": 7,
+   "to": 7,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La reconnaissance",
+   "satisfaisant": true,
+   "ancien_style": true
+  },
+  {
+   "name": "c0287",
+   "surah": 19,
+   "from": 2,
+   "to": 6,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'invocation de Zakariya",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0288",
+   "surah": 46,
+   "from": 15,
+   "to": 16,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Envers ses parents",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0289",
+   "surah": 40,
+   "from": 60,
+   "to": 60,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Invoquez-Moi",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0290",
+   "surah": 55,
+   "from": 26,
+   "to": 27,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Tout dispara\u00eetra",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0291",
+   "surah": 7,
+   "from": 23,
+   "to": 23,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le repentir d'Adam",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0292",
    "surah": 14,
    "from": 7,
    "to": 7,
