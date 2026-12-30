@@ -1,5 +1,5 @@
 {"videos": [
- {"name": "c9001", "surah": 50, "from": 19, "to": 22, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mort et le Jugement", "fond": "nuit", "titre_haut": true, "mots_couleur": true},
- {"name": "c9002", "surah": 50, "from": 19, "to": 22, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mort et le Jugement", "fond": "or", "titre_haut": true, "mots_couleur": true},
- {"name": "c9003", "surah": 50, "from": 19, "to": 22, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "La mort et le Jugement", "fond": "aurore", "titre_haut": true, "mots_couleur": true}
+ {"name": "c9101", "surah": 3, "from": 8, "to": 9, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "Un cœur ferme", "court": true, "min_dur": 18, "fond": "or", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "moulin"},
+ {"name": "c9102", "surah": 3, "from": 185, "to": 185, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "Toute âme goûtera la mort", "court": true, "min_dur": 18, "fond": "nuit", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "anneaux"},
+ {"name": "c9103", "surah": 13, "from": 28, "to": 29, "mode": "recit", "reciter": "MaherAlMuaiqly128kbps", "hook": "Les cœurs s'apaisent", "court": true, "min_dur": 18, "fond": "or", "titre_haut": true, "mots_couleur": true, "satisfaisant": true, "scene": "grandir"}
 ]}

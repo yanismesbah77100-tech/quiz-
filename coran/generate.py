@@ -37,6 +37,9 @@ API = "https://api.alquran.cloud/v1/ayah/{s}:{a}/editions/quran-uthmani,fr.hamid
 AUDIO = "https://everyayah.com/data/{folder}/{s:03d}{a:03d}.mp3"
 FR_VOICE = "fr-FR-HenriNeural"
 GOLD = (232, 196, 110)
+# style « satisfaisant » (30/12) : cercle d'animation en haut, texte dessous
+SAT_CY, SAT_R = 650, 300
+SAT_TITLE, SAT_TEXT, SAT_CAP = 262, (1000, 1450), 1480
 CREAM = (250, 244, 228)
 SOFT = (210, 225, 220)
 
@@ -436,6 +439,9 @@ def layout_noir(pages, idx, titre=None):
     # 06/12 (Yanis : « texte trop gros ») : tailles réduites et marges larges pour rester
     # dans la zone visible de TikTok (boutons à droite, légende en bas)
     top, bottom = 430, 1330
+    satis = cfg_global.get("_satis")
+    if satis:  # 30/12 (Yanis) : animation satisfaisante en haut, verset dessous
+        top, bottom = SAT_TEXT
     # 25/12 : public à 85 % en France → traduction française plus grande, arabe un peu réduit
     for size in (60, 56, 52, 48, 44, 40, 36):
         af = F(AR_QURAN, size)
@@ -463,12 +469,12 @@ def layout_noir(pages, idx, titre=None):
             if d.textlength(titre, font=tf) <= W - 300:
                 break
         l, t, r, b = d.textbbox((0, 0), titre, font=tf)
-        d.text(((W - (r - l)) / 2 - l, 290 - t), titre, font=tf, fill=(240, 202, 140, 245))
+        d.text(((W - (r - l)) / 2 - l, (SAT_TITLE if satis else 290) - t), titre, font=tf, fill=(240, 202, 140, 245))
     cap = cfg_global.get("_caption")
     if cap:
         cf = F(FR_SERIF_I, 28)
         l, t, r, b = d.textbbox((0, 0), cap, font=cf)
-        d.text((130 - l, 1400 - t), cap, font=cf, fill=(215, 205, 192, 190))
+        d.text((130 - l, (SAT_CAP if satis else 1400) - t), cap, font=cf, fill=(215, 205, 192, 190))
     return layer
 
 
@@ -826,7 +832,13 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
             return total
         noir = cfg.get("style") == "noir-halo"
         fade = 0.45 if noir else 0.25  # apparition en fondu doux
-        if noir and cfg.get("fond", "halo") != "halo":
+        if noir and cfg.get("satisfaisant"):
+            sys.path.insert(0, HERE)
+            import satisfy
+            bg = satisfy.Satisfaisant(W, H, W // 2, SAT_CY, SAT_R, cfg.get("scene", "moulin"),
+                                      "nuit" if cfg.get("fond") == "nuit" else "or",
+                                      seed=items[0]["s"] * 1000 + items[0]["a"], fps=FPS)
+        elif noir and cfg.get("fond", "halo") != "halo":
             bg = FondAnime(cfg["fond"], seed=items[0]["s"] * 1000 + items[0]["a"])
         elif noir:
             bg = HaloBackground()
@@ -1036,12 +1048,15 @@ def main():
                     if (p["surah"], p["from"], p["to"]) == (v["surah"], v["from"], v["to"]):
                         theme = p.get("hook")
             vcfg = dict(cfg, style=v["style"]) if v.get("style") else dict(cfg)
-            for k in ("fond", "titre_haut", "mots_couleur"):  # réglages par vidéo (aperçus)
+            for k in ("fond", "titre_haut", "mots_couleur", "satisfaisant", "scene"):  # réglages par vidéo (aperçus)
                 if k in v:
                     vcfg[k] = v[k]
             if vcfg.get("fond") == "theme":  # 14/12 (Yanis) : fond choisi selon le thème
                 vcfg["fond"] = fond_selon_theme(" ".join(str(x) for x in (theme, passage.get("theme"), passage.get("cible")) if x), num)
             cfg_global["mots_couleur"] = vcfg.get("mots_couleur", False)
+            cfg_global["_satis"] = bool(vcfg.get("satisfaisant"))
+            if vcfg.get("satisfaisant") and not vcfg.get("scene"):  # les 3 animations à tour de rôle
+                vcfg["scene"] = ("moulin", "anneaux", "grandir")[num % 3]
             dur = build(items, v["mode"] if cfg.get("spoken_translation", True) else "recit", out, vcfg, hook, bg_path, theme)
         print(f"ok {out} ({dur:.1f}s, {cfg_global['_reciter']}, versets {items[0]['s']}:{items[0]['a']} -> {items[-1]['s']}:{items[-1]['a']})")
 
