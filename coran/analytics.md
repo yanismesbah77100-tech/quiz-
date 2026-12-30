@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-30 (soir) — nouveau visuel « satisfaisant » (demande de Yanis)
+- Yanis a envoyé une vidéo d'un compte Coran avec des jeux de billes en fond. On ne reprend pas ses images : animations physiques originales fabriquées par coran/satisfy.py.
+- Mise en page : cercle d'animation en haut, titre au-dessus, arabe + traduction Hamidullah dessous, mention en bas. Traduction un peu plus petite qu'avant (place prise par le cercle).
+- 4 modèles à tour de rôle (jamais deux pareils de suite) : barre qui écrase les boules (1 boule au départ, une nouvelle naît à chaque boule écrasée), sablier (couches de couleurs, il se retourne), engrenages (petites boules couleur sable), spirale (boules qui naissent au centre).
+- Toutes les vidéos durent au moins 1 minute (fin des courtes de 20-45 s). Si un passage est trop court, les versets suivants sont ajoutés : choisir de préférence des passages qui font 1 min d'eux-mêmes (sinon le verset ajouté peut changer de sujet, ex. Al-Imran 187).
+- Aperçus validés par Yanis : c9104-c9109 (release « apercu »). Anciennes vidéos prêtes non publiées (c0262-c0280) passées en ancien_style, plus utilisées ; 6 nouvelles lancées (c0281-c0286).
+- Test à suivre à partir du ~8/01 : nouveau visuel satisfaisant vs anciens (vues, % de j'aime, partages).
+
 ## 2026-12-30 — point quotidien
 - Metricool : c0271 Al-Imran 35-37 « La mère de Maryam » (~1 min, 1 min 13, fond doré) programmée aujourd'hui 10:00 (10 h = 1432, 18 h = 1386), id 493532594. Vérifiée. Décembre : 20/20 (cible du jour 20) → plus aucune publication Metricool jusqu'au 1er janvier.
 - Vidéos manuelles pour Yanis : c0255 Al-Imran 8-9 « Un cœur ferme » (courte, 24 s, 13:00) et c0273 Ar-Rum 20-25 « Parmi Ses signes » (1 min 37, 20:00). Vérifiées.

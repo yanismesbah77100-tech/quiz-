@@ -1007,7 +1007,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La reconnaissance",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0263",
@@ -1018,7 +1019,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Invoquez-Moi",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0265",
@@ -1039,7 +1041,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Toute \u00e2me go\u00fbtera la mort",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0267",
@@ -1060,7 +1063,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Tout dispara\u00eetra",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0269",
@@ -1081,7 +1085,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "L'invocation du bien",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0271",
@@ -1101,7 +1106,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Le repentir d'Adam",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0273",
@@ -1121,7 +1127,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Quand le c\u0153ur se serre",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0275",
@@ -1130,7 +1137,8 @@
    "to": 6,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "L'invocation de Zakariya"
+   "hook": "L'invocation de Zakariya",
+   "ancien_style": true
   },
   {
    "name": "c0276",
@@ -1141,7 +1149,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La patience et la pri\u00e8re",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0277",
@@ -1150,7 +1159,8 @@
    "to": 16,
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
-   "hook": "Envers ses parents"
+   "hook": "Envers ses parents",
+   "ancien_style": true
   },
   {
    "name": "c0278",
@@ -1161,7 +1171,8 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Rien sans la volont\u00e9 d'Allah",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
   },
   {
    "name": "c0279",
@@ -1169,7 +1180,8 @@
    "from": 1,
    "to": 7,
    "mode": "recit",
-   "reciter": "MaherAlMuaiqly128kbps"
+   "reciter": "MaherAlMuaiqly128kbps",
+   "ancien_style": true
   },
   {
    "name": "c0280",
@@ -1180,7 +1192,68 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "Le pardon d'Allah",
    "court": true,
-   "min_dur": 18
+   "min_dur": 18,
+   "ancien_style": true
+  },
+  {
+   "name": "c0281",
+   "surah": 19,
+   "from": 2,
+   "to": 6,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'invocation de Zakariya",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0282",
+   "surah": 46,
+   "from": 15,
+   "to": 16,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Envers ses parents",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0283",
+   "surah": 40,
+   "from": 60,
+   "to": 60,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Invoquez-Moi",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0284",
+   "surah": 55,
+   "from": 26,
+   "to": 27,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Tout dispara\u00eetra",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0285",
+   "surah": 7,
+   "from": 23,
+   "to": 23,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le repentir d'Adam",
+   "satisfaisant": true
+  },
+  {
+   "name": "c0286",
+   "surah": 14,
+   "from": 7,
+   "to": 7,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La reconnaissance",
+   "satisfaisant": true
   }
  ]
 }
