@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-30 — point quotidien
+- Metricool : c0271 Al-Imran 35-37 « La mère de Maryam » (~1 min, 1 min 13, fond doré) programmée aujourd'hui 10:00 (10 h = 1432, 18 h = 1386), id 493532594. Vérifiée. Décembre : 20/20 (cible du jour 20) → plus aucune publication Metricool jusqu'au 1er janvier.
+- Vidéos manuelles pour Yanis : c0255 Al-Imran 8-9 « Un cœur ferme » (courte, 24 s, 13:00) et c0273 Ar-Rum 20-25 « Parmi Ses signes » (1 min 37, 20:00). Vérifiées.
+- Les 19 vidéos Metricool précédentes de décembre sont « publiées », aucune erreur.
+- Stats : Metricool toujours pas rafraîchi depuis le 26/12 (4 jours) : Al-Imran 195 (27/12), An-Nahl 97-98 (28/12) et toutes les manuelles depuis le 26/12 au soir absentes. Comme RIEN de nouveau n'apparaît (même pas les vidéos postées à la main), c'est un retard de synchronisation Metricool et pas un blocage. c0244 Al-Kahf 1-10, c0246 Sad 41-48, c0261 Al-Ahzab 35 : pas encore postées ? (impossible à savoir tant que Metricool est bloqué). Abonnés : 57 (25/12).
+- File : il ne restait que des courtes prêtes → Maryam 1-15 (trop long avec Maher) raccourci en Maryam 2-6 (invocation de Zakariya, phrase complète) ; 6 vidéos lancées (c0275-c0280 : Maryam 2-6, Al-Baqara 45-46, Al-Ahqaf 15-16, At-Tawba 51, Al-Fatiha, An-Nisa 110).
+- Tests courtes vs ~1 min et ancien vs nouveau visuel : pas encore assez de données.
+
 ## 2026-12-29 — point quotidien
 - Metricool : pas de publication aujourd'hui (décembre 19/20, cible du jour 19 → quota respecté). Les 19 vidéos de décembre sont « publiées », aucune erreur.
 - Vidéos manuelles pour Yanis : c0253 Al-Asr 1-3 « Le temps » (22 s, 13:00) et c0254 Ar-Ra'd 28-29 « Les cœurs s'apaisent » (28 s, 20:00). Vérifiées. Deux courtes aujourd'hui : aucune vidéo ~1 min dans la bonne durée.

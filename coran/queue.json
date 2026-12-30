@@ -1122,6 +1122,65 @@
    "hook": "Quand le c\u0153ur se serre",
    "court": true,
    "min_dur": 18
+  },
+  {
+   "name": "c0275",
+   "surah": 19,
+   "from": 2,
+   "to": 6,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'invocation de Zakariya"
+  },
+  {
+   "name": "c0276",
+   "surah": 2,
+   "from": 45,
+   "to": 46,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La patience et la pri\u00e8re",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0277",
+   "surah": 46,
+   "from": 15,
+   "to": 16,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Envers ses parents"
+  },
+  {
+   "name": "c0278",
+   "surah": 9,
+   "from": 51,
+   "to": 51,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Rien sans la volont\u00e9 d'Allah",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0279",
+   "surah": 1,
+   "from": 1,
+   "to": 7,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps"
+  },
+  {
+   "name": "c0280",
+   "surah": 4,
+   "from": 110,
+   "to": 110,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le pardon d'Allah",
+   "court": true,
+   "min_dur": 18
   }
  ]
 }
