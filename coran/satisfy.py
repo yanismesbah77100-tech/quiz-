@@ -4,6 +4,9 @@ originales (billes dans un cercle, sur fond noir), calculées ici image par imag
 Aucune vidéo reprise d'un autre compte, aucune personne, aucun texte.
 
 Scènes :
+  ecraser  : (30/12, demandé par Yanis) une barre tourne dans le cercle ; une seule boule au départ,
+             chaque boule écrasée par la barre en fait naître une nouvelle, petit à petit, jusqu'à
+             remplir le cercle de couleurs ; puis tout se vide et recommence
   moulin   : des billes tombent dans le cercle et sont brassées par 3 pales courbes qui tournent
   anneaux  : une bille rebondit dans des anneaux qui tournent ; elle s'échappe par l'ouverture
              et l'anneau éclate en morceaux, puis tout recommence
@@ -16,7 +19,7 @@ import math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-SCENES = ("moulin", "anneaux", "grandir")
+SCENES = ("ecraser", "moulin", "anneaux", "grandir")
 PALETTES = {
     # fond doré (par défaut) : billes or, ambre, crème, sable
     "or": [(242, 198, 112), (226, 150, 70), (250, 236, 205), (205, 120, 60), (255, 214, 150)],
@@ -29,7 +32,7 @@ SS = 2  # suréchantillonnage (bords lisses)
 class Satisfaisant:
     def __init__(self, W, H, cx, cy, R, scene="moulin", palette="or", seed=1, fps=30):
         self.W, self.H, self.cx, self.cy, self.R = W, H, cx, cy, R
-        self.scene = scene if scene in SCENES else "moulin"
+        self.scene = scene if scene in SCENES else "ecraser"
         self.cols = PALETTES.get(palette, PALETTES["or"])
         self.rng = np.random.default_rng(seed)
         self.t = 0.0
@@ -41,6 +44,113 @@ class Satisfaisant:
         tint = np.array([60, 36, 10] if palette != "nuit" else [14, 26, 60], np.float32)
         self.base = Image.fromarray(np.clip(np.exp(-r2 * 1.4)[..., None] * tint + 0.5, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
         getattr(self, "_init_" + self.scene)()
+
+    # ------------------------------------------------------------------ ecraser
+    def _init_ecraser(self):
+        R = self.R
+        self.br = R * 0.046
+        self.Nmax = 360
+        self.T_fill = 45.0  # secondes pour remplir le cercle
+        self.omega = 2.0
+        self.ang = -math.pi / 2
+        self.bw = R * 0.03  # demi-largeur de la barre
+        self.L = R * 0.93
+        self._reset_ecraser()
+
+    def _reset_ecraser(self):
+        R = self.R
+        self.start = self.t
+        self.p = np.array([[0.25 * R, 0.6 * R]])
+        self.pp = self.p.copy()
+        self.cool = np.zeros(1)
+        self.hue = [self.rng.uniform(0, 1)]
+        self.h0 = self.hue[0]
+        self.flash = []  # (x, y, âge)
+        self.full_at = None
+        self.fade = None
+
+    def _hsv(self, h):
+        import colorsys
+        r, g, b = colorsys.hsv_to_rgb(h % 1.0, 0.62, 1.0)
+        return (int(r * 255), int(g * 255), int(b * 255))
+
+    def _step_ecraser(self, dt):
+        R, r = self.R, self.br
+        self.ang += self.omega * dt
+        el = self.t - self.start
+        if self.fade is not None:
+            self.fade += dt
+            if self.fade > 1.6:
+                self._reset_ecraser()
+            return
+        g = np.array([0, 2.0 * R])
+        v = (self.p - self.pp) * 0.992
+        self.pp = self.p.copy()
+        self.p = self.p + v + g * dt * dt
+        self.cool -= dt
+        u = np.array([math.cos(self.ang), math.sin(self.ang)])
+        hit = np.zeros(len(self.p), bool)
+        for it in range(3):
+            if len(self.p) > 1:
+                d = self.p[:, None, :] - self.p[None, :, :]
+                dist = np.sqrt((d ** 2).sum(-1)) + np.eye(len(self.p)) * 1e9
+                ov = np.clip(2 * r - dist, 0, None)
+                self.p += ((d / dist[..., None]) * (ov[..., None] * 0.5)).sum(1)
+            # barre (masse infinie)
+            tt = np.clip(self.p @ u, 0, self.L)
+            q = tt[:, None] * u[None, :]
+            dv = self.p - q
+            dist = np.sqrt((dv ** 2).sum(-1)) + 1e-9
+            ov = np.clip(r + self.bw - dist, 0, None)
+            if it == 0:
+                hit |= ov > 0.01 * r
+            self.p += (dv / dist[:, None]) * ov[:, None]
+            dd = np.sqrt((self.p ** 2).sum(-1)) + 1e-9
+            out = dd > R - r
+            self.p[out] *= ((R - r) / dd[out])[:, None]
+        # boules écrasées -> une nouvelle boule naît (rythme limité : le cercle se remplit petit à petit)
+        allowed = 1 + (self.Nmax - 1) * min(1.0, el / self.T_fill) ** 1.5
+        for i in np.where(hit & (self.cool <= 0))[0]:
+            if len(self.p) >= allowed:
+                break
+            off = self.rng.normal(0, 0.3 * r, 2)
+            self.p = np.vstack([self.p, self.p[i] + off])
+            self.pp = np.vstack([self.pp, self.pp[i] + off])
+            self.cool[i] = 0.25
+            self.cool = np.append(self.cool, 0.4)
+            self.hue.append(self.h0 + len(self.hue) / 140.0)
+            self.flash.append([self.p[i][0], self.p[i][1], 0.0])
+        self.flash = [[x, y, a + dt] for x, y, a in self.flash if a + dt < 0.35]
+        if self.full_at is None and len(self.p) >= self.Nmax:
+            self.full_at = self.t
+        if self.full_at is not None and self.t - self.full_at > 14:
+            self.fade = 0.0
+
+    def _draw_ecraser(self, d, k):
+        o = self.S / 2
+        a = 1.0 if self.fade is None else max(0.0, 1 - self.fade / 1.2)
+        r = self.br * k
+        for (x, y), h in zip(self.p, self.hue):
+            X, Y = (x + o) * k, (y + o) * k
+            col = self._hsv(h)
+            d.ellipse((X - r, Y - r, X + r, Y + r), fill=col + (int(255 * a),))
+            hl = r * 0.36
+            d.ellipse((X - r * 0.42 - hl / 2, Y - r * 0.42 - hl / 2, X - r * 0.42 + hl / 2, Y - r * 0.42 + hl / 2),
+                      fill=(255, 255, 255, int(140 * a)))
+        for x, y, age in self.flash:
+            X, Y = (x + o) * k, (y + o) * k
+            rr = r * (1 + 2.2 * age / 0.35)
+            d.ellipse((X - rr, Y - rr, X + rr, Y + rr), outline=(255, 255, 255, int(200 * (1 - age / 0.35))), width=int(2 * k))
+        # la barre
+        u = (math.cos(self.ang), math.sin(self.ang))
+        w = 2 * self.bw * k
+        x0, y0 = o * k, o * k
+        x1, y1 = (o + u[0] * self.L) * k, (o + u[1] * self.L) * k
+        d.line((x0, y0, x1, y1), fill=(165, 165, 172), width=int(w))
+        for X, Y in ((x0, y0), (x1, y1)):
+            d.ellipse((X - w / 2, Y - w / 2, X + w / 2, Y + w / 2), fill=(165, 165, 172))
+        d.line((x0, y0, x1, y1), fill=(205, 205, 210), width=max(1, int(w * 0.25)))
+        d.ellipse((x0 - w * 0.35, y0 - w * 0.35, x0 + w * 0.35, y0 + w * 0.35), fill=(90, 90, 96))
 
     # ------------------------------------------------------------------ moulin
     def _init_moulin(self):
@@ -296,11 +406,13 @@ if __name__ == "__main__":  # test : python3 coran/satisfy.py sortie_dossier
     import sys
     out = sys.argv[1] if len(sys.argv) > 1 else "."
     W, H = 1080, 1920
-    for sc in SCENES:
+    scenes = sys.argv[2].split(",") if len(sys.argv) > 2 else SCENES
+    secs = float(sys.argv[3]) if len(sys.argv) > 3 else 12
+    for sc in scenes:
         bg = Satisfaisant(W, H, 540, 620, 300, sc, "or" if sc != "anneaux" else "nuit", seed=3)
         p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30",
                               "-i", "-", "-vf", "scale=540:960", "-pix_fmt", "yuv420p", f"{out}/test_{sc}.mp4"], stdin=subprocess.PIPE)
-        for f in range(30 * 12):
+        for f in range(int(30 * secs)):
             p.stdin.write(bg.frame(f / 30).convert("RGB").tobytes())
         p.stdin.close()
         p.wait()

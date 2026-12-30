@@ -835,7 +835,7 @@ def build(items, mode, out_path, cfg, hook, bg_path=None, theme=None):
         if noir and cfg.get("satisfaisant"):
             sys.path.insert(0, HERE)
             import satisfy
-            bg = satisfy.Satisfaisant(W, H, W // 2, SAT_CY, SAT_R, cfg.get("scene", "moulin"),
+            bg = satisfy.Satisfaisant(W, H, W // 2, SAT_CY, SAT_R, cfg.get("scene", "ecraser"),
                                       "nuit" if cfg.get("fond") == "nuit" else "or",
                                       seed=items[0]["s"] * 1000 + items[0]["a"], fps=FPS)
         elif noir and cfg.get("fond", "halo") != "halo":
@@ -1030,6 +1030,8 @@ def main():
             for p in (json.load(open(pp, encoding="utf-8")) if os.path.exists(pp) else []):
                 if (p["surah"], p["from"], p["to"]) == (v["surah"], v["from"], v["to"]):
                     passage = p
+            if cfg.get("satisfaisant") or v.get("satisfaisant"):  # 30/12 (Yanis) : au moins 1 minute
+                v = dict(v, min_dur=max(float(v.get("min_dur", 0)), float(cfg.get("min_dur_satisfaisant", 60))))
             items, _ = gather(v, tmp, rec["folder"])
             nom = v.get("nom") or passage.get("nom") or items[0]["surah"]
             _v1, _v2 = items[0]['a'] or 1, items[-1]['a']
@@ -1055,8 +1057,8 @@ def main():
                 vcfg["fond"] = fond_selon_theme(" ".join(str(x) for x in (theme, passage.get("theme"), passage.get("cible")) if x), num)
             cfg_global["mots_couleur"] = vcfg.get("mots_couleur", False)
             cfg_global["_satis"] = bool(vcfg.get("satisfaisant"))
-            if vcfg.get("satisfaisant") and not vcfg.get("scene"):  # les 3 animations à tour de rôle
-                vcfg["scene"] = ("moulin", "anneaux", "grandir")[num % 3]
+            if vcfg.get("satisfaisant") and not vcfg.get("scene"):  # 30/12 (Yanis) : la barre qui écrase les boules
+                vcfg["scene"] = "ecraser"
             dur = build(items, v["mode"] if cfg.get("spoken_translation", True) else "recit", out, vcfg, hook, bg_path, theme)
         print(f"ok {out} ({dur:.1f}s, {cfg_global['_reciter']}, versets {items[0]['s']}:{items[0]['a']} -> {items[-1]['s']}:{items[-1]['a']})")
 
