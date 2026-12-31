@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2026-12-31 — point quotidien
+- Metricool : pas de publication aujourd'hui (décembre 20/20, quota atteint). Les 20 vidéos de décembre sont « publiées », aucune erreur. Reprise le 1er janvier.
+- Vidéos manuelles pour Yanis (nouveau visuel 30-12) : c0287 Maryam 2-9 « L'invocation de Zakariya » (1 min 08, spirale, 13:00) et c0289 Ghafir 60-64 « Invoquez-Moi » (1 min 15, sablier, 20:00). Vérifiées (animation, texte lisible, mention en bas, son dès le début, fin dans le sujet).
+- c0288 Al-Ahqaf 15-17 (1 min 21, billes) vérifiée aussi, gardée pour plus tard (le verset 17 ajouté parle du fils ingrat envers ses parents : reste dans le sujet).
+- Stats : Metricool toujours pas rafraîchi depuis le 26/12 (5 jours) → retard de synchronisation, pas un blocage. Al-Imran 195, An-Nahl 97-98, Al-Imran 35-37 et les manuelles depuis le 26/12 au soir absentes. Abonnés : 57 (25/12).
+- File : 4 vidéos prêtes → 6 lancées (c0293-c0298), à vérifier demain (passages courts allongés à 1 min : vérifier que la fin reste dans le sujet).
+- Tests nouveau visuel / modèles d'animation : pas encore assez de données.
+
 ## 2026-12-30 (soir) — nouveau visuel « satisfaisant » (demande de Yanis)
 - Yanis a envoyé une vidéo d'un compte Coran avec des jeux de billes en fond. On ne reprend pas ses images : animations physiques originales fabriquées par coran/satisfy.py.
 - Mise en page : cercle d'animation en haut, titre au-dessus, arabe + traduction Hamidullah dessous, mention en bas. Traduction un peu plus petite qu'avant (place prise par le cercle).

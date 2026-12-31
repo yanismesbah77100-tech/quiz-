@@ -1320,6 +1320,63 @@
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La reconnaissance",
    "satisfaisant": true
+  },
+  {
+   "name": "c0293",
+   "surah": 3,
+   "from": 26,
+   "to": 27,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps"
+  },
+  {
+   "name": "c0294",
+   "surah": 57,
+   "from": 20,
+   "to": 20,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La vie d'ici-bas",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0295",
+   "surah": 2,
+   "from": 261,
+   "to": 262,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps"
+  },
+  {
+   "name": "c0296",
+   "surah": 2,
+   "from": 214,
+   "to": 214,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'\u00e9preuve",
+   "court": true,
+   "min_dur": 18
+  },
+  {
+   "name": "c0297",
+   "surah": 99,
+   "from": 1,
+   "to": 8,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps"
+  },
+  {
+   "name": "c0298",
+   "surah": 29,
+   "from": 2,
+   "to": 3,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "L'\u00e9preuve",
+   "court": true,
+   "min_dur": 18
   }
  ]
 }
