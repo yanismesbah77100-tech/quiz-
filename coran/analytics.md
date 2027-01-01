@@ -2,6 +2,15 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2027-01-01 — point quotidien
+- Metricool : c0288 Al-Ahqaf 15-17 « Envers ses parents » (1 min 21, billes) programmée aujourd'hui 10:00 (10 h = 1379, 18 h = 1222), id 497305487. Vérifiée. Janvier : 1/20 (cible du jour 1).
+- Vidéos manuelles pour Yanis : c0290 Ar-Rahman 26-34 « Tout disparaîtra » (1 min 04, engrenages, 13:00) et c0291 Al-A'raf 23-27 « Le repentir d'Adam » (1 min 23, spirale, 20:00 ; le verset 27 ajouté met en garde les enfants d'Adam contre le Diable : reste dans le sujet). Vérifiées.
+- Stats enfin rafraîchies (jusqu'au 30/12) : Al-Imran 195 (27/12) 709 vues, 9,2 % de j'aime ; An-Nahl 97-98 (28/12) 699 vues, 18,2 % ; Al-Imran 35-37 (30/12 10:00) 240 vues (moins d'1 jour). Les 3 vidéos Metricool de fin décembre sont « publiées », aucune erreur.
+- Vidéos postées par Yanis avec ses propres légendes : « #islam » (26/12, 24 s ≈ c0258) 725 vues ; « #islam #sourates #mecca » (26/12 soir, 96 s ≈ c0244 Al-Kahf 1-10) 755 vues ; « Al hamdulilah #mekkah » (28/12, 21 s) 732 vues ; « La mère de maryam » (30/12 soir, 73 s) 706 vues en moins d'1 jour. Les autres manuelles (c0246, c0261, c0250, c0251, c0253, c0254, c0255, c0273, c0287, c0289) : pas encore vues dans les stats (Metricool s'arrête au 30/12), à revoir.
+- Abonnés : 63 (30/12, +6 depuis le 25/12).
+- Constat prudent : les vidéos de fin décembre tournent toutes autour de 700 vues, courtes ou ~1 min. Nouveau visuel satisfaisant (à partir de c0281) : aucune vidéo encore dans les stats → pas encore assez de données. Aucun changement de generate.py / satisfy.py.
+- Stock : 7 vidéos prêtes (c0292-c0298), 39 passages libres → pas de génération.
+
 ## 2026-12-31 — point quotidien
 - Metricool : pas de publication aujourd'hui (décembre 20/20, quota atteint). Les 20 vidéos de décembre sont « publiées », aucune erreur. Reprise le 1er janvier.
 - Vidéos manuelles pour Yanis (nouveau visuel 30-12) : c0287 Maryam 2-9 « L'invocation de Zakariya » (1 min 08, spirale, 13:00) et c0289 Ghafir 60-64 « Invoquez-Moi » (1 min 15, sablier, 20:00). Vérifiées (animation, texte lisible, mention en bas, son dès le début, fin dans le sujet).
