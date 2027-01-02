@@ -2,6 +2,14 @@
 
 Mis à jour chaque jour par la tâche automatique.
 
+## 2027-01-02 — point quotidien
+- Metricool : c0294 Al-Hadid 20-21 « La vie d'ici-bas » (1 min 18, engrenages, fond nuit) programmée aujourd'hui 10:00 (10 h = 852, 18 h = 709), id 498939860. Vérifiée. Janvier : 2/20 (cible du jour 2).
+- Vidéos manuelles pour Yanis : c0295 Al-Baqara 261-263 « L'aumône » (1 min 01, spirale, 13:00) et c0298 Al-Ankabut 2-7 « L'épreuve » (1 min 04, engrenages, 20:00). Vérifiées.
+- Vidéos écartées (marquées "a_valider" dans queue.json) : c0292 Ibrahim 7-9 (verset 9 ajouté hors sujet), c0293 Al-Imran 26-28 (verset 28 ajouté hors sujet), c0297 Az-Zalzala (la vidéo enchaîne Al-Adiyat mais la mention dit « Az-Zalzala (1–11) » : mention fausse). c0296 Al-Baqara 214-216 gardée en réserve (le verset 215 du milieu parle des dépenses, un peu hors sujet).
+- Leçon : les passages d'1 ou 2 versets allongés automatiquement à 1 min sortent souvent du sujet, et les petites sourates enchaînées donnent une mention fausse. Les 6 nouvelles vidéos lancées (c0299-c0304) sont des passages qui durent ~1 min à 1 min 40 d'eux-mêmes : Al-A'la 1-19, Al-Baqara 183-186, Ya-Sin 1-12, Al-Ghashiya 1-26, Al-Buruj 1-22, Al-Inshiqaq 1-25. À corriger plus tard dans generate.py : mention en bas quand deux sourates sont enchaînées.
+- Stats : Metricool toujours arrêté au 30/12 (retard de synchronisation, pas un blocage). Al-Ahqaf 15-17 (1/01) pas encore visible ; statut Metricool « publiée ». Abonnés : 63 (30/12).
+- Tests nouveau visuel / modèles d'animation : pas encore assez de données (aucune vidéo à partir de c0281 dans les stats).
+
 ## 2027-01-01 — point quotidien
 - Metricool : c0288 Al-Ahqaf 15-17 « Envers ses parents » (1 min 21, billes) programmée aujourd'hui 10:00 (10 h = 1379, 18 h = 1222), id 497305487. Vérifiée. Janvier : 1/20 (cible du jour 1).
 - Vidéos manuelles pour Yanis : c0290 Ar-Rahman 26-34 « Tout disparaîtra » (1 min 04, engrenages, 13:00) et c0291 Al-A'raf 23-27 « Le repentir d'Adam » (1 min 23, spirale, 20:00 ; le verset 27 ajouté met en garde les enfants d'Adam contre le Diable : reste dans le sujet). Vérifiées.

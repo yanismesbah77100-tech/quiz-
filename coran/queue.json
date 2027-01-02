@@ -1319,7 +1319,9 @@
    "mode": "recit",
    "reciter": "MaherAlMuaiqly128kbps",
    "hook": "La reconnaissance",
-   "satisfaisant": true
+   "satisfaisant": true,
+   "a_valider": true,
+   "note": "02/01 : verset 9 ajout\u00e9 (Moussa : les peuples qui ont reni\u00e9) hors sujet \u00ab La reconnaissance \u00bb \u2192 non utilis\u00e9e"
   },
   {
    "name": "c0293",
@@ -1327,7 +1329,9 @@
    "from": 26,
    "to": 27,
    "mode": "recit",
-   "reciter": "MaherAlMuaiqly128kbps"
+   "reciter": "MaherAlMuaiqly128kbps",
+   "a_valider": true,
+   "note": "02/01 : verset 28 ajout\u00e9 (ne pas prendre les m\u00e9cr\u00e9ants pour alli\u00e9s) hors sujet \u2192 non utilis\u00e9e"
   },
   {
    "name": "c0294",
@@ -1365,7 +1369,9 @@
    "from": 1,
    "to": 8,
    "mode": "recit",
-   "reciter": "MaherAlMuaiqly128kbps"
+   "reciter": "MaherAlMuaiqly128kbps",
+   "a_valider": true,
+   "note": "02/01 : mention en bas fausse \u00ab Az-Zalzala (1\u201311) \u00bb alors que la vid\u00e9o encha\u00eene Az-Zalzala 1-8 + Al-Adiyat 1-11 \u2192 non utilis\u00e9e"
   },
   {
    "name": "c0298",
@@ -1377,6 +1383,60 @@
    "hook": "L'\u00e9preuve",
    "court": true,
    "min_dur": 18
+  },
+  {
+   "name": "c0299",
+   "surah": 87,
+   "from": 1,
+   "to": 19,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "La glorification"
+  },
+  {
+   "name": "c0300",
+   "surah": 2,
+   "from": 183,
+   "to": 186,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le je\u00fbne et l'invocation"
+  },
+  {
+   "name": "c0301",
+   "surah": 36,
+   "from": 1,
+   "to": 12,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Sourate Ya-Sin"
+  },
+  {
+   "name": "c0302",
+   "surah": 88,
+   "from": 1,
+   "to": 26,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
+  },
+  {
+   "name": "c0303",
+   "surah": 85,
+   "from": 1,
+   "to": 22,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Les gens de la fosse"
+  },
+  {
+   "name": "c0304",
+   "surah": 84,
+   "from": 1,
+   "to": 25,
+   "mode": "recit",
+   "reciter": "MaherAlMuaiqly128kbps",
+   "hook": "Le Jour du Jugement"
   }
  ]
 }
